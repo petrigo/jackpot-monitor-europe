@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Jackpot Monitor Europe</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="theme-color" content="#080D17">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="leaflet-bundle.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side" aria-label="Hauptnavigation">
+    <div class="brand"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><rect x="2" y="2" width="28" height="28" rx="7" fill="#151F30" stroke="#D4AF37"/><path d="M8 22 L13 15 L17 18 L24 9" stroke="#D4AF37" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Jackpot Monitor</b><span>Europe</span></div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot" id="sideStatus"></div>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div class="search"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" stroke="currentColor" stroke-width="2" fill="none"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2"/></svg>
+        <input id="gsearch" type="search" placeholder="Casino, Stadt oder Jackpot-Anlage suchen" autocomplete="off" aria-label="Suche"></div>
+      <div class="topstat" id="topStat"></div>
+    </header>
+    <div class="banner" id="offline" hidden>Offline: Angezeigt werden zuletzt gespeicherte Daten. Sie wurden nicht aktuell abgerufen.</div>
+    <main id="view" tabindex="-1"></main>
+    <footer class="foot">Unabhängiger Informationsdienst. Kein Glücksspielanbieter, keine Wetten, keine Gewinngarantie. Alle Angaben ohne Gewähr, maßgeblich ist die Anzeige im Casino. Ab 18. Hilfe: <a href="https://www.check-dein-spiel.de/" rel="noopener">check-dein-spiel.de</a> · <a href="https://www.spielsuchthilfe.at/" rel="noopener">spielsuchthilfe.at</a> · <a href="https://www.sos-spielsucht.ch/" rel="noopener">sos-spielsucht.ch</a> · <a href="#rechtliches">Rechtliches</a></footer>
+  </div>
+  <nav class="bottom" id="bottomNav" aria-label="Navigation mobil"></nav>
+</div>
+<script src="leaflet.js"></script>
+<script src="leaflet.markercluster.js"></script>
+<script src="echarts.min.js"></script>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

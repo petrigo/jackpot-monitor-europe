@@ -1,0 +1,17 @@
+name: weekly-report
+on:
+  schedule:
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Bericht
+        run: node scripts/weekly-report.mjs >> "$GITHUB_STEP_SUMMARY"

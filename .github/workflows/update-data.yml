@@ -1,0 +1,55 @@
+name: update-data
+# Ruft die Quellen ab. GitHub startet geplante Läufe frühestens alle 5 Minuten, bei hoher Last auch später.
+# Jede Quelle hat ihr eigenes Intervall in collectors/config/sources.json; fällige Quellen werden abgerufen.
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+    inputs:
+      source:
+        description: 'Nur diese Quelle (ID aus sources.json), leer = alle fälligen'
+        required: false
+      force:
+        description: 'Alle Quellen sofort abrufen'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm install --no-audit --no-fund
+      - name: Browser installieren
+        run: npx playwright install --with-deps chromium
+      - name: Quellen abrufen
+        env:
+          DEBUG: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
+        run: node collectors/collect.mjs ${{ inputs.source }} ${{ inputs.force && '--force' || '' }}
+      - name: Daten prüfen
+        run: node scripts/quality-check.mjs
+      - name: Debug-Texte sichern (nur bei manuellem Start)
+        if: github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v4
+        with:
+          name: debug-texte
+          path: debug-*.txt
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Daten committen
+        run: |
+          git config user.name "jme-bot"
+          git config user.email "jme-bot@users.noreply.github.com"
+          git add public/data
+          if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
+          git commit -m "Daten $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -X theirs && git push && break || sleep $((i*5)); done

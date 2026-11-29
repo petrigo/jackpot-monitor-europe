@@ -1,0 +1,28 @@
+name: quality-check
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['public/data/**']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Unit-Tests
+        run: node --test tests/unit/*.test.mjs
+      - name: Daten prüfen (JSON, Duplikate, Plausibilität)
+        run: node scripts/quality-check.mjs
+      - name: Oberfläche testen (360 bis 1920 px)
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps chromium
+          (python3 -m http.server 8790 -d public >/dev/null 2>&1 &)
+          sleep 2
+          node tests/e2e/smoke.cjs

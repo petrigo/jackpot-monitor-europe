@@ -1,0 +1,116 @@
+[
+ {
+  "id": "net-swiss-jackpot",
+  "name": "Swiss Jackpot",
+  "type": "landesweites Netzwerk",
+  "manufacturer": "EGT (Bell Link, laut Fachpresse)",
+  "currency": "CHF",
+  "casinoIds": [
+   "ch-bern",
+   "ch-baden",
+   "ch-luzern",
+   "ch-basel",
+   "ch-stgallen",
+   "ch-lugano",
+   "ch-zuerich"
+  ],
+  "verifiedRulesSource": "https://www.grandcasino-bern.ch/en/game/jackpots",
+  "match": [
+   "Swiss Jackpot"
+  ],
+  "lat": 47,
+  "lon": 8.2
+ },
+ {
+  "id": "net-bayern-jackpot",
+  "name": "Bayern Jackpot",
+  "type": "betreiberweites Netzwerk",
+  "manufacturer": null,
+  "currency": "EUR",
+  "casinoIds": [
+   "by-badfuessing",
+   "by-badkissingen",
+   "by-badkoetzting",
+   "by-badreichenhall",
+   "by-badsteben",
+   "by-badwiessee",
+   "by-feuchtwangen",
+   "by-garmisch",
+   "by-lindau"
+  ],
+  "verifiedRulesSource": null,
+  "note": "Standorte aus dem Namen abgeleitet (alle Spielbanken Bayern), Regeln nicht geprüft.",
+  "match": [
+   "Bayern Jackpot"
+  ],
+  "lat": 48.8,
+  "lon": 11.5
+ },
+ {
+  "id": "net-hamburg-jackpot",
+  "name": "Hamburg Jackpot",
+  "type": "betreiberweites Netzwerk",
+  "manufacturer": null,
+  "currency": "EUR",
+  "casinoIds": [
+   "hh-reeperbahn",
+   "hh-mundsburg",
+   "hh-steindamm"
+  ],
+  "verifiedRulesSource": "https://www.spielbank-hamburg.de/",
+  "note": "Laut Spielbank Hamburg „derzeit nur in den Standorten Reeperbahn, Mundsburg & Steindamm“.",
+  "match": [
+   "Hamburg Jackpot"
+  ],
+  "lat": 53.551,
+  "lon": 9.993
+ },
+ {
+  "id": "net-sh-jackpot",
+  "name": "Casino Schleswig-Holstein Jackpot",
+  "type": "betreiberweites Netzwerk",
+  "manufacturer": null,
+  "currency": "EUR",
+  "casinoIds": [],
+  "verifiedRulesSource": null,
+  "note": "Zugehörige Standorte nicht bestätigt.",
+  "match": [
+   "Casino Schleswig-Holstein"
+  ],
+  "lat": 54.2,
+  "lon": 9.9
+ },
+ {
+  "id": "net-at-clover-link",
+  "name": "Clover Link Elements (Österreich)",
+  "type": "landesweites Netzwerk",
+  "manufacturer": "Novomatic",
+  "currency": "EUR",
+  "casinoIds": [
+   "at-zellamsee",
+   "at-bregenz"
+  ],
+  "verifiedRulesSource": "https://www.casinos.at/en/games/slots/clover-link-elements",
+  "note": "Einführung laut Casinos Austria: Zell am See ab 25.11., Bregenz ab 27.11., Graz ab 10.12.2026, weitere folgen. GRAND startet bei 30.000 €.",
+  "match": [],
+  "lat": 47.6,
+  "lon": 13.6,
+  "floorMinor": 3000000
+ },
+ {
+  "id": "net-fr-partouche-megapot",
+  "name": "MegaPot (Groupe Partouche)",
+  "type": "betreiberweites Netzwerk",
+  "manufacturer": null,
+  "currency": "EUR",
+  "casinoIds": [],
+  "verifiedRulesSource": "https://www.partouche.com/megapot",
+  "note": "Laut Partouche rund 38 Casinos der Gruppe; einzelne Standorte noch nicht bestätigt zugeordnet.",
+  "match": [
+   "MegaPot",
+   "Mega Pot"
+  ],
+  "lat": 45.5,
+  "lon": 4.5
+ }
+]

@@ -1,0 +1,199 @@
+// Jackpot Monitor Europe – Datenabruf.
+// Läuft per GitHub Actions (geplant alle 5 Minuten). Jede Quelle hat ihr eigenes Intervall;
+// fällige Quellen werden abgerufen, validiert, archiviert und auf Resets geprüft.
+// Eine fehlerhafte Quelle blockiert nie die anderen. Ungültige Werte gehen in die Quarantäne.
+import { readFileSync, writeFileSync, existsSync, appendFileSync, mkdirSync } from 'node:fs';
+import { genericParse, tierOf, parseWins, normKey, toMinor, casinos, networks } from './parse.mjs';
+import { validate, classifyDrop, qualityScore } from './rules.mjs';
+
+const D = new URL('../public/data/', import.meta.url);
+const f = name => new URL(name, D);
+const read = (name, dflt) => existsSync(f(name)) ? JSON.parse(readFileSync(f(name), 'utf8')) : dflt;
+const write = (name, obj) => writeFileSync(f(name), JSON.stringify(obj, null, name.endsWith('series.json') ? 0 : 1) + '\n');
+
+const sources = JSON.parse(readFileSync(new URL('./config/sources.json', import.meta.url), 'utf8'));
+const now = new Date().toISOString();
+const month = now.slice(0, 7);
+const only = process.argv.slice(2).find(a => !a.startsWith('--'));
+const force = process.argv.includes('--force') || !!only;
+const UA = 'Mozilla/5.0 (compatible; JackpotMonitorEurope/1.0; Informationsdienst, ein Abruf je Intervall, beachtet robots.txt)';
+
+const live = read('live.json', { jackpots: [] });
+const health = read('health.json', { sources: {} });
+const events = read('events.json', []);
+const quarantine = read('quarantine.json', []);
+const series = read('history/series.json', {});
+const payouts = read('payouts.json', []);
+mkdirSync(f('history/'), { recursive: true });
+
+const ownerIds = new Set([...casinos.map(c => c.id), ...networks.map(n => n.id)]);
+const prevById = new Map(live.jackpots.map(j => [j.jackpotId, j]));
+const floors = Object.fromEntries(networks.filter(n => n.floorMinor).map(n => [n.id, n.floorMinor]));
+
+async function robotsAllows(url) {
+  try {
+    const u = new URL(url);
+    const r = await fetch(u.origin + '/robots.txt', { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(10000) });
+    if (!r.ok) return true;
+    let applies = false; const dis = [];
+    for (const raw of (await r.text()).split('\n')) {
+      const line = raw.split('#')[0].trim(); const i = line.indexOf(':'); if (i < 0) continue;
+      const k = line.slice(0, i).trim().toLowerCase(), v = line.slice(i + 1).trim();
+      if (k === 'user-agent') applies = v === '*' || /jackpotmonitor/i.test(v);
+      else if (applies && k === 'disallow' && v) dis.push(v);
+    }
+    return !dis.some(p => u.pathname.startsWith(p));
+  } catch { return true; }
+}
+
+function isDue(src, h) {
+  if (!src.enabled || src.method === 'manual') return false;
+  if (force) return !only || src.id === only;
+  if (!h?.nextDueAt) return true;
+  return Date.parse(h.nextDueAt) <= Date.now() + 60_000; // 1 Min. Toleranz für verspätete Läufe
+}
+
+let browser = null;
+async function getText(src) {
+  if (!browser) { const { chromium } = await import('playwright'); browser = await chromium.launch(); }
+  const ctx = await browser.newContext({ userAgent: UA, locale: 'de-DE' });
+  const page = await ctx.newPage();
+  try {
+    await page.goto(src.url, { waitUntil: 'networkidle', timeout: src.timeoutMs || 45000 }).catch(() => {});
+    await page.waitForTimeout(src.waitMs || 2000);
+    return await page.evaluate(() => document.body?.innerText || '');
+  } finally { await ctx.close(); }
+}
+
+const fetchLog = [];
+const fresh = new Map(); // jackpotId -> Beobachtung
+for (const src of sources) {
+  const h = health.sources[src.id] ||= { attempts: 0, successes: 0, errors: 0, consecutiveErrors: 0, avgMs: null };
+  h.status = src.method === 'manual' ? 'Manuelle Datenquelle' : h.status || 'Noch nicht geprüft';
+  if (!isDue(src, h)) continue;
+  const t0 = Date.now();
+  h.attempts++; h.lastFetchAt = now;
+  try {
+    if (!(await robotsAllows(src.url))) { h.status = 'Automatisierter Abruf nicht gestattet'; throw new Error('robots.txt verbietet den Abruf'); }
+    const text = await getText(src);
+    if (process.env.DEBUG) writeFileSync(`debug-${src.id}.txt`, text);
+    if (src.adapter === 'wins-v1') {
+      const wins = parseWins(text);
+      if (!wins.length) { h.status = 'Schnittstelle geändert'; throw new Error('Keine Gewinne erkannt (Seitenstruktur geändert?)'); }
+      let added = 0;
+      for (const w of wins) {
+        const payoutId = `po-${src.defaultOwner}-${w.date}-${w.time || 'x'}-${toMinor(w.amount)}`;
+        if (payouts.some(p => p.payoutId === payoutId)) continue;
+        payouts.push({ payoutId, jackpotId: null, casinoId: src.defaultOwner, networkId: null, name: w.game || 'Automatengewinn', machine: w.machine,
+          amountMinor: toMinor(w.amount), currency: w.currency, date: w.date, time: w.time, source: src.label, sourceUrl: src.url,
+          status: 'veröffentlicht vom Betreiber', kind: 'Automatengewinn (nicht zwingend progressiver Jackpot)', addedAt: now });
+        added++;
+      }
+      const ms = Date.now() - t0;
+      h.successes++; h.consecutiveErrors = 0; h.lastSuccessAt = now; h.lastError = null; h.lastCount = wins.length;
+      if (added) h.lastChangeAt = now;
+      h.avgMs = h.avgMs == null ? ms : Math.round(h.avgMs * 0.8 + ms * 0.2);
+      h.status = 'Aktiv'; h.nextDueAt = new Date(Date.now() + src.intervalMin * 60_000 - 30_000).toISOString();
+      fetchLog.push({ t: now, src: src.id, ok: 1, n: added, ms });
+      continue;
+    }
+    const rows = genericParse(text, { country: src.country, defaultCasino: src.defaultOwner, defaultCurrency: src.currency });
+    if (!rows.length) { h.status = 'Schnittstelle geändert'; throw new Error('Keine Beträge erkannt (Seitenstruktur geändert oder Inhalte laden nicht)'); }
+    // Struktur-Wächter: deutlich weniger Treffer als beim letzten Erfolg -> Hinweis
+    h.structureWarning = h.lastCount && rows.length < h.lastCount * 0.5 ? `Nur ${rows.length} statt zuvor ${h.lastCount} Werte erkannt` : null;
+    let accepted = 0;
+    for (const r of rows) {
+      const isNet = r.casinoId.startsWith('net-');
+      const jackpotId = 'jp-' + r.casinoId + '-' + (normKey(r.name) || 'haupt');
+      const obs = { jackpotId, name: r.name, tier: tierOf(r.name), casinoId: isNet ? null : r.casinoId, networkId: isNet ? r.casinoId : null,
+        currency: r.currency, amountMinor: toMinor(r.amount), rawValue: String(r.amount), sourceId: src.id, priority: src.priority,
+        fetchedAt: now, sourceUpdatedAt: r.asOf || null };
+      const prev = prevById.get(jackpotId);
+      const reason = validate(obs, prev, ownerIds);
+      if (reason) { quarantine.push({ at: now, reason, obs }); continue; }
+      const old = fresh.get(jackpotId);
+      if (old && old.priority >= obs.priority) continue; // Dublette: höhere Priorität gewinnt
+      fresh.set(jackpotId, obs); accepted++;
+    }
+    const ms = Date.now() - t0;
+    h.successes++; h.consecutiveErrors = 0; h.lastSuccessAt = now; h.lastError = null; h.lastCount = accepted;
+    h.avgMs = h.avgMs == null ? ms : Math.round(h.avgMs * 0.8 + ms * 0.2);
+    h.status = src.adapter === 'text-v1' && src.waitMs > 5000 ? 'Dynamisch per JavaScript' : 'Aktiv';
+    h.nextDueAt = new Date(Date.now() + src.intervalMin * 60_000 - 30_000).toISOString();
+    fetchLog.push({ t: now, src: src.id, ok: 1, n: accepted, ms });
+  } catch (e) {
+    const ms = Date.now() - t0;
+    h.errors++; h.consecutiveErrors++; h.lastError = String(e.message || e).slice(0, 200); h.lastErrorAt = now;
+    if (!/robots|Schnittstelle/.test(h.status)) h.status = h.consecutiveErrors >= 3 ? 'Zeitweise nicht erreichbar' : 'Eingeschränkt verfügbar';
+    // Exponentielles Backoff, höchstens 24 Std.
+    const back = Math.min(24 * 60, (src.intervalMin || 60) * 2 ** Math.min(6, h.consecutiveErrors));
+    h.nextDueAt = new Date(Date.now() + back * 60_000).toISOString();
+    fetchLog.push({ t: now, src: src.id, ok: 0, ms, err: h.lastError });
+  }
+}
+if (browser) await browser.close();
+
+// ---------- Zusammenführen: alte Werte bleiben, wenn die Quelle diesmal nicht geliefert hat ----------
+const merged = new Map(live.jackpots.map(j => [j.jackpotId, j]));
+const obsLines = [];
+for (const [id, o] of fresh) {
+  const p = merged.get(id);
+  if (p && p.sourceId !== o.sourceId && p.priority > o.priority && Date.now() - Date.parse(p.fetchedAt) < 7 * 864e5) continue;
+  const changed = !p || p.amountMinor !== o.amountMinor;
+  const ev = p ? classifyDrop(p, o, { floorMinor: floors[o.networkId] || null, expectedIntervalMin: sources.find(s => s.id === o.sourceId)?.intervalMin || 60 }) : null;
+  if (ev) events.push({ eventId: `ev-${id}-${Date.parse(now)}`, jackpotId: id, sourceId: o.sourceId, currency: o.currency, ...ev });
+  merged.set(id, { ...o, prevAmountMinor: changed && p ? p.amountMinor : (p?.prevAmountMinor ?? null),
+    lastChangedAt: changed ? now : (p?.lastChangedAt || null), firstSeenAt: p?.firstSeenAt || now, validationStatus: 'gültig',
+    confidenceLevel: o.priority >= 3 ? 'hoch' : 'mittel', stale: false });
+  if (changed) { const st = health.sources[o.sourceId]; if (st) st.lastChangeAt = now; }
+  if (changed) obsLines.push(JSON.stringify({ id: `ob-${id}-${Date.parse(now)}`, jid: id, src: o.sourceId, m: o.amountMinor, cur: o.currency, t: now, su: o.sourceUpdatedAt }));
+  const s = series[id] ||= [];
+  if (changed) { s.push([now, o.amountMinor]); if (s.length > 2000) s.splice(0, s.length - 2000); }
+}
+// Veraltet markieren: Quelle seit mehr als 3 Intervallen ohne Erfolg
+for (const j of merged.values()) {
+  const src = sources.find(s => s.id === j.sourceId);
+  const lastOk = health.sources[j.sourceId]?.lastSuccessAt;
+  j.stale = !!(src?.intervalMin && lastOk && Date.now() - Date.parse(lastOk) > src.intervalMin * 3 * 60_000 + 3600_000);
+}
+
+// ---------- Statistik-Vorberechnung und Datenqualität ----------
+const statistics = {};
+for (const j of merged.values()) {
+  const h = health.sources[j.sourceId] || {};
+  const ageRef = j.sourceUpdatedAt ? Date.parse(j.sourceUpdatedAt) : Date.parse(j.fetchedAt);
+  statistics[j.jackpotId] = {
+    observations: (series[j.jackpotId] || []).length,
+    resetEvents: events.filter(e => e.jackpotId === j.jackpotId).length,
+    confirmedPayouts: payouts.filter(p => p.jackpotId === j.jackpotId).length,
+    quality: qualityScore({ ageMin: (Date.now() - ageRef) / 60000, priority: j.priority, observations: (series[j.jackpotId] || []).length,
+      successRate: h.attempts ? h.successes / h.attempts : null, confirmedPayouts: payouts.filter(p => p.jackpotId === j.jackpotId).length, validOk: true })
+  };
+}
+
+// ---------- Schreiben (erst nach erfolgreicher Validierung) ----------
+const jackpots = [...merged.values()].sort((a, b) => b.amountMinor - a.amountMinor);
+write('live.json', { generatedAt: now, jackpots });
+write('events.json', events);
+write('payouts.json', payouts);
+write('quarantine.json', quarantine.slice(-500));
+write('history/series.json', series);
+write('statistics.json', { generatedAt: now, jackpots: statistics });
+health.lastRunAt = now;
+health.lastRunFetched = fetchLog.length;
+write('health.json', health);
+write('sources.json', sources.map(s => ({ ...s, ...(health.sources[s.id] || {}) })));
+if (obsLines.length) appendFileSync(f(`history/observations-${month}.jsonl`), obsLines.join('\n') + '\n');
+if (fetchLog.length) appendFileSync(f(`history/fetchlog-${month}.jsonl`), fetchLog.map(x => JSON.stringify(x)).join('\n') + '\n');
+
+// Wechselkurse der EZB (einmal täglich), nur für gekennzeichnete Umrechnungen
+const fx = read('fx.json', null);
+if (!fx || fx.fetchedAt?.slice(0, 10) !== now.slice(0, 10)) {
+  try {
+    const xml = await (await fetch('https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml', { signal: AbortSignal.timeout(15000) })).text();
+    const date = /time=['"](\d{4}-\d\d-\d\d)/.exec(xml)?.[1];
+    const rates = Object.fromEntries([...xml.matchAll(/currency=['"](\w{3})['"]\s+rate=['"]([\d.]+)/g)].map(m => [m[1], Number(m[2])]));
+    if (date && rates.CHF) write('fx.json', { source: 'Europäische Zentralbank, Referenzkurse', url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html', date, fetchedAt: now, base: 'EUR', rates });
+  } catch {}
+}
+console.log(fetchLog.map(l => `${l.ok ? 'OK ' : 'ERR'} ${l.src} ${l.n ?? ''} ${l.err || ''}`).join('\n') || 'Keine Quelle fällig.');

@@ -1,0 +1,17 @@
+{
+  "name": "jackpot-monitor-europe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jackpot Monitor Europe – öffentliche Jackpotstände europäischer Spielbanken (Informationsdienst)",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "collect": "node collectors/collect.mjs",
+    "collect:all": "node collectors/collect.mjs --force",
+    "test": "node --test tests/unit/*.test.mjs",
+    "check": "node scripts/quality-check.mjs",
+    "build": "node scripts/build.mjs",
+    "serve": "python3 -m http.server 8080 -d public"
+  },
+  "dependencies": { "playwright": "1.48.2" }
+}
