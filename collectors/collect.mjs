@@ -142,6 +142,8 @@ for (const src of sources) {
         continue;
       }
       const isNet = r.casinoId.startsWith('net-');
+      // „JACKPOT“ als einziger Name bei einem Netzwerk = der Netzwerk-Jackpot selbst (sonst Duplikat zu „Bayern Jackpot“)
+      if (isNet && /^jackpot$/i.test(r.name.trim())) r.name = networks.find(n => n.id === r.casinoId)?.name || r.name;
       const jackpotId = 'jp-' + r.casinoId + '-' + (normKey(r.name) || 'haupt');
       const ti = tierInfo(r.name);
       const obs = { jackpotId, name: r.name, tier: ti?.tier ?? null, tierLabel: ti?.tierLabel ?? null, system: ti?.system ?? r.name, sourceUrl: src.url, casinoId: isNet ? null : r.casinoId, networkId: isNet ? r.casinoId : null,

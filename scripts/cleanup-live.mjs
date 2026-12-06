@@ -19,6 +19,7 @@ for (const j of live.jackpots) {
     delete series[j.jackpotId]; toPay++; continue;
   }
   if (/^([A-Z]{1,2}-)?\d{4,5}\b/.test(j.name) || /^mehr infos\b/i.test(j.name)) { delete series[j.jackpotId]; junk++; continue; }
+  if (j.networkId && /^jackpot$/i.test(j.name.trim())) j.name = rd('networks.json').find(n => n.id === j.networkId)?.name || j.name;
   const name = cleanName(j.name, owner), id = 'jp-' + owner + '-' + (normKey(name) || 'haupt'), ti = tierInfo(name);
   const n = { ...j, jackpotId: id, name, tier: ti?.tier ?? null, tierLabel: ti?.tierLabel ?? null, system: ti?.system ?? name };
   if (id !== j.jackpotId && series[j.jackpotId]) { series[id] = [...(series[id] || []), ...series[j.jackpotId]].sort((a, b) => a[0] < b[0] ? -1 : 1); delete series[j.jackpotId]; }
