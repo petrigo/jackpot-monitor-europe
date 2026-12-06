@@ -49,6 +49,8 @@ h3{font-size:15px;margin:0 0 8px;font-weight:600}
 .meta{color:var(--mute);font-size:12px}
 .filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:14px}
 .filters label{display:grid;gap:3px;font-size:12px;color:var(--mute)}
+.tiers{border:1px solid var(--line);border-radius:8px;padding:4px 10px 6px;margin:0;display:flex;flex-wrap:wrap;gap:2px 12px;max-width:100%}.tiers legend{font-size:12px;color:var(--mute);padding:0 4px}
+.filters .chk{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--text);min-height:30px}.chk input{accent-color:var(--gold);width:16px;height:16px}
 select,input[type=number],input[type=text],input[type=search].f{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 10px;font-size:14px;min-height:38px;max-width:100%}
 select:focus,input:focus{outline:2px solid var(--gold);outline-offset:1px}
 .btn{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;min-height:38px;font-size:14px}

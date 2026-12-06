@@ -5,10 +5,10 @@
   1440 und 1920 px ohne Fehler und ohne waagerechtes Scrollen.
 - Datenabruf mit 23 Quellen, robots.txt, Backoff, Quarantäne, unveränderlichem Archiv, Reset-Erkennung (6 Klassen),
   Datenqualität, EZB-Kursen.
-- **Alle Jackpot-Stufen** (Grand, Major, Minor, Mini, Maxi, Midi, Mega, Super, Mystery): jede gefundene Stufe wird getrennt erfasst, auch kleine Stände ab 5 €, Filter „Stufe“, im Export.
+- **Alle Jackpot-Stufen** (06.12.2026): jede veröffentlichte Stufe (Grand/Jackpot, Mega, Major, Minor, Mini, Bonus, Mystery, Progressive …) einzeln, ab 5 €. Stufe normalisiert (grand/major/minor/mini/other) plus Originalbezeichnung, Anlage, Quelle-URL. Eigener Verlauf und eigene Reset-Erkennung je Stufe („vermuteter Reset“). App: Filter „Stufe“ mit Mehrfachauswahl, Tabelle „Stufen je Anlage und Standort“ mit „nicht veröffentlicht“, Statistik und Historischer Vergleich je Stufe, Export mit Stufe. Parser-Tests für Seiten mit mehreren Stufen.
 - 157 Casinos (DE, AT, CH, CZ, FR, LI, SI, MT, MC, 6 Schiffe), 6 Netzwerke, 194 Jackpots im Startdatensatz.
 - PWA (offline mit Hinweis), Exporte CSV/JSON/Excel-CSV/Druck.
-- 31 Unit-Tests, Daten-Qualitätsprüfung, Oberflächentest, Workflows update-data, quality-check, deploy, weekly-report.
+- 35 Unit-Tests, Daten-Qualitätsprüfung, Oberflächentest, Workflows update-data, quality-check, deploy, weekly-report.
 
 ## Noch offen / Einschränkungen
 - **Live-Abruf nicht verifiziert:** Diese Entwicklungsumgebung sperrt die Casino-Seiten. Der erste echte Lauf passiert

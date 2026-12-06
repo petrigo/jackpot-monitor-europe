@@ -3,7 +3,7 @@
 // fällige Quellen werden abgerufen, validiert, archiviert und auf Resets geprüft.
 // Eine fehlerhafte Quelle blockiert nie die anderen. Ungültige Werte gehen in die Quarantäne.
 import { readFileSync, writeFileSync, existsSync, appendFileSync, mkdirSync } from 'node:fs';
-import { genericParse, tierOf, parseWins, normKey, toMinor, casinos, networks } from './parse.mjs';
+import { genericParse, tierInfo, parseWins, normKey, toMinor, casinos, networks } from './parse.mjs';
 import { validate, classifyDrop, qualityScore } from './rules.mjs';
 
 const D = new URL('../public/data/', import.meta.url);
@@ -84,7 +84,7 @@ for (const src of sources) {
       for (const w of wins) {
         const payoutId = `po-${src.defaultOwner}-${w.date}-${w.time || 'x'}-${toMinor(w.amount)}`;
         if (payouts.some(p => p.payoutId === payoutId)) continue;
-        payouts.push({ payoutId, jackpotId: null, casinoId: src.defaultOwner, networkId: null, name: w.game || 'Automatengewinn', machine: w.machine,
+        payouts.push({ payoutId, jackpotId: null, casinoId: src.defaultOwner, networkId: null, name: w.game || 'Automatengewinn', tier: tierInfo(w.game)?.tier ?? null, tierLabel: tierInfo(w.game)?.tierLabel ?? null, machine: w.machine,
           amountMinor: toMinor(w.amount), currency: w.currency, date: w.date, time: w.time, source: src.label, sourceUrl: src.url,
           status: 'veröffentlicht vom Betreiber', kind: 'Automatengewinn (nicht zwingend progressiver Jackpot)', addedAt: now });
         added++;
@@ -105,7 +105,8 @@ for (const src of sources) {
     for (const r of rows) {
       const isNet = r.casinoId.startsWith('net-');
       const jackpotId = 'jp-' + r.casinoId + '-' + (normKey(r.name) || 'haupt');
-      const obs = { jackpotId, name: r.name, tier: tierOf(r.name), casinoId: isNet ? null : r.casinoId, networkId: isNet ? r.casinoId : null,
+      const ti = tierInfo(r.name);
+      const obs = { jackpotId, name: r.name, tier: ti?.tier ?? null, tierLabel: ti?.tierLabel ?? null, system: ti?.system ?? r.name, sourceUrl: src.url, casinoId: isNet ? null : r.casinoId, networkId: isNet ? r.casinoId : null,
         currency: r.currency, amountMinor: toMinor(r.amount), rawValue: String(r.amount), sourceId: src.id, priority: src.priority,
         fetchedAt: now, sourceUpdatedAt: r.asOf || null };
       const prev = prevById.get(jackpotId);
@@ -141,7 +142,7 @@ for (const [id, o] of fresh) {
   if (p && p.sourceId !== o.sourceId && p.priority > o.priority && Date.now() - Date.parse(p.fetchedAt) < 7 * 864e5) continue;
   const changed = !p || p.amountMinor !== o.amountMinor;
   const ev = p ? classifyDrop(p, o, { floorMinor: floors[o.networkId] || null, expectedIntervalMin: sources.find(s => s.id === o.sourceId)?.intervalMin || 60 }) : null;
-  if (ev) events.push({ eventId: `ev-${id}-${Date.parse(now)}`, jackpotId: id, sourceId: o.sourceId, currency: o.currency, ...ev });
+  if (ev) events.push({ eventId: `ev-${id}-${Date.parse(now)}`, jackpotId: id, label: 'vermuteter Reset', tier: o.tier ?? null, tierLabel: o.tierLabel ?? null, system: o.system ?? o.name, casinoId: o.casinoId, networkId: o.networkId, sourceId: o.sourceId, sourceUrl: o.sourceUrl ?? null, currency: o.currency, ...ev });
   merged.set(id, { ...o, prevAmountMinor: changed && p ? p.amountMinor : (p?.prevAmountMinor ?? null),
     lastChangedAt: changed ? now : (p?.lastChangedAt || null), firstSeenAt: p?.firstSeenAt || now, validationStatus: 'gültig',
     confidenceLevel: o.priority >= 3 ? 'hoch' : 'mittel', stale: false });

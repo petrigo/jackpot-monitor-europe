@@ -6,7 +6,7 @@ Für das Projekt, das die App übernimmt. Stand: 29.11.2026.
 Eine Web-App (PWA), die öffentlich veröffentlichte Jackpotstände großer, lizenzierter Spielbanken und Casinos zeigt
 (keine Spielhallen): Deutschland, Österreich, Schweiz, Tschechien, Frankreich, Liechtenstein, Slowenien, Malta,
 Monaco und Schiffscasinos. **Alle gefundenen Jackpot-Stufen** (Grand, Major, Minor, Mini usw.) werden getrennt erfasst und sind
-über den Filter „Stufe“ auswählbar. Abruf alle 5 Minuten über GitHub Actions.
+über den Filter „Stufe“ (Mehrfachauswahl) auswählbar. Stufen, die eine Quelle nicht zeigt, stehen als „nicht veröffentlicht“ da; jede Stufe hat eigenen Verlauf, Rückgänge gelten nur als „vermuteter Reset“. Abruf alle 5 Minuten über GitHub Actions.
 
 12 Bereiche: Übersicht, Live-Stände, Historischer Vergleich, Statistik, Auszahlungen, Verlauf, Casinos, Europakarte,
 Jackpot-Anlagen, Quellenmonitor, Datenexport, Einstellungen. Dazu Detailseiten je Casino und Jackpot.
@@ -49,7 +49,7 @@ Wie das Abo, einmalig bezahlt. Zugang, solange der Dienst betrieben wird. Ab 18.
 
 ## Ehrlicher Stand
 **Fertig und getestet:** Oberfläche (6 Bildschirmbreiten), Datenmodell, Validierung, Reset-Erkennung, Statistik,
-alle Jackpot-Stufen, Exporte, PWA, 31 Unit-Tests, Workflows, Doku.
+alle Jackpot-Stufen, Exporte, PWA, 35 Unit-Tests, Workflows, Doku.
 
 **Noch nicht verifiziert:** der echte Abruf der Casino-Seiten. Die Entwicklungsumgebung sperrt diese Seiten, deshalb
 ist der erste echte Test der erste GitHub-Actions-Lauf. Rechnen Sie damit, dass einzelne Quellen danach angepasst

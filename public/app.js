@@ -14,7 +14,8 @@ const settings = Object.assign({ tz: 'Europe/Berlin', homeCasino: '', homeLat: n
 const favs = new Set(LS.get('jme-favs', []));
 const saveSettings = () => LS.set('jme-settings', settings);
 const toggleFav = id => { favs.has(id) ? favs.delete(id) : favs.add(id); LS.set('jme-favs', [...favs]); };
-const F = Object.assign({ q: '', country: '', city: '', operator: '', casino: '', system: '', tier: '', kind: '', currency: '', status: '', min: '', max: '', hist: '', radius: '', sort: 'amount-desc' }, LS.get('jme-filter', {}));
+const F = Object.assign({ q: '', country: '', city: '', operator: '', casino: '', system: '', tiers: [], kind: '', currency: '', status: '', min: '', max: '', hist: '', radius: '', sort: 'amount-desc' }, LS.get('jme-filter', {}));
+if (!Array.isArray(F.tiers)) F.tiers = []; delete F.tier;
 const saveF = () => LS.set('jme-filter', F);
 
 // ---------- Formatierung (Abschnitt 23) ----------
@@ -46,8 +47,16 @@ const hav = (a, b) => { const R = 6371, r = Math.PI / 180, dl = (b.lat - a.lat) 
 
 // ---------- Jackpot-Systeme (Zuordnung nur über den veröffentlichten Namen) ----------
 const FAM = [['Cash Connection', /cash.?connection/i], ['Bell Link', /bell.?link/i], ['Clover Link', /clover.?link/i], ['Lion Link', /lion.?link/i], ['Xtension Link', /x-?tension/i], ['Impera Link', /impera/i], ['Lightning Link', /lightning/i], ['Dragon Link', /dragon.?link/i], ['Mad Millions', /mad.?million/i], ['Huff n Puff', /huff/i], ['Merkur Seven/Five', /merkur.?(seven|five)/i], ['Golden Link', /golden.?link/i], ['Jin Ji Bao Xi', /jin.?ji/i], ['Magic Treasures', /magic.?treasures/i], ['Quick Hit', /qui?c?k.?hit/i], ['Fu Lai Cai Lai', /fu.?lai/i], ['Mo Mummy', /mummy/i], ['Dice 52', /dice.?52/i], ['SBPM', /sbpm/i], ['Black Jack', /black.?jack|blazing/i], ['Poker', /poker|hold.?em/i], ['Mystery', /mystery/i], ['Swiss Jackpot', /swiss jackpot/i], ['MegaPot', /megapot/i], ['Hausjackpot', /haus|insel|hamburg jackpot|bayern jackpot|schleswig|tamina|pizol|calanda|heidiland/i]];
-const TIER_ORDER = ['Grand', 'Major', 'Minor', 'Mini', 'Maxi', 'Midi', 'Mega', 'Super', 'Mystery'];
-const tierTag = x => x.tier ? ` <span class="tag${x.tier === 'Grand' || x.tier === 'Major' ? ' gold' : ''}">${esc(x.tier)}</span>` : '';
+// Stufen: normalisiert grand/major/minor/mini/other, Originalbezeichnung in tierLabel. „ohne“ = Einzeljackpot ohne Stufenangabe.
+const TIER_ORDER = ['grand', 'major', 'minor', 'mini', 'other', 'ohne'];
+const TIER_NAME = { grand: 'Grand', major: 'Major', minor: 'Minor', mini: 'Mini', other: 'Weitere Stufe', ohne: 'Ohne Stufenangabe' };
+const STD_TIERS = ['grand', 'major', 'minor', 'mini'];
+const tierKey = x => x.tier || 'ohne';
+const tierText = x => x.tier ? (x.tier === 'other' ? (x.tierLabel || 'Weitere Stufe') : TIER_NAME[x.tier]) : 'Ohne Stufenangabe';
+const tierTag = x => x.tier ? ` <span class="tag${x.tier === 'grand' || x.tier === 'major' ? ' gold' : ''}" title="Stufe laut Quelle: ${esc(x.tierLabel || '')}">${esc(x.tier === 'other' ? x.tierLabel : TIER_NAME[x.tier])}</span>` : '';
+const sysKey = x => (x.casinoId || x.networkId) + '|' + String(x.system || x.name).toLowerCase().replace(/[^a-z0-9äöüß]/g, '');
+// Alle Stufen derselben Anlage am selben Standort (bzw. im selben Netzwerk)
+const siblings = x => DB.live.jackpots.filter(y => y.tier && sysKey(y) === sysKey(x));
 const fam = n => (FAM.find(f => f[1].test(n)) || ['Sonstige'])[0];
 
 // ---------- Daten ----------
@@ -124,7 +133,7 @@ function filtered(list = DB.live.jackpots) {
     if (F.operator && operatorOf(x) !== F.operator) return false;
     if (F.casino && x.casinoId !== F.casino && !(N[x.networkId]?.casinoIds || []).includes(F.casino)) return false;
     if (F.system && fam(x.name) !== F.system) return false;
-    if (F.tier && (x.tier || 'ohne') !== F.tier) return false;
+    if (F.tiers.length && !F.tiers.includes(tierKey(x))) return false;
     if (F.kind && (F.kind === 'netz') !== !!x.networkId) return false;
     if (F.currency && x.currency !== F.currency) return false;
     if (F.status && statusColor(S[x.sourceId]) !== F.status) return false;
@@ -152,7 +161,7 @@ function filterBar(extra = true) {
   <label>Stadt<select data-f="city">${opt('', 'Alle')}${cities.map(c => opt(c, c, F.city)).join('')}</select></label>
   <label>Betreiber<select data-f="operator">${opt('', 'Alle')}${ops.map(c => opt(c, c, F.operator)).join('')}</select></label>
   <label>Jackpot-Anlage<select data-f="system">${opt('', 'Alle')}${systems.map(c => opt(c, c, F.system)).join('')}</select></label>
-  <label>Stufe<select data-f="tier">${opt('', 'Alle')}${TIER_ORDER.filter(t => js.some(x => x.tier === t)).map(t => opt(t, t, F.tier)).join('')}${opt('ohne', 'ohne Stufenangabe', F.tier)}</select></label>
+  <fieldset class="tiers"><legend>Stufe (Mehrfachauswahl)</legend>${TIER_ORDER.map(t => `<label class="chk"><input type="checkbox" data-ftier="${t}"${F.tiers.includes(t) ? ' checked' : ''}> ${esc(TIER_NAME[t])} <span class="meta">(${js.filter(x => tierKey(x) === t).length})</span></label>`).join('')}</fieldset>
   ${extra ? `<label>Kategorie<select data-f="kind">${opt('', 'Alle')}${opt('lokal', 'Einzelstandort', F.kind)}${opt('netz', 'Netzwerk', F.kind)}</select></label>
   <label>Währung<select data-f="currency">${opt('', 'Alle')}${curs.map(c => opt(c, c, F.currency)).join('')}</select></label>
   <label>Quellenstatus<select data-f="status">${opt('', 'Alle')}${Object.entries(statusLabel).map(([k, v]) => opt(k, v, F.status)).join('')}</select></label>
@@ -165,7 +174,7 @@ function filterBar(extra = true) {
   <label>Sortierung<select data-f="sort">${[['amount-desc', 'Betrag absteigend'], ['amount-asc', 'Betrag aufsteigend'], ['casino', 'Casino'], ['country', 'Land'], ['city', 'Stadt'], ['distance', 'Entfernung'], ['fetched', 'Letzter Abruf'], ['changed', 'Letzte Änderung'], ['quality', 'Datenqualität'], ['history', 'Historische Datensätze']].map(([v, t]) => opt(v, t, F.sort)).join('')}</select></label>
   <button class="btn" data-act="reset" type="button">Filter zurücksetzen</button></div></details>`;
 }
-const filterCount = () => ['country', 'city', 'operator', 'system', 'tier', 'kind', 'currency', 'status', 'min', 'max', 'hist', 'radius'].filter(k => F[k]).length;
+const filterCount = () => ['country', 'city', 'operator', 'system', 'kind', 'currency', 'status', 'min', 'max', 'hist', 'radius'].filter(k => F[k]).length + (F.tiers.length ? 1 : 0);
 
 // ---------- Sparkline ----------
 function spark(id) {
@@ -252,9 +261,10 @@ V.vergleich = () => {
   return `<h1>Historischer Vergleich</h1>
   <div class="note"><b>So ist die Perzentilposition zu lesen:</b> 90 % bedeutet nur, dass der aktuelle Stand mindestens so hoch ist wie etwa 90 % der bisher veröffentlichten Auszahlungen dieser Anlage. Es bedeutet <b>nicht</b>, dass der Jackpot mit 90 % Wahrscheinlichkeit bald fällt. Bei zufallsbasierten Jackpots ist weder ein hoher Stand noch eine lange Zeit seit dem letzten Gewinn ein Beleg für eine höhere Gewinnchance. Ausgewertet wird erst ab ${MIN_N.percentile} veröffentlichten Auszahlungen derselben Anlage; geschätzte Reset-Werte fließen nicht ein.</div>
   ${filterBar(false)}
-  <div class="scroll"><table class="stack"><thead><tr><th>Jackpot-Anlage</th><th>Casino oder Netzwerk</th><th class="n">Aktueller Stand</th><th class="n">Auszahlungen</th><th class="n">Durchschnitt</th><th class="n">Median</th><th class="n">Maximum</th><th class="n">Perzentilposition</th><th>Seit letzter Auszahlung</th><th>Datenbasis</th><th>Datenqualität</th></tr></thead><tbody>
+  ${tierCompare(list)}
+  <div class="scroll"><table class="stack"><thead><tr><th>Jackpot-Anlage</th><th>Stufe</th><th>Casino oder Netzwerk</th><th class="n">Aktueller Stand</th><th class="n">Auszahlungen</th><th class="n">Durchschnitt</th><th class="n">Median</th><th class="n">Maximum</th><th class="n">Perzentilposition</th><th>Seit letzter Auszahlung</th><th>Datenbasis</th><th>Datenqualität</th></tr></thead><tbody>
   ${list.map(x => { const v = payoutsOf(x).filter(p => p.currency === x.currency).map(p => p.amountMinor), d = describe(v), ok = v.length >= MIN_N.percentile, last = payoutsOf(x).map(p => p.date).sort().pop(), obs = DB.stats.jackpots?.[x.jackpotId]?.observations || 0, q = quality(x);
-    return `<tr data-href="#jackpot/${esc(x.jackpotId)}"><td><b>${esc(x.name)}</b>${tierTag(x)}</td><td data-l="Casino">${esc(ownerName(x))}</td><td class="n">${money(x.amountMinor, x.currency)}</td>
+    return `<tr data-href="#jackpot/${esc(x.jackpotId)}"><td><b>${esc(x.name)}</b></td><td data-l="Stufe">${esc(tierText(x))}</td><td data-l="Casino">${esc(ownerName(x))}</td><td class="n">${money(x.amountMinor, x.currency)}</td>
     <td class="n" data-l="Auszahlungen">${v.length}</td><td class="n" data-l="Durchschnitt">${d.n ? money(Math.round(d.mean), x.currency) : 'Nicht verfügbar'}</td><td class="n" data-l="Median">${d.n ? money(Math.round(d.median), x.currency) : 'Nicht verfügbar'}</td><td class="n" data-l="Maximum">${d.n ? money(d.max, x.currency) : 'Nicht verfügbar'}</td>
     <td class="n" data-l="Perzentil">${ok ? pct(pctPos(v, x.amountMinor)) : `Nicht auswertbar (n = ${v.length})`}</td><td data-l="Seit letzter">${last ? esc(rel(last)) : 'Nicht verfügbar'}</td>
     <td data-l="Datenbasis">${obs} Beobachtungen (${basisTier(obs)})</td><td data-l="Qualität">${q ? `${q.score} · ${esc(q.label)}` : 'Nicht auswertbar'}</td></tr>`; }).join('')}</tbody></table></div>`;
@@ -268,10 +278,11 @@ function groupStats(key) {
 }
 V.statistik = () => {
   const dim = F.statDim || 'casino';
-  const keyFn = { casino: p => p.casinoId ? (C[p.casinoId]?.name || p.casinoId) : null, betreiber: p => C[p.casinoId]?.operator || N[p.networkId]?.name, netzwerk: p => p.networkId ? N[p.networkId]?.name : null, anlage: p => p.name }[dim];
+  const keyFn = { casino: p => p.casinoId ? (C[p.casinoId]?.name || p.casinoId) : null, betreiber: p => C[p.casinoId]?.operator || N[p.networkId]?.name, netzwerk: p => p.networkId ? N[p.networkId]?.name : null, anlage: p => p.name, stufe: p => TIER_NAME[p.tier || DB.live.jackpots.find(j => j.jackpotId === p.jackpotId)?.tier || 'ohne'] }[dim];
   const rows = groupStats(keyFn);
   return `<h1>Statistik</h1><p class="lead">Kennzahlen aus veröffentlichten Auszahlungen. Vermutete Resets sind getrennt im Bereich Auszahlungen aufgeführt und fließen hier nicht ein. Datenlücken und unterschiedliche Beobachtungszeiträume sind zu beachten.</p>
-  <div class="filters"><label>Gruppieren nach<select data-f="statDim">${[['casino', 'Casino'], ['betreiber', 'Betreiber'], ['netzwerk', 'Jackpot-Netzwerk'], ['anlage', 'Spiel / Anlage']].map(([v, t]) => opt(v, t, dim)).join('')}</select></label></div>
+  <div class="filters"><label>Gruppieren nach<select data-f="statDim">${[['casino', 'Casino'], ['betreiber', 'Betreiber'], ['netzwerk', 'Jackpot-Netzwerk'], ['anlage', 'Spiel / Anlage'], ['stufe', 'Stufe']].map(([v, t]) => opt(v, t, dim)).join('')}</select></label></div>
+  ${tierStats()}
   ${rows.length ? `<div class="scroll"><table class="stack"><thead><tr><th>Gruppe</th><th class="n">n</th><th class="n">Mittelwert</th><th class="n">Median</th><th class="n">Min</th><th class="n">Max</th><th class="n">Std.-Abw.</th><th class="n">P25</th><th class="n">P75</th><th class="n">P90</th><th class="n">P95</th><th class="n">P99</th><th class="n">Ø Tage dazwischen</th><th>Zeitraum</th></tr></thead><tbody>
   ${rows.map(r => `<tr><td><b>${esc(r.k)}</b></td><td class="n">${r.n}</td><td class="n">${money(Math.round(r.d.mean), r.cur)}</td><td class="n">${money(Math.round(r.d.median), r.cur)}</td><td class="n">${money(r.d.min, r.cur)}</td><td class="n">${money(r.d.max, r.cur)}</td><td class="n">${r.d.sd != null ? money(Math.round(r.d.sd), r.cur) : '–'}</td><td class="n">${money(Math.round(r.d.p25), r.cur)}</td><td class="n">${money(Math.round(r.d.p75), r.cur)}</td><td class="n">${money(Math.round(r.d.p90), r.cur)}</td><td class="n">${money(Math.round(r.d.p95), r.cur)}</td><td class="n">${money(Math.round(r.d.p99), r.cur)}</td><td class="n">${r.gaps.n ? nf1.format(r.gaps.mean) : '–'}</td><td>${esc(date(new Date(r.from).toISOString()))} bis ${esc(date(new Date(r.to).toISOString()))}</td></tr>`).join('')}</tbody></table></div>
   <div class="grid2" style="margin-top:18px"><div class="panel"><h2>Verteilung der Auszahlungsbeträge</h2><div id="ch-hist" class="chart"></div></div><div class="panel"><h2>Boxplot je Gruppe (ab ${MIN_N.boxplot} Werten)</h2><div id="ch-box" class="chart"></div></div></div>
@@ -356,13 +367,14 @@ V.jackpot = async id => {
   const M = m => m == null ? 'Nicht verfügbar' : money(Math.round(m), x.currency);
   return `<p><a href="#live">← Live-Stände</a></p><h1>${esc(x.name)}</h1><p class="lead">${esc(ownerName(x))}${x.networkId ? ` · Netzwerk mit ${sitesOf(x).length} bestätigten Standorten${sitesOf(x).length ? ': ' + esc(sitesOf(x).map(c => c.city).join(', ')) : ''}` : ''} · ${esc(fam(x.name))}</p>
   <div class="kpis">${kpi('Aktueller Stand', money(x.amountMinor, x.currency), 'abgerufen ' + esc(rel(x.fetchedAt)), 'gold')}${kpi('Letzte Änderung', x.lastChangedAt ? esc(rel(x.lastChangedAt)) : 'Nicht verfügbar', x.prevAmountMinor != null ? delta(x.amountMinor - x.prevAmountMinor, x.currency) : '')}${kpi('Beobachtungen', nf0.format(pts.length), basisTier(pts.length))}${kpi('Datenqualität', q ? q.score + ' / 100' : 'Nicht auswertbar', q ? esc(q.label) : '')}</div>
+  ${x.tier ? tierPanel(x) : ''}
   <div class="panel"><h2>Verlauf des Stands</h2><div class="seg" role="group" aria-label="Zeitraum">${[['1', '24 Std.'], ['7', '7 Tage'], ['30', '30 Tage'], ['90', '90 Tage'], ['182', '6 Monate'], ['365', '1 Jahr'], ['1095', '3 Jahre'], ['all', 'Gesamt']].map(([k, t2]) => `<button data-range="${k}" aria-pressed="${settings.range === k}">${t2}</button>`).join('')}</div>
    <div id="ch-line" class="chart" style="margin-top:10px"></div><p class="meta">Goldene Linie: beobachtete Stände. Lücken über 6 Std. ohne Messwert werden nicht verbunden. Rot: vermutete Resets (Schätzwert). Grün: veröffentlichte Auszahlungen.</p></div>
   <div class="panel"><h2>Statistik der veröffentlichten Auszahlungen</h2>${d.n ? `<div class="kpis">${[['Anzahl', d.n], ['Mittelwert', M(d.mean)], ['Median', M(d.median)], ['Minimum', M(d.min)], ['Maximum', M(d.max)], ['Std.-Abw.', M(d.sd)], ['Varianz', d.variance != null ? nf0.format(d.variance / 1e4) : 'Nicht verfügbar'], ['Unteres Quartil', M(d.p25)], ['Oberes Quartil', M(d.p75)], ['IQR', M(d.iqr)], ['P10', M(d.p10)], ['P90', M(d.p90)], ['P95', M(d.p95)], ['P99', M(d.p99)], ['Ø Tage dazwischen', gaps.n ? nf1.format(gaps.mean) : '–'], ['Median Tage', gaps.n ? nf1.format(gaps.median) : '–'], ['Kürzestes Intervall', gaps.n ? nf1.format(gaps.min) + ' Tage' : '–'], ['Längstes Intervall', gaps.n ? nf1.format(gaps.max) + ' Tage' : '–']].map(([a, b]) => stat(a, b)).join('')}</div>` : '<div class="empty">Für diese Anlage ist keine veröffentlichte Auszahlung bekannt. Es werden keine Werte erfunden.</div>'}
    <p class="meta">Wachstum laut Beobachtung: ${rate != null ? money(Math.round(rate), x.currency) + ' je Stunde, ' + money(Math.round(rate * 24), x.currency) + ' je Tag' : 'Nicht verfügbar (zu wenige Messungen)'}.</p>
    ${d.n >= MIN_N.percentile ? `<p>Perzentilposition des aktuellen Stands: <b>${pct(pctPos(v, x.amountMinor))}</b> der veröffentlichten Auszahlungen liegen darunter. Das ist keine Wahrscheinlichkeit.</p>` : ''}
    <div class="grid2"><div><h3>Histogramm</h3><div id="ch-jh" class="chart sm"></div></div><div><h3>Verteilungsfunktion</h3><div id="ch-cdf" class="chart sm"></div></div></div></div>
-  <div class="panel"><h2>Vermutete Resets (${ev.length})</h2>${ev.length ? `<table class="stack"><tbody>${ev.map(e => `<tr><td>${esc(e.type)}</td><td class="n">${money(e.lastBefore.amountMinor, e.currency)} → ${money(e.firstAfter.amountMinor, e.currency)}</td><td>${esc(dateTime(e.earliest))} bis ${esc(dateTime(e.latest))}</td></tr>`).join('')}</tbody></table>` : '<p class="meta">Keine.</p>'}</div>
+  <div class="panel"><h2>Vermutete Resets (${ev.length})</h2>${ev.length ? `<table class="stack"><tbody>${ev.map(e => `<tr><td><b>Vermuteter Reset</b> (keine bestätigte Auszahlung)<div class="meta">${esc(e.type)}</div></td><td class="n">${money(e.lastBefore.amountMinor, e.currency)} → ${money(e.firstAfter.amountMinor, e.currency)}</td><td>${esc(dateTime(e.earliest))} bis ${esc(dateTime(e.latest))}</td></tr>`).join('')}</tbody></table>` : '<p class="meta">Keine.</p>'}</div>
   <div class="panel"><h2>Quelle</h2><p>${link(s?.url, s?.label)} · <span class="dot s-${statusColor(s)}"></span>${esc(s?.status || '')} · Abrufintervall ${s?.intervalMin ? s.intervalMin + ' Min.' : 'manuell'} · Rohwert „${esc(x.rawValue)}“ · Prüfung: ${esc(x.validationStatus)}</p>
    ${q ? `<h3>Datenqualität im Detail</h3><div class="bars">${q.parts.map(p => `<div class="b"><span>${esc(p.name)} (Gewicht ${nf0.format(p.weight * 100)} %)<i style="width:${p.value}%"></i></span><span class="num">${p.value}</span></div>`).join('')}</div><p class="meta">Bewertet nur die Daten, nie eine Gewinnchance.</p>` : ''}</div>`;
 };
@@ -426,11 +438,42 @@ V.karte.after = () => {
   map.addLayer(cl);
   if (h) { L.circleMarker([h.lat, h.lon], { radius: 6, color: '#38BDF8' }).addTo(map); if (F.radius) L.circle([h.lat, h.lon], { radius: Number(F.radius) * 1000, color: '#38BDF8', fill: false }).addTo(map); }
 };
+// ---------- Stufen ----------
+// Tabelle: je Anlage und Standort die Standardstufen. Fehlt eine Stufe in der Quelle, steht „nicht veröffentlicht“.
+const tierCell = (xs, t) => { const y = xs.find(z => z.tier === t); return y ? `<a href="#jackpot/${esc(y.jackpotId)}">${money(y.amountMinor, y.currency)}</a>` : '<span class="meta">nicht veröffentlicht</span>'; };
+function tierGroups(list) { const g = new Map(); list.filter(x => x.tier).forEach(x => { const k = sysKey(x); if (!g.has(k)) g.set(k, []); g.get(k).push(x); }); return [...g.values()]; }
+function tierMatrix(list = filtered()) {
+  const groups = tierGroups(list).sort((a, b) => Math.max(...b.map(x => x.amountMinor)) - Math.max(...a.map(x => x.amountMinor)));
+  return `<div class="panel"><h2>Stufen je Anlage und Standort (${groups.length})</h2><p class="meta">Jede Stufe hat ihren eigenen Stand und Verlauf. „nicht veröffentlicht“ heißt: Die Quelle zeigt diese Stufe nicht. Ob es sie an der Anlage gibt, ist damit nicht gesagt. Werte werden nie ergänzt oder geschätzt.</p>
+  ${groups.length ? `<div class="scroll"><table class="stack"><thead><tr><th>Anlage</th><th>Casino oder Netzwerk</th>${STD_TIERS.map(t => `<th class="n">${TIER_NAME[t]}</th>`).join('')}<th>Weitere Stufen</th></tr></thead><tbody>
+  ${groups.map(xs => { const x = xs[0], other = xs.filter(z => z.tier === 'other'); return `<tr><td><b>${esc(x.system || x.name)}</b></td><td data-l="Casino">${esc(ownerName(x))}</td>${STD_TIERS.map(t => `<td class="n" data-l="${TIER_NAME[t]}">${tierCell(xs, t)}</td>`).join('')}<td data-l="Weitere">${other.length ? other.map(z => `<a href="#jackpot/${esc(z.jackpotId)}">${esc(z.tierLabel)}: ${money(z.amountMinor, z.currency)}</a>`).join('<br>') : '–'}</td></tr>`; }).join('')}</tbody></table></div>` : '<div class="empty">Keine Anlage mit Stufenangabe in dieser Auswahl.</div>'}</div>`;
+}
+function tierPanel(x) {
+  const xs = siblings(x);
+  return `<div class="panel"><h2>Stufen dieser Anlage</h2><div class="kpis">${STD_TIERS.map(t => { const y = xs.find(z => z.tier === t); return y ? kpi(TIER_NAME[t] + (y.jackpotId === x.jackpotId ? ' (diese Seite)' : ''), money(y.amountMinor, y.currency), `<a href="#jackpot/${esc(y.jackpotId)}">Verlauf</a>`, y.jackpotId === x.jackpotId ? 'gold' : '') : kpi(TIER_NAME[t], 'nicht veröffentlicht', 'Quelle zeigt diese Stufe nicht'); }).join('')}${xs.filter(z => z.tier === 'other').map(y => kpi(y.tierLabel, money(y.amountMinor, y.currency), `<a href="#jackpot/${esc(y.jackpotId)}">Verlauf</a>`)).join('')}</div>
+  <p class="meta">Jede Stufe wird getrennt erfasst. Ein Rückgang wird pro Stufe als vermuteter Reset markiert, nie als bestätigte Auszahlung.</p></div>`;
+}
+// Aktuelle Stände je Stufe (beschreibend, getrennt nach Währung) und vermutete Resets je Stufe
+function tierRows(list) {
+  const g = {}; list.filter(x => !x.floor).forEach(x => { const k = tierKey(x) + '|' + x.currency; (g[k] ||= []).push(x.amountMinor); });
+  return TIER_ORDER.flatMap(t => Object.keys(g).filter(k => k.startsWith(t + '|')).sort().map(k => ({ t, cur: k.split('|')[1], d: describe(g[k]) })));
+}
+function tierStats() {
+  const rows = tierRows(DB.live.jackpots), evc = {}; DB.events.forEach(e => { const k = e.tier || DB.live.jackpots.find(j => j.jackpotId === e.jackpotId)?.tier || 'ohne'; evc[k] = (evc[k] || 0) + 1; });
+  return `<div class="panel"><h2>Aktuelle Stände je Stufe</h2><p class="meta">Beschreibt die zuletzt veröffentlichten Stände aller Anlagen, getrennt nach Stufe und Währung. Keine Aussage über Gewinnchancen.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Stufe</th><th>Währung</th><th class="n">Anzahl</th><th class="n">Median</th><th class="n">Mittelwert</th><th class="n">Min</th><th class="n">Max</th><th class="n">P25</th><th class="n">P75</th><th class="n">Vermutete Resets</th></tr></thead><tbody>
+  ${rows.map(r => `<tr><td><b>${esc(TIER_NAME[r.t])}</b></td><td data-l="Währung">${esc(r.cur)}</td><td class="n" data-l="Anzahl">${r.d.n}</td><td class="n" data-l="Median">${money(Math.round(r.d.median), r.cur)}</td><td class="n" data-l="Mittelwert">${money(Math.round(r.d.mean), r.cur)}</td><td class="n" data-l="Min">${money(r.d.min, r.cur)}</td><td class="n" data-l="Max">${money(r.d.max, r.cur)}</td><td class="n" data-l="P25">${money(Math.round(r.d.p25), r.cur)}</td><td class="n" data-l="P75">${money(Math.round(r.d.p75), r.cur)}</td><td class="n" data-l="Resets">${evc[r.t] || 0}</td></tr>`).join('')}</tbody></table></div></div>`;
+}
+function tierCompare(list) {
+  const rows = tierRows(list);
+  return rows.length ? `<div class="panel"><h2>Vergleich je Stufe</h2><p class="meta">Spanne der aktuellen Stände je Stufe in dieser Auswahl. Die Perzentilposition je Anlage steht in der Tabelle darunter.</p><div class="kpis">${rows.map(r => kpi(`${TIER_NAME[r.t]} · ${r.cur} (${r.d.n})`, money(Math.round(r.d.median), r.cur), `Median · ${money(r.d.min, r.cur)} bis ${money(r.d.max, r.cur)}`)).join('')}</div></div>` : '';
+}
 V.anlagen = () => {
   const g = {}; DB.live.jackpots.forEach(x => { const f = fam(x.name); (g[f] ||= []).push(x); });
   const rows = Object.entries(g).sort((a, b) => b[1].length - a[1].length);
   return `<h1>Jackpot-Anlagen</h1><p class="lead">Systeme, wie sie in den Quellen benannt sind. Die Zuordnung zu einem System erfolgt nur über den veröffentlichten Namen; Hersteller nur, wenn belegt.</p>
   <div class="panel"><h2>Netzwerke</h2><div class="scroll"><table class="stack"><thead><tr><th>Netzwerk</th><th>Typ</th><th>Hersteller</th><th>Bestätigte Standorte</th><th>Regeln / Beleg</th></tr></thead><tbody>${DB.networks.map(n => `<tr><td><b>${esc(n.name)}</b>${n.note ? `<div class="meta">${esc(n.note)}</div>` : ''}</td><td>${esc(n.type)}</td><td>${esc(n.manufacturer || 'Nicht verfügbar')}</td><td>${n.casinoIds.length ? esc(n.casinoIds.map(id => C[id]?.city || id).join(', ')) : 'Nicht bestätigt'}</td><td>${link(n.verifiedRulesSource, 'Beleg')}</td></tr>`).join('')}</tbody></table></div></div>
+  ${tierMatrix()}
   <div class="panel"><h2>Systeme</h2><div class="scroll"><table class="stack"><thead><tr><th>System</th><th class="n">Jackpots</th><th class="n">Casinos</th><th>Länder</th><th class="n">Höchster Stand</th></tr></thead><tbody>
   ${rows.map(([f, xs]) => { const top = [...xs].sort((a, b) => b.amountMinor - a.amountMinor)[0]; return `<tr data-sys="${esc(f)}"><td><b>${esc(f)}</b></td><td class="n">${xs.length}</td><td class="n">${new Set(xs.flatMap(x => sitesOf(x).map(c => c.id))).size}</td><td>${esc(uniq(xs.map(countryOf)).join(', '))}</td><td class="n">${money(top.amountMinor, top.currency)}</td></tr>`; }).join('')}</tbody></table></div></div>`;
 };
@@ -452,10 +495,10 @@ const csvCell = v => { const s = String(v ?? ''); return /[;"\n]/.test(s) ? '"' 
 function toCSV(rows, cols, de) { return '﻿' + [cols.map(c => c[0]).join(';'), ...rows.map(r => cols.map(([, f, type]) => { let v = f(r); if (type === 'money' && v != null) v = de ? nf2.format(v / 100) : (v / 100).toFixed(2); if (type === 'num' && v != null && de) v = String(v).replace('.', ','); return csvCell(v); }).join(';'))].join('\r\n'); }
 const EXPORTS = {
   casinos: ['Casino-Datenbank', () => DB.casinos, [['id', c => c.id], ['name', c => c.name], ['typ', c => c.type], ['land', c => c.country], ['stadt', c => c.city], ['betreiber', c => c.operator], ['lat', c => c.lat, 'num'], ['lon', c => c.lon, 'num'], ['webseite', c => c.website], ['lizenzstatus', c => c.licenceStatus], ['aufsicht', c => c.authority], ['lizenzquelle', c => c.licenceSource], ['status', c => c.status], ['jackpotdaten', c => c.jackpotStatus], ['geprueft', c => c.lastVerified]]],
-  live: ['Aktuelle Jackpotstände', () => DB.live.jackpots, [['jackpotId', x => x.jackpotId], ['name', x => x.name], ['stufe', x => x.tier], ['casinoId', x => x.casinoId], ['networkId', x => x.networkId], ['betrag', x => x.amountMinor, 'money'], ['waehrung', x => x.currency], ['abgerufen_utc', x => x.fetchedAt], ['quelle_aktualisiert', x => x.sourceUpdatedAt], ['letzte_aenderung_utc', x => x.lastChangedAt], ['quelle', x => x.sourceId], ['quellenstatus', x => S[x.sourceId]?.status], ['quelle_url', x => S[x.sourceId]?.url], ['pruefung', x => x.validationStatus]]],
+  live: ['Aktuelle Jackpotstände', () => DB.live.jackpots, [['jackpotId', x => x.jackpotId], ['name', x => x.name], ['stufe', x => x.tier || 'ohne'], ['stufe_original', x => x.tierLabel], ['anlage', x => x.system], ['casinoId', x => x.casinoId], ['networkId', x => x.networkId], ['betrag', x => x.amountMinor, 'money'], ['waehrung', x => x.currency], ['abgerufen_utc', x => x.fetchedAt], ['quelle_aktualisiert', x => x.sourceUpdatedAt], ['letzte_aenderung_utc', x => x.lastChangedAt], ['quelle', x => x.sourceId], ['quellenstatus', x => S[x.sourceId]?.status], ['quelle_url', x => S[x.sourceId]?.url], ['pruefung', x => x.validationStatus]]],
   anlagen: ['Jackpot-Anlagen', () => DB.live.jackpots, [['jackpotId', x => x.jackpotId], ['name', x => x.name], ['system', x => fam(x.name)], ['kategorie', x => x.networkId ? 'Netzwerk' : 'Einzelstandort'], ['casino_oder_netzwerk', x => ownerName(x)], ['waehrung', x => x.currency], ['quelle', x => x.sourceId]]],
   payouts: ['Veröffentlichte Auszahlungen', () => DB.payouts, [['payoutId', p => p.payoutId], ['casinoId', p => p.casinoId], ['name', p => p.name], ['betrag', p => p.amountMinor, 'money'], ['waehrung', p => p.currency], ['datum', p => p.date], ['uhrzeit', p => p.time], ['status', p => p.status], ['quelle', p => p.source], ['quelle_url', p => p.sourceUrl], ['erfasst_utc', p => p.addedAt]]],
-  events: ['Vermutete Resets', () => DB.events, [['eventId', e => e.eventId], ['jackpotId', e => e.jackpotId], ['einstufung', e => e.type], ['stand_davor_schaetzwert', e => e.lastBefore.amountMinor, 'money'], ['stand_danach', e => e.firstAfter.amountMinor, 'money'], ['waehrung', e => e.currency], ['fruehestens_utc', e => e.earliest], ['spaetestens_utc', e => e.latest], ['bestaetigt', e => e.confirmed ? 'ja' : 'nein'], ['quelle', e => e.sourceId]]],
+  events: ['Vermutete Resets', () => DB.events, [['eventId', e => e.eventId], ['jackpotId', e => e.jackpotId], ['einstufung', e => e.type], ['stand_davor_schaetzwert', e => e.lastBefore.amountMinor, 'money'], ['stand_danach', e => e.firstAfter.amountMinor, 'money'], ['waehrung', e => e.currency], ['fruehestens_utc', e => e.earliest], ['spaetestens_utc', e => e.latest], ['bestaetigt', e => e.confirmed ? 'ja' : 'nein'], ['stufe', e => e.tier || 'ohne'], ['stufe_original', e => e.tierLabel], ['kennzeichnung', () => 'vermuteter Reset, keine bestätigte Auszahlung'], ['quelle', e => e.sourceId]]],
   sources: ['Quellenübersicht', () => DB.sources, [['id', s => s.id], ['name', s => s.label], ['url', s => s.url], ['status', s => s.status], ['intervall_min', s => s.intervalMin], ['versuche', s => s.attempts], ['erfolge', s => s.successes], ['letzter_erfolg_utc', s => s.lastSuccessAt], ['letzter_fehler', s => s.lastError], ['grundlage', s => s.usageBasis]]],
   quality: ['Datenqualitätsbericht', () => DB.live.jackpots, [['jackpotId', x => x.jackpotId], ['name', x => x.name], ['score', x => quality(x)?.score], ['einstufung', x => quality(x)?.label || 'Nicht auswertbar'], ['beobachtungen', x => DB.stats.jackpots?.[x.jackpotId]?.observations], ['quelle', x => x.sourceId], ['quellenstatus', x => S[x.sourceId]?.status], ['abgerufen_utc', x => x.fetchedAt], ['waehrung', x => x.currency]]]
 };
@@ -511,6 +554,7 @@ window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); }
 // ---------- Ereignisse ----------
 document.addEventListener('change', e => {
   const t = e.target, f = t.dataset?.f;
+  if (t.dataset?.ftier) { const k = t.dataset.ftier; F.tiers = t.checked ? [...new Set([...F.tiers, k])] : F.tiers.filter(x => x !== k); saveF(); return render(); }
   if (f === 'home') { const c = C[t.value]; if (c) { Object.assign(settings, { homeLat: c.lat, homeLon: c.lon, homeLabel: c.city }); saveSettings(); } return render(); }
   if (f) { F[f] = t.value; saveF(); return render(); }
   if (t.id === 's-home') { const c = C[t.value]; if (c) Object.assign(settings, { homeLat: c.lat, homeLon: c.lon, homeLabel: c.city }); }
@@ -530,7 +574,7 @@ document.addEventListener('click', async e => {
     const [t, rows, cols] = EXPORTS[k]; return fm === 'json' ? save(`jme-${k}-${stamp}.json`, JSON.stringify({ exportiert: new Date().toISOString(), datensatz: t, daten: rows() }, null, 1), 'application/json') : save(`jme-${k}-${stamp}${fm === 'de' ? '-excel' : ''}.csv`, toCSV(rows(), cols, fm === 'de'), 'text/csv;charset=utf-8'); }
   const a = e.target.closest('[data-act]');
   if (a) { const act = a.dataset.act;
-    if (act === 'reset') { Object.assign(F, { q: '', country: '', city: '', operator: '', casino: '', system: '', tier: '', kind: '', currency: '', status: '', min: '', max: '', hist: '', radius: '' }); $('#gsearch').value = ''; saveF(); return render(); }
+    if (act === 'reset') { Object.assign(F, { q: '', country: '', city: '', operator: '', casino: '', system: '', tiers: [], kind: '', currency: '', status: '', min: '', max: '', hist: '', radius: '' }); $('#gsearch').value = ''; saveF(); return render(); }
     if (act === 'print') return window.print();
     if (act === 'clearfav') { favs.clear(); LS.set('jme-favs', []); return render(); }
     if (act === 'clearhome') { Object.assign(settings, { homeLat: null, homeLon: null, homeLabel: '' }); saveSettings(); return render(); }

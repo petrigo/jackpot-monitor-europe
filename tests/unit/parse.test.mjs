@@ -21,14 +21,49 @@ test('Partouche-Gewinnliste: Datum, Uhrzeit, Betrag', () => {
   assert.equal(w[1].amount, 2000);
 });
 test('Casino-Zuordnung über Ortsnamen', () => { assert.equal(findCasino('Spielbank Bad Wiessee', 'DE')?.id, 'by-badwiessee'); assert.equal(findCasino('Grand Casino Baden', 'DE'), null); });
-import { genericParse, tierOf } from '../../collectors/parse.mjs';
-test('Stufen: Major und Grand derselben Anlage werden getrennt erfasst', () => {
-  const t = 'Cash Connection\nGrand\n12.345,67 €\nMajor\n1.234,50 €\nLion Link\nMajor\n2.500,00 €';
-  const r = genericParse(t, { country: 'DE', defaultCasino: 'by-badwiessee', defaultCurrency: 'EUR' });
-  assert.deepEqual(r.map(x => [x.name, x.amount]), [['Cash Connection Grand', 12345.67], ['Cash Connection Major', 1234.5], ['Lion Link Major', 2500]]);
-  assert.equal(tierOf('Blazing 7 Major'), 'Major'); assert.equal(tierOf('Grand Jackpot (xtension)'), 'Grand'); assert.equal(tierOf('Swiss Jackpot'), null);
+import { genericParse, tierOf, tierInfo } from '../../collectors/parse.mjs';
+const P = (t, o = {}) => genericParse(t, { country: 'DE', defaultCasino: 'by-badwiessee', defaultCurrency: 'EUR', ...o });
+const rows = r => r.map(x => [x.name, x.amount]);
+
+test('Stufen: Normalisierung mit Originalbezeichnung', () => {
+  assert.deepEqual(tierInfo('Cash Connection Major'), { tier: 'major', tierLabel: 'Major', system: 'Cash Connection' });
+  assert.deepEqual(tierInfo('Grand Jackpot (xtension)'), { tier: 'grand', tierLabel: 'Grand', system: 'xtension' });
+  assert.deepEqual(tierInfo('Cash Connection Mega'), { tier: 'other', tierLabel: 'Mega', system: 'Cash Connection' });
+  assert.equal(tierInfo('Bonus Jackpot').tier, 'other');
+  assert.equal(tierInfo('Lion Link Mini').tier, 'mini');
+  assert.equal(tierInfo('Swiss Jackpot'), null);
+  // Spielnamen sind keine Stufen
+  assert.equal(tierInfo('Mega Moolah'), null);
+  assert.equal(tierInfo('Mystery of the Lamp Grand Jackpot').tier, 'grand');
+  assert.equal(tierOf('Blazing 7 Major'), 'Major');
 });
-test('Stufen: kleine Mini-Stände werden mit Stufenname übernommen', () => {
-  const r = genericParse('Lion Link\nMinor\n85,00 €\nMini\n12,50 €', { country: 'DE', defaultCasino: 'by-badwiessee', defaultCurrency: 'EUR' });
-  assert.deepEqual(r.map(x => [x.name, x.amount]), [['Lion Link Minor', 85], ['Lion Link Mini', 12.5]]);
+
+test('Mehrstufige Seite: vier Stufen je Anlage, zwei Anlagen, jede Stufe getrennt', () => {
+  const t = 'Jackpots\nCash Connection\nGrand\n12.345,67 €\nMajor\n1.234,50 €\nMinor\n234,00 €\nMini\n23,40 €\nLion Link\nGrand\n22.000,00 €\nMajor\n2.500,00 €\nMinor\n310,00 €\nMini\n41,00 €';
+  assert.deepEqual(rows(P(t)), [['Cash Connection Grand', 12345.67], ['Cash Connection Major', 1234.5], ['Cash Connection Minor', 234], ['Cash Connection Mini', 23.4],
+    ['Lion Link Grand', 22000], ['Lion Link Major', 2500], ['Lion Link Minor', 310], ['Lion Link Mini', 41]]);
+});
+
+test('Mehrstufige Seite: Stufe und Betrag in einer Zeile', () => {
+  const t = 'Bell Link\nGrand: 31.500,00 €\nMajor: 2.325,50 €\nMinor: 512,00 €';
+  const r = P(t);
+  assert.deepEqual(r.map(x => tierInfo(x.name)?.tier), ['grand', 'major', 'minor']);
+  assert.deepEqual(r.map(x => x.amount), [31500, 2325.5, 512]);
+});
+
+test('Mehrstufige Seite: Schweizer Schreibweise und Mega/Bonus-Stufen', () => {
+  const t = "Grand Casino Baden\nMystery Jackpot Anlage\nMega\nCHF 105'759.20\nMajor\nCHF 8'112.90\nBonus\nCHF 950.00";
+  const r = genericParse(t, { country: 'CH', defaultCasino: 'ch-baden', defaultCurrency: 'CHF' });
+  assert.deepEqual(r.map(x => [tierInfo(x.name)?.tierLabel, x.amount, x.currency]), [['Mega', 105759.2, 'CHF'], ['Major', 8112.9, 'CHF'], ['Bonus', 950, 'CHF']]);
+});
+
+test('Nicht veröffentlichte Stufen werden nicht erfunden', () => {
+  const r = P('Magic Link\nGrand\n9.876,00 €\nMini\n15,00 €');
+  assert.deepEqual(rows(r), [['Magic Link Grand', 9876], ['Magic Link Mini', 15]]);
+  assert.ok(!r.some(x => /Major|Minor/.test(x.name)));
+});
+
+test('Kleine Stände: mit Stufenname ab 5 €, darunter nicht; ohne Stufe erst ab 50 €', () => {
+  const r = P('Lion Link\nMinor\n85,00 €\nMini\n12,50 €\nWild Link\nMini\n4,00 €\nKleinpreis\n20,00 €');
+  assert.deepEqual(rows(r), [['Lion Link Minor', 85], ['Lion Link Mini', 12.5]]);
 });

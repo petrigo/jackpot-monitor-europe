@@ -51,8 +51,8 @@ function isAmountLine(line) {
   const m = AMOUNT_RE.exec(line);
   if (!m) return null;
   const rest = line.replace(m[0], '').replace(/[^A-Za-zÄÖÜäöüß]/g, '');
-  // Zeile ist (fast) nur ein Betrag
-  if (rest.length > 6) return null;
+  // Zeile ist (fast) nur ein Betrag. „Grand: 31.500 €“ ist eine Stufe mit Betrag, keine reine Betragszeile.
+  if (rest.length > 6 || isTierOnly(rest)) return null;
   const cur = m[1] || m[3] || '';
   return { amount: parseAmount(m[2]), currency: /CHF|Fr/.test(cur) ? 'CHF' : (cur ? 'EUR' : null) };
 }
@@ -67,13 +67,29 @@ function isNoise(line) {
   return /^(stand|mindest|min\.|geräte|anzahl|jackpot-?stand|aktuell|datum|betrag|währung|chf|eur|€)\b/i.test(line);
 }
 
-// Jackpot-Stufen (Grand, Major, Minor …). Mehrstufige Anlagen zeigen oft nur das Stufenwort über dem Betrag.
-export const TIERS = ['Grand', 'Major', 'Minor', 'Mini', 'Maxi', 'Midi', 'Mega', 'Super', 'Mystery'];
-const TIER_RE = new RegExp('\\b(' + TIERS.join('|') + ')\\b', 'i');
-export function tierOf(name) {
-  const m = TIER_RE.exec(name || ''); if (!m) return null;
-  return TIERS.find(t => t.toLowerCase() === m[1].toLowerCase());
+// Jackpot-Stufen. Mehrstufige Anlagen zeigen oft nur das Stufenwort über dem Betrag.
+// Normalisiert: grand, major, minor, mini, other. Die Originalbezeichnung bleibt in tierLabel erhalten.
+export const TIERS = ['Grand', 'Mega', 'Major', 'Minor', 'Mini', 'Maxi', 'Midi', 'Super', 'Bonus', 'Mystery', 'Progressive'];
+export const TIER_NORM = ['grand', 'major', 'minor', 'mini'];
+const TIER_G = new RegExp('\\b(' + TIERS.join('|') + ')\\b', 'gi');
+// Liefert {tier, tierLabel, system} oder null, wenn der Name keine Stufe enthält.
+export function tierInfo(name) {
+  const str = String(name || '').replace(/\s*\([^)]*\)\s*$/, '');
+  // Standardstufen zählen überall im Namen; andere Wörter (Mystery, Mega, Bonus …) nur am Ende, sonst sind sie Teil
+  // des Spielnamens („Mystery of the Lamp“, „Mega Moolah“).
+  const hits = [...str.matchAll(TIER_G)].filter(m => TIER_NORM.includes(m[1].toLowerCase()) || /^\s*(jackpots?)?\s*$/i.test(str.slice(m.index + m[1].length)))
+    .map(m => TIERS.find(t => t.toLowerCase() === m[1].toLowerCase()));
+  if (!hits.length) return null;
+  const std = hits.filter(t => TIER_NORM.includes(t.toLowerCase()));
+  const label = std.length ? std[std.length - 1] : hits[hits.length - 1];
+  const norm = TIER_NORM.includes(label.toLowerCase()) ? label.toLowerCase() : 'other';
+  let rest = String(name).replace(new RegExp('\\b' + label + '(\\s+jackpots?)?\\b', 'i'), ' ');
+  const outside = rest.replace(/\([^)]*\)|\[[^\]]*\]/g, ' ').replace(/\s+/g, ' ').trim();
+  rest = outside || rest.replace(/[()\[\]]/g, ' ');
+  const system = rest.replace(/\s*[-–:]\s*$/, '').replace(/^\s*[-–:]\s*/, '').replace(/\s+/g, ' ').trim();
+  return { tier: norm, tierLabel: label, system: system || String(name) };
 }
+export const tierOf = name => tierInfo(name)?.tierLabel ?? null;
 export const isTierOnly = line => new RegExp('^(' + TIERS.join('|') + ')(\\s+(jackpot|level|stufe))?\\s*:?$', 'i').test((line || '').trim());
 
 // Allgemeiner Parser: Jede Zeile mit nur einem Betrag wird ein Jackpot;
@@ -95,22 +111,23 @@ export function genericParse(text, { country, defaultCasino, defaultCurrency, mi
         if (isCasinoLabel(lines[j], country)) continue; // reine Standortzeile, Name steht darüber
         name = lines[j]; nameIdx = j; break;
       }
-      // Nur „Major“ o. Ä. über dem Betrag: Anlagenname weiter oben suchen, sonst würden
-      // gleich benannte Stufen verschiedener Anlagen zusammenfallen.
-      if (name && isTierOnly(name)) {
-        for (let j = nameIdx - 1; j >= Math.max(0, nameIdx - 16); j--) {
-          const l = lines[j];
-          if (isAmountLine(l) || isTierOnly(l) || isNoise(l) || isCasinoLabel(l, country)) continue;
-          name = l.replace(/\s*[:\-–]\s*$/, '') + ' ' + name.replace(/\s*:$/, ''); break;
-        }
-      }
     } else {
       // "Name ........ 12.345,67 €" in einer Zeile
-      const m = /^(.{3,80}?)\s*[:\-–]?\s*((?:€|CHF|EUR)\s*)?(\d{1,3}(?:[.,'’]\d{3})+(?:[.,]\d{2})?)\s*(€|EUR|CHF)?\s*$/.exec(line);
+      const m = /^(.{3,80}?)\s*[:\-–]?\s*((?:€|CHF|EUR)\s*)?(\d{1,3}(?:[.,'’]\d{3})+(?:[.,]\d{2})?|\d{1,6}[.,]\d{2})\s*(€|EUR|CHF)?\s*$/.exec(line);
       if (m && /[A-Za-z]/.test(m[1])) {
-        name = m[1];
+        name = m[1]; nameIdx = i;
         const cur = (m[2] || m[4] || '').trim();
         amt = { amount: parseAmount(m[3]), currency: cur === 'CHF' ? 'CHF' : (cur ? 'EUR' : null) };
+      }
+    }
+    // Nur „Major“ o. Ä. als Name: Anlagenname weiter oben suchen, sonst würden
+    // gleich benannte Stufen verschiedener Anlagen zusammenfallen.
+    if (name && isTierOnly(name.replace(/\s*[:\-–]\s*$/, ''))) {
+      for (let j = nameIdx - 1; j >= Math.max(0, nameIdx - 16); j--) {
+        const l = lines[j];
+        if (isAmountLine(l) || isTierOnly(l) || isNoise(l) || isCasinoLabel(l, country)) continue;
+        if (/^(.{1,40}?)\s*[:\-–]\s*\S*\d/.test(l) && isTierOnly(l.split(/[:\-–]/)[0])) continue; // „Major: 1.234 €“
+        name = l.replace(/\s*[:\-–]\s*$/, '') + ' ' + name.replace(/\s*[:\-–]\s*$/, ''); break;
       }
     }
     if (!amt || !name || amt.amount == null) continue;
