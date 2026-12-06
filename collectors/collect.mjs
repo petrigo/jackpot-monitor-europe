@@ -65,11 +65,13 @@ function tileText(pattern) {
     let el = img.parentElement, txt = '';
     while (el && el !== document.body) { txt = el.innerText || ''; const n = (txt.match(AMT) || []).length; if (n === 1) break; if (n > 1) { txt = ''; break; } el = el.parentElement; }
     const amt = (txt.match(AMT) || [])[0]; if (!amt) continue;
-    const base = decodeURIComponent(srcAttr.split('/').pop().split('?')[0]).replace(/\.[a-z]+$/i, '').replace(/[_-]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+    const base = decodeURIComponent(srcAttr.split('/').pop().split('?')[0]).replace(/\.[a-z]+$/i, '').replace(/[_-]+/g, ' ').replace(/\bmagig\b/i, 'magic').replace(/\b\w/g, c => c.toUpperCase());
     const tier = (txt.match(/\b(GRAND|MEGA|MAJOR|MINOR|MINI|MAXI|MIDI|SUPER|BONUS|MYSTERY)\b/i) || [])[1] || '';
     out.push(`${base}${tier ? ' ' + tier[0] + tier.slice(1).toLowerCase() : ''}`, amt); used.add(amt.replace(/\s/g, ''));
   }
-  const rest = ((document.body?.innerText || '').match(AMT) || []).filter(a => !used.has(a.replace(/\s/g, '')));
+  const num = a => a.replace(/[^\d.,]/g, '').replace(/[.,](?=\d{3}\b)/g, '').replace(',', '.');
+  const usedNum = new Set([...used].map(num));
+  const rest = ((document.body?.innerText || '').match(AMT) || []).filter(a => !usedNum.has(num(a)));
   if (rest.length) out.unshift('Jackpot', rest[0]);
   return out.join('\n');
 }
