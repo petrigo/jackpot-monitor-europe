@@ -70,7 +70,7 @@
  {
   "id": "grandcasino-luzern",
   "label": "Grand Casino Luzern",
-  "url": "https://www.grandcasinoluzern.ch/en/spielen",
+  "url": "https://www.grandcasinoluzern.ch/",
   "adapter": "text-v1",
   "method": "playwright",
   "intervalMin": 5,
@@ -82,7 +82,7 @@
   "defaultOwner": "ch-luzern",
   "enabled": true,
   "usageBasis": "Öffentliche Seite. robots.txt wird vor jedem Abruf geprüft. Nutzungsbedingungen noch nicht juristisch geprüft.",
-  "note": "Eigene Seite mit „Live-Jackpots“, Beträge kommen per Skript."
+  "note": "Startseite mit „Live-Jackpots“ (in CHF, ohne Gewähr), Beträge kommen per Skript. /en/spielen ist seit Dez. 2026 404."
  },
  {
   "id": "grandcasino-basel",
