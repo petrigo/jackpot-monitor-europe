@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T11:33:36.657Z",
+ "generatedAt": "2026-12-06T11:38:36.906Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 3,
@@ -43,11 +43,11 @@
    }
   },
   "jp-net-swiss-jackpot-swiss": {
-   "observations": 6,
+   "observations": 7,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 77,
+    "score": 75,
     "label": "Gute Datenqualität",
     "parts": [
      {
@@ -62,12 +62,12 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 12,
+      "value": 14,
       "weight": 0.15
      },
      {
       "name": "Abrufstabilität",
-      "value": 100,
+      "value": 89,
       "weight": 0.15
      },
      {
@@ -149,7 +149,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 88,
+      "value": 89,
       "weight": 0.15
      },
      {
@@ -641,7 +641,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 83,
+      "value": 86,
       "weight": 0.15
      },
      {
@@ -682,7 +682,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 83,
+      "value": 86,
       "weight": 0.15
      },
      {
@@ -1887,47 +1887,6 @@
     ]
    }
   },
-  "jp-ni-seevetal-magicjoker": {
-   "observations": 2,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 50,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 50,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 4,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-net-swiss-jackpot-lionlinkgrand": {
    "observations": 3,
    "resetEvents": 0,
@@ -2010,6 +1969,47 @@
     ]
    }
   },
+  "jp-ni-seevetal-magicjoker": {
+   "observations": 2,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 50,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 50,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 4,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-ch-luzern-risingtreasures": {
    "observations": 5,
    "resetEvents": 0,
@@ -2035,7 +2035,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 88,
+      "value": 89,
       "weight": 0.15
      },
      {
@@ -2322,7 +2322,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 88,
+      "value": 89,
       "weight": 0.15
      },
      {
@@ -2912,7 +2912,7 @@
     ]
    }
   },
-  "jp-ch-basel-huffnevenmoresuper": {
+  "jp-ch-basel-dragonjinlongjinbaogrand": {
    "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -2953,7 +2953,7 @@
     ]
    }
   },
-  "jp-ch-basel-dragonjinlongjinbaogrand": {
+  "jp-ch-basel-huffnevenmoresuper": {
    "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -4142,47 +4142,6 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-cashconnectioned2grand": {
-   "observations": 3,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 72,
-    "label": "Gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 6,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 75,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-by-garmisch-partenkirchencashconnection": {
    "observations": 2,
    "resetEvents": 0,
@@ -4250,6 +4209,47 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-net-swiss-jackpot-cashconnectioned2grand": {
+   "observations": 3,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 72,
+    "label": "Gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 6,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 75,
       "weight": 0.15
      },
      {
@@ -4347,7 +4347,7 @@
     ]
    }
   },
-  "jp-ch-basel-quickhitlinkgrand": {
+  "jp-net-swiss-jackpot-quickhitlinkgrand": {
    "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -4388,7 +4388,7 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-quickhitlinkgrand": {
+  "jp-ch-basel-quickhitlinkgrand": {
    "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -4967,7 +4967,7 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 74,
+    "score": 75,
     "label": "Gute Datenqualität",
     "parts": [
      {
@@ -4987,7 +4987,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 88,
+      "value": 89,
       "weight": 0.15
      },
      {
@@ -6381,7 +6381,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 88,
+      "value": 89,
       "weight": 0.15
      },
      {
@@ -10194,7 +10194,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 83,
+      "value": 86,
       "weight": 0.15
      },
      {
