@@ -1,1 +1,54 @@
-[]
+[
+ {
+  "eventId": "ev-jp-ch-bern-maniamembarclub-1796550706279",
+  "jackpotId": "jp-ch-bern-maniamembarclub",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "JACKPOT MANIA MEMBÄR-CLUB",
+  "casinoId": "ch-bern",
+  "networkId": null,
+  "sourceId": "grandcasino-bern",
+  "sourceUrl": "https://www.grandcasino-bern.ch/en/game/jackpots",
+  "currency": "CHF",
+  "type": "Unklarer Rückgang (lange Abruflücke)",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1143603,
+   "at": "2026-11-29T09:45:00Z"
+  },
+  "firstAfter": {
+   "amountMinor": 160535,
+   "at": "2026-12-06T09:51:46.279Z"
+  },
+  "earliest": "2026-11-29T09:45:00Z",
+  "latest": "2026-12-06T09:51:46.279Z",
+  "dropShare": 0.86
+ },
+ {
+  "eventId": "ev-jp-ch-bern-maniamini-1796550706279",
+  "jackpotId": "jp-ch-bern-maniamini",
+  "label": "vermuteter Reset",
+  "tier": "mini",
+  "tierLabel": "Mini",
+  "system": "JACKPOT MANIA",
+  "casinoId": "ch-bern",
+  "networkId": null,
+  "sourceId": "grandcasino-bern",
+  "sourceUrl": "https://www.grandcasino-bern.ch/en/game/jackpots",
+  "currency": "CHF",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 39954,
+   "at": "2026-11-29T09:45:00Z"
+  },
+  "firstAfter": {
+   "amountMinor": 29022,
+   "at": "2026-12-06T09:51:46.279Z"
+  },
+  "earliest": "2026-11-29T09:45:00Z",
+  "latest": "2026-12-06T09:51:46.279Z",
+  "dropShare": 0.274
+ }
+]
