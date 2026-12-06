@@ -61,6 +61,12 @@ async function getText(src) {
   try {
     await page.goto(src.url, { waitUntil: 'networkidle', timeout: src.timeoutMs || 45000 }).catch(() => {});
     await page.waitForTimeout(src.waitMs || 2000);
+    // Nachgeladene Bereiche (z. B. „Jackpots in unseren Spielbanken“) erscheinen oft erst beim Scrollen.
+    for (let i = 0; i < 12; i++) { await page.mouse.wheel(0, 900); await page.waitForTimeout(400); }
+    // Optional: Reiter/Schaltflächen anklicken, deren Text in src.clickTexts steht.
+    for (const t of src.clickTexts || []) { const el = page.getByText(t, { exact: false }); const n = Math.min(await el.count().catch(() => 0), 20); for (let i = 0; i < n; i++) { await el.nth(i).click({ timeout: 2000 }).catch(() => {}); await page.waitForTimeout(600); } }
+    await page.waitForTimeout(1500);
+    if (process.env.DEBUG) writeFileSync(`debug-${src.id}.html`, (await page.content()).slice(0, 400000));
     return await page.evaluate(() => document.body?.innerText || '');
   } finally { await ctx.close(); }
 }
