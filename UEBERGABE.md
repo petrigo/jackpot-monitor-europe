@@ -49,7 +49,7 @@ Wie das Abo, einmalig bezahlt. Zugang, solange der Dienst betrieben wird. Ab 18.
 
 ## Ehrlicher Stand
 **Fertig und getestet:** Oberfläche (6 Bildschirmbreiten), Datenmodell, Validierung, Reset-Erkennung, Statistik,
-alle Jackpot-Stufen, Exporte, PWA, 35 Unit-Tests, Workflows, Doku.
+alle Jackpot-Stufen, Exporte, PWA, 38 Unit-Tests, Workflows, Doku.
 
 **Noch nicht verifiziert:** der echte Abruf der Casino-Seiten. Die Entwicklungsumgebung sperrt diese Seiten, deshalb
 ist der erste echte Test der erste GitHub-Actions-Lauf. Rechnen Sie damit, dass einzelne Quellen danach angepasst

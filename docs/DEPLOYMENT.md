@@ -3,8 +3,8 @@
 ## 1. GitHub (Datensammlung)
 1. Öffentliches Repo `jackpot-monitor-europe` anlegen und diesen Ordner hochladen (ohne `node_modules`).
 2. Unter *Settings → Actions → General* „Read and write permissions“ für den `GITHUB_TOKEN` erlauben.
-3. *Actions → update-data → Run workflow* mit „force“ starten. Debug-Texte je Quelle liegen danach als Artefakt
-   `debug-texte` am Lauf. Ab dann läuft der Abruf automatisch alle 5 Minuten.
+3. *Actions → update-data → Run workflow* mit „force“ starten. Danach läuft der Abruf dauerhaft alle 5 Minuten (Kette aus ca. 55-Minuten-Läufen). Debug-Texte: update-data mit Quell-ID starten, sie stehen dann im Protokoll des Laufs
+ 
 4. GitHub Pages **nicht** aktivieren (die App soll nicht öffentlich sein).
 
 ## 2. App auf alltagsapps24 (nur für eingeladene Kunden)

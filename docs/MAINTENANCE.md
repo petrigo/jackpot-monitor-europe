@@ -1,6 +1,6 @@
 # Wartung
 
-- **Quelle rot im Quellenmonitor:** `update-data` manuell mit der Quell-ID starten, Artefakt `debug-texte` ansehen.
+- **Quelle rot im Quellenmonitor:** `update-data` manuell mit der Quell-ID starten, Seitentext im Protokoll des Laufs ansehen.
   Liefert die Seite andere Texte, Parser in `collectors/parse.mjs` anpassen und Test in `tests/unit` ergänzen.
 - **Werte in Quarantäne:** `public/data/quarantine.json` enthält Grund und Rohwert. Nie von Hand in `live.json` übernehmen.
 - **Neue Stufe/Anlage:** wird automatisch erkannt (Stufen Grand, Major, Minor, Mini, Maxi, Midi, Mega, Super, Mystery).

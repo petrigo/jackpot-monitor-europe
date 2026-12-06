@@ -67,3 +67,21 @@ test('Kleine Stände: mit Stufenname ab 5 €, darunter nicht; ohne Stufe erst a
   const r = P('Lion Link\nMinor\n85,00 €\nMini\n12,50 €\nWild Link\nMini\n4,00 €\nKleinpreis\n20,00 €');
   assert.deepEqual(rows(r), [['Lion Link Minor', 85], ['Lion Link Mini', 12.5]]);
 });
+
+test('Gewinnliste auf der Seite wird erkannt (Datum vorne, Automatennummer hinten)', async () => {
+  const { winRow } = await import('../../collectors/parse.mjs');
+  assert.deepEqual(winRow('11.03.2007 Swiss Jackpot The Money 258'), { date: '2007-03-11', game: 'Swiss Jackpot The Money', machine: '258' });
+  assert.equal(winRow('24.11.26 Pop up Jackpot Magie Spielbank 44 486').date, '2026-11-24');
+  assert.equal(winRow('Swiss Jackpot'), null);
+});
+test('Keine Live-Stände aus Adresse, Telefonnummer oder Linktext', () => {
+  const t = 'Bell Link 2\n12\'315\nGrand Casino Lucerne AG\nHaldenstrasse 6\nCH-6006 Lucerne\n+41 41 418 56 56\nMehr Infos zu\n98.707 €';
+  const r = genericParse(t, { country: 'CH', defaultCasino: 'ch-luzern', defaultCurrency: 'CHF' });
+  assert.ok(!r.some(x => /CH-6006|Mehr Infos|^\+/.test(x.name)), JSON.stringify(r));
+  assert.ok(!r.some(x => x.amount === 41418));
+});
+test('Datum am Namensende wird entfernt (keine Duplikate)', async () => {
+  const { cleanName } = await import('../../collectors/parse.mjs');
+  assert.equal(cleanName('88 Fortunes 30. November 2026', 'by-lindau'), '88 Fortunes');
+  assert.equal(cleanName('Mystery 30.11.2026', 'by-lindau'), 'Mystery');
+});

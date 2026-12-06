@@ -48,6 +48,7 @@ export function parseDate(text) {
 
 function isAmountLine(line) {
   if (DATE_RE.test(line) || /\d{1,2}:\d{2}/.test(line)) return null;
+  if (/^\s*\+\d/.test(line) || /\b(tel|fax|telefon)\b/i.test(line)) return null; // Telefonnummer
   const m = AMOUNT_RE.exec(line);
   if (!m) return null;
   const rest = line.replace(m[0], '').replace(/[^A-Za-zÄÖÜäöüß]/g, '');
@@ -64,6 +65,9 @@ function isCasinoLabel(line, country) {
 function isNoise(line) {
   if (line.length < 3 || line.length > 90) return true;
   if (DATE_RE.test(line) && line.replace(DATE_RE, '').trim().length < 12) return true;
+  if (/^([A-Z]{1,2}-)?\d{4,5}\b/.test(line)) return true; // Postleitzahl + Ort (Adresszeile)
+  if (/^mehr infos\b/i.test(line)) return true;
+  if (/^\+?\d[\d\s/-]{7,}$/.test(line) || /(strasse|straße|str\.|gasse|platz|weg)\s+\d+\w?$/i.test(line)) return true; // Telefon, Straße           // Linktext „Mehr Infos zu …“
   return /^(stand|mindest|min\.|geräte|anzahl|jackpot-?stand|aktuell|datum|betrag|währung|chf|eur|€)\b/i.test(line);
 }
 
@@ -149,17 +153,28 @@ export function genericParse(text, { country, defaultCasino, defaultCurrency, mi
 // Casino-Namen vorne aus dem Jackpotnamen entfernen ("Spielbank Aachen Cash Connection" -> "Cash Connection")
 export function cleanName(name, casinoId) {
   const c = owners.find(x => x.id === casinoId);
-  let n = name.replace(/^(Spielbank|Casino|Grand Casino|Swiss Casinos)\s+/i, '');
-  if (c) for (const m of c.match || []) {
+  // Datum am Ende („88 Fortunes 30. November 2026“) gehört nicht zum Namen, sonst entstehen Duplikate.
+  let n = name.replace(/\s+\d{1,2}\.\s*(?:\d{1,2}\.\s*|(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\s+)\d{2,4}\s*$/i, '');
+  n = n.replace(/^(Spielbank|Casino|Grand Casino|Swiss Casinos)\s+/i, '');
+  const ms = [...(c?.match || [])].sort((a, b) => b.length - a.length);
+  if (c) for (const m of ms) {
     const re = new RegExp('^' + m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '\\s*[-–/:,]?\\s*', 'i');
     if (!/jackpot$/i.test(m)) n = n.replace(re, '');
   }
-  if (c) for (const m of c.match || []) {
+  if (c) for (const m of ms) {
     const re = new RegExp('\\s*[-–,]?\\s*(Grand Casino|Swiss Casinos|Casino|Spielbank)?\\s*' + m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '$', 'i');
     if (!/jackpot$/i.test(m)) n = n.replace(re, '');
   }
   n = n.replace(/^Hamburg\s*\/\s*Casino\s+\w+\s+/i, '');
   return n.trim() || name;
+}
+
+// „11.03.2007 Swiss Jackpot The Money 258“: Eintrag einer Gewinnliste (Datum vorne, Automatennummer hinten), kein Live-Stand.
+export function winRow(name) {
+  const m = /^(\d{2})\.(\d{2})\.(\d{2}|\d{4})\s+(.+?)(?:\s+(\d{2,5}))?$/.exec(String(name || '').trim());
+  if (!m) return null;
+  const y = m[3].length === 2 ? '20' + m[3] : m[3];
+  return { date: `${y}-${m[2]}-${m[1]}`, game: m[4], machine: m[5] || null };
 }
 
 export const toMinor = n => Math.round(Number(n) * 100);

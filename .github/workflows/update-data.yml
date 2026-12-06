@@ -1,13 +1,14 @@
 name: update-data
-# Ruft die Quellen ab. GitHub startet geplante Läufe frühestens alle 5 Minuten, bei hoher Last auch später.
-# Jede Quelle hat ihr eigenes Intervall in collectors/config/sources.json; fällige Quellen werden abgerufen.
+# Abruf alle 5 Minuten. GitHub startet geplante Läufe unzuverlässig (oft mit langer Verzögerung oder gar nicht),
+# deshalb läuft ein Job etwa 55 Minuten lang alle 5 Minuten und startet danach den nächsten Lauf selbst.
+# Der stündliche Zeitplan ist nur die Absicherung, falls die Kette einmal abreißt.
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
       source:
-        description: 'Nur diese Quelle (ID aus sources.json), leer = alle fälligen'
+        description: 'Nur diese Quelle einmal abrufen (ID aus sources.json), mit Debug-Ausgabe. Leer = Dauerbetrieb'
         required: false
       force:
         description: 'Alle Quellen sofort abrufen'
@@ -15,13 +16,14 @@ on:
         default: false
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: update-data
   cancel-in-progress: false
 jobs:
   collect:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 70
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -30,28 +32,39 @@ jobs:
       - run: npm install --no-audit --no-fund
       - name: Browser installieren
         run: npx playwright install --with-deps chromium
-      - name: Quellen abrufen
+      - name: Abrufen (Debug, einzelne Quelle)
+        if: inputs.source != ''
         env:
-          DEBUG: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
-        run: node collectors/collect.mjs ${{ inputs.source }} ${{ inputs.force && '--force' || '' }}
-      - name: Daten prüfen
-        run: node scripts/quality-check.mjs
-      - name: Debug-Texte ins Protokoll (nur bei manuellem Start)
-        if: github.event_name == 'workflow_dispatch'
-        run: for f in debug-*.txt; do [ -f "$f" ] || continue; echo "===== $f ($(wc -c <"$f") Bytes)"; head -c 12000 "$f"; echo; done; for f in debug-*.html; do [ -f "$f" ] || continue; echo "===== $f"; grep -o -i -E ".{0,200}(montant|prize|amount|\"jackpot[a-z]*\"|Jackpot:[0-9]|graphql|/api/).{0,400}" "$f" | grep -v -i -E "cookie|adroll" | head -40; done
-      - name: Debug-Texte sichern (nur bei manuellem Start)
-        if: github.event_name == 'workflow_dispatch'
-        uses: actions/upload-artifact@v4
-        with:
-          name: debug-texte
-          path: debug-*.txt
-          if-no-files-found: ignore
-          retention-days: 7
-      - name: Daten committen
+          DEBUG: '1'
         run: |
-          git config user.name "jme-bot"
-          git config user.email "jme-bot@users.noreply.github.com"
-          git add public/data
-          if git diff --cached --quiet; then echo "Keine Änderung"; exit 0; fi
-          git commit -m "Daten $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase -X theirs && git push && break || sleep $((i*5)); done
+          node collectors/collect.mjs ${{ inputs.source }}
+          for f in debug-*.txt; do [ -f "$f" ] || continue; echo "===== $f ($(wc -c <"$f") Bytes)"; head -c 12000 "$f"; echo; done
+          for f in debug-*.html; do [ -f "$f" ] || continue; echo "===== $f"; grep -o -i -E ".{0,200}(montant|prize|amount|jackpot).{0,400}" "$f" | grep -v -i -E "cookie|adroll" | head -40; done
+          node scripts/quality-check.mjs
+          git config user.name "jme-bot"; git config user.email "jme-bot@users.noreply.github.com"
+          git add public/data; git diff --cached --quiet || { git commit -qm "Daten $(date -u +%Y-%m-%dT%H:%MZ)"; git pull --rebase -X theirs -q; git push -q; }
+      - name: Abrufen alle 5 Minuten (ca. 55 Minuten)
+        if: inputs.source == ''
+        run: |
+          git config user.name "jme-bot"; git config user.email "jme-bot@users.noreply.github.com"
+          end=$(( $(date +%s) + 55*60 )); first=1
+          while [ $(date +%s) -lt $end ]; do
+            start=$(date +%s)
+            flag=""; [ "$first" = 1 ] && [ "${{ inputs.force }}" = "true" ] && flag="--force"; first=0
+            node collectors/collect.mjs $flag || echo "Abruf mit Fehler beendet, nächster Versuch in 5 Minuten"
+            if node scripts/quality-check.mjs; then
+              git add public/data
+              if ! git diff --cached --quiet; then
+                git commit -qm "Daten $(date -u +%Y-%m-%dT%H:%MZ)"
+                for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break || sleep $((i*5)); done
+              fi
+            else
+              echo "Qualitätsprüfung fehlgeschlagen, Daten werden nicht gespeichert"; git checkout -- public/data; git clean -fdq public/data
+            fi
+            wait=$(( 300 - ($(date +%s) - start) )); [ $wait -gt 0 ] && sleep $wait
+          done
+      - name: Nächsten Lauf starten
+        if: inputs.source == '' && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/actions/workflows/update-data.yml/dispatches -f ref=main

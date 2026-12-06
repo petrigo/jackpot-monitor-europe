@@ -3,7 +3,7 @@
 // fällige Quellen werden abgerufen, validiert, archiviert und auf Resets geprüft.
 // Eine fehlerhafte Quelle blockiert nie die anderen. Ungültige Werte gehen in die Quarantäne.
 import { readFileSync, writeFileSync, existsSync, appendFileSync, mkdirSync } from 'node:fs';
-import { genericParse, tierInfo, parseWins, normKey, toMinor, casinos, networks } from './parse.mjs';
+import { genericParse, winRow, tierInfo, parseWins, normKey, toMinor, casinos, networks } from './parse.mjs';
 import { validate, classifyDrop, qualityScore } from './rules.mjs';
 
 const D = new URL('../public/data/', import.meta.url);
@@ -131,8 +131,16 @@ for (const src of sources) {
     if (!rows.length) { h.status = 'Schnittstelle geändert'; throw new Error('Keine Beträge erkannt (Seitenstruktur geändert oder Inhalte laden nicht)'); }
     // Struktur-Wächter: deutlich weniger Treffer als beim letzten Erfolg -> Hinweis
     h.structureWarning = h.lastCount && rows.length < h.lastCount * 0.5 ? `Nur ${rows.length} statt zuvor ${h.lastCount} Werte erkannt` : null;
-    let accepted = 0;
+    let accepted = 0, wins = 0;
     for (const r of rows) {
+      const w = winRow(r.name);
+      if (w) { // Gewinnliste auf derselben Seite -> Auszahlung, nie Live-Stand
+        const payoutId = `po-${r.casinoId}-${w.date}-${w.machine || 'x'}-${toMinor(r.amount)}`;
+        if (!payouts.some(p => p.payoutId === payoutId)) { const ti = tierInfo(w.game);
+          payouts.push({ payoutId, jackpotId: null, casinoId: r.casinoId.startsWith('net-') ? null : r.casinoId, networkId: r.casinoId.startsWith('net-') ? r.casinoId : null, name: w.game, tier: ti?.tier ?? null, tierLabel: ti?.tierLabel ?? null, machine: w.machine,
+            amountMinor: toMinor(r.amount), currency: r.currency, date: w.date, time: null, source: src.label, sourceUrl: src.url, status: 'veröffentlicht vom Betreiber', kind: 'Jackpot-Gewinn laut Gewinnliste', addedAt: now }); wins++; }
+        continue;
+      }
       const isNet = r.casinoId.startsWith('net-');
       const jackpotId = 'jp-' + r.casinoId + '-' + (normKey(r.name) || 'haupt');
       const ti = tierInfo(r.name);
