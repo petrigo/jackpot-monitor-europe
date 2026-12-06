@@ -85,3 +85,7 @@ test('Datum am Namensende wird entfernt (keine Duplikate)', async () => {
   assert.equal(cleanName('88 Fortunes 30. November 2026', 'by-lindau'), '88 Fortunes');
   assert.equal(cleanName('Mystery 30.11.2026', 'by-lindau'), 'Mystery');
 });
+test('Keine Jackpots aus Bedienelementen und Werbezahlen', () => {
+  const r = genericParse('25\nYEARS EXPERIENCE\n306\nEnglish\n404\nMehr\n105 CHF\nLion Link\nMini\n12,50 €', { country: 'CZ', defaultCasino: 'cz-palasinomikulov', defaultCurrency: 'EUR' });
+  assert.deepEqual(r.map(x => x.name), ['Lion Link Mini']);
+});

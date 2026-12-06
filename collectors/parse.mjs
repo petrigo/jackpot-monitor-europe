@@ -62,11 +62,13 @@ function isCasinoLabel(line, country) {
   return /^(casino|spielbank|grand casino|swiss casinos)\b/i.test(line) && line.split(' ').length <= 4 && !!findCasino(line, country);
 }
 
-function isNoise(line) {
+export function isNoise(line) {
   if (line.length < 3 || line.length > 90) return true;
   if (DATE_RE.test(line) && line.replace(DATE_RE, '').trim().length < 12) return true;
   if (/^([A-Z]{1,2}-)?\d{4,5}\b/.test(line)) return true; // Postleitzahl + Ort (Adresszeile)
   if (/^mehr infos\b/i.test(line)) return true;
+  // Bedienelemente und Werbetexte, die über Zahlen stehen („Mehr“, „English“, „25 YEARS EXPERIENCE“)
+  if (/^(mehr|more|weiter|zurück|english|deutsch|français|italiano|česky|čeština|menü|menu|kontakt|login|anmelden|details)$/i.test(line) || /\b(years?|jahre|let)\s+(experience|erfahrung|zkušeností)\b/i.test(line) || /^years experience$/i.test(line)) return true;
   if (/^\+?\d[\d\s/-]{7,}$/.test(line) || /(strasse|straße|str\.|gasse|platz|weg)\s+\d+\w?$/i.test(line)) return true; // Telefon, Straße           // Linktext „Mehr Infos zu …“
   return /^(stand|mindest|min\.|geräte|anzahl|jackpot-?stand|aktuell|datum|betrag|währung|chf|eur|€)\b/i.test(line);
 }
@@ -137,6 +139,8 @@ export function genericParse(text, { country, defaultCasino, defaultCurrency, mi
     if (!amt || !name || amt.amount == null) continue;
     // Kleine Stufen (Mini, Minor …) liegen oft unter 50 €; mit Stufenname ab 5 € übernehmen.
     if (amt.amount < (tierOf(name) ? 5 : minAmount)) continue;
+    // Kleine Zahl ohne Währungszeichen und ohne Stufenname ist meist eine Statistik („306 Spielautomaten“), kein Jackpot.
+    if (!amt.currency && !tierOf(name) && amt.amount < 1000 && !/jackpot|pot\b/i.test(name)) continue;
     const ctx = [lines[i - 2], lines[i - 1], line, lines[i + 1], lines[i + 2]].filter(Boolean).join(' | ');
     const hit = findCasino(name, country) || findCasino(ctx, country);
     const casinoId = hit?.id || defaultCasino;

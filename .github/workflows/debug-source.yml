@@ -1,0 +1,31 @@
+name: debug-source
+# Ruft eine Quelle einmal ab und schreibt den Seitentext ins Protokoll. Speichert keine Daten
+# und stört den laufenden 5-Minuten-Abruf nicht.
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: 'Quell-ID aus collectors/config/sources.json'
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: debug-source
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - name: Abrufen und Text ausgeben
+        env:
+          DEBUG: '1'
+        run: |
+          node collectors/collect.mjs ${{ inputs.source }} || true
+          for f in debug-*.txt; do [ -f "$f" ] || continue; echo "===== $f ($(wc -c <"$f") Bytes)"; head -c 15000 "$f"; echo; done
+          node -e "const l=require('./public/data/live.json');for(const j of l.jackpots.filter(j=>j.sourceId==='${{ inputs.source }}'&&!j.stale))console.log('ERKANNT',j.name,'|',j.tierLabel||'-','|',j.amountMinor/100,j.currency)"

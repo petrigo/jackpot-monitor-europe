@@ -191,11 +191,16 @@ for (const [id, o] of fresh) {
   const s = series[id] ||= [];
   if (changed) { s.push([now, o.amountMinor]); if (s.length > 2000) s.splice(0, s.length - 2000); }
 }
-// Veraltet markieren: Quelle seit mehr als 3 Intervallen ohne Erfolg
-for (const j of merged.values()) {
+// Veraltet: Der Stand selbst wurde seit mehr als 3 Intervallen (+1 Std.) nicht mehr bestätigt,
+// egal ob die Quelle ausfällt oder den Jackpot nicht mehr zeigt.
+// Entfernt aus live.json: seit 48 Std. nicht mehr bestätigt, obwohl die Quelle seither erfolgreich lief
+// (Jackpot steht nicht mehr auf der Seite). Verlauf und Archiv bleiben erhalten.
+for (const [id, j] of merged) {
   const src = sources.find(s => s.id === j.sourceId);
   const lastOk = health.sources[j.sourceId]?.lastSuccessAt;
-  j.stale = !!(src?.intervalMin && lastOk && Date.now() - Date.parse(lastOk) > src.intervalMin * 3 * 60_000 + 3600_000);
+  const age = Date.now() - Date.parse(j.fetchedAt);
+  j.stale = !!(src?.intervalMin && age > src.intervalMin * 3 * 60_000 + 3600_000);
+  if (j.stale && age > 48 * 3600_000 && lastOk && Date.parse(lastOk) > Date.parse(j.fetchedAt)) merged.delete(id);
 }
 
 // ---------- Statistik-Vorberechnung und Datenqualität ----------

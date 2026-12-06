@@ -3,7 +3,7 @@
 // - Adress- und Linktext-Namen („20354 Hamburg“, „Mehr Infos zu …“) entfernen
 // - Datum am Namensende entfernen, Duplikate zusammenführen (neuester Abruf gewinnt), Stufe neu bestimmen
 import { readFileSync, writeFileSync } from 'node:fs';
-import { cleanName, winRow, tierInfo, normKey, toMinor } from '../collectors/parse.mjs';
+import { cleanName, winRow, isNoise, tierInfo, normKey, toMinor } from '../collectors/parse.mjs';
 const D = new URL('../public/data/', import.meta.url);
 const rd = n => JSON.parse(readFileSync(new URL(n, D), 'utf8')), wr = (n, o, i = 1) => writeFileSync(new URL(n, D), JSON.stringify(o, null, i) + '\n');
 const live = rd('live.json'), payouts = rd('payouts.json'), series = rd('history/series.json');
@@ -18,7 +18,7 @@ for (const j of live.jackpots) {
         amountMinor: j.amountMinor, currency: j.currency, date: w.date, time: null, source: j.sourceId, sourceUrl: j.sourceUrl ?? null, status: 'veröffentlicht vom Betreiber', kind: 'Jackpot-Gewinn laut Gewinnliste', addedAt: j.fetchedAt }); }
     delete series[j.jackpotId]; toPay++; continue;
   }
-  if (/^([A-Z]{1,2}-)?\d{4,5}\b/.test(j.name) || /^mehr infos\b/i.test(j.name)) { delete series[j.jackpotId]; junk++; continue; }
+  if (isNoise(j.name) || (!['EUR','CHF'].includes(j.currency) ? false : j.amountMinor < 100000 && !j.tier && !/jackpot|pot\b/i.test(j.name) && /^\d+(\.\d+)?$/.test(String(j.rawValue)) && false)) { delete series[j.jackpotId]; junk++; continue; }
   if (j.networkId && /^jackpot$/i.test(j.name.trim())) j.name = rd('networks.json').find(n => n.id === j.networkId)?.name || j.name;
   const name = cleanName(j.name, owner), id = 'jp-' + owner + '-' + (normKey(name) || 'haupt'), ti = tierInfo(name);
   const n = { ...j, jackpotId: id, name, tier: ti?.tier ?? null, tierLabel: ti?.tierLabel ?? null, system: ti?.system ?? name };
