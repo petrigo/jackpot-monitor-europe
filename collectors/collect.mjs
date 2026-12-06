@@ -54,9 +54,29 @@ function isDue(src, h) {
 }
 
 let browser = null;
+// Kacheln, bei denen der Anlagenname nur als Bild existiert (z. B. Palasino: /_jackpot/cloverlink_extreme.webp).
+// Für jedes Bild wird der kleinste umgebende Block mit genau einem Betrag gesucht; daraus entsteht
+// „Cloverlink Extreme Grand“ + Betrag. Beträge ohne Bild (Hauptjackpot) kommen als „Jackpot“ dazu.
+function tileText(pattern) {
+  const AMT = /(€\s*[\d.,]+\d|[\d.,]+\d\s*(€|EUR|CHF|Kč))/g;
+  const out = [], used = new Set();
+  for (const img of document.querySelectorAll('img')) {
+    const srcAttr = img.currentSrc || img.src || ''; if (!srcAttr.includes(pattern)) continue;
+    let el = img.parentElement, txt = '';
+    while (el && el !== document.body) { txt = el.innerText || ''; const n = (txt.match(AMT) || []).length; if (n === 1) break; if (n > 1) { txt = ''; break; } el = el.parentElement; }
+    const amt = (txt.match(AMT) || [])[0]; if (!amt) continue;
+    const base = decodeURIComponent(srcAttr.split('/').pop().split('?')[0]).replace(/\.[a-z]+$/i, '').replace(/[_-]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+    const tier = (txt.match(/\b(GRAND|MEGA|MAJOR|MINOR|MINI|MAXI|MIDI|SUPER|BONUS|MYSTERY)\b/i) || [])[1] || '';
+    out.push(`${base}${tier ? ' ' + tier[0] + tier.slice(1).toLowerCase() : ''}`, amt); used.add(amt.replace(/\s/g, ''));
+  }
+  const rest = ((document.body?.innerText || '').match(AMT) || []).filter(a => !used.has(a.replace(/\s/g, '')));
+  if (rest.length) out.unshift('Jackpot', rest[0]);
+  return out.join('\n');
+}
 async function getText(src) {
-  if (!browser) { const { chromium } = await import('playwright'); browser = await chromium.launch(); }
-  const ctx = await browser.newContext({ userAgent: UA, locale: 'de-DE' });
+  if (!browser) browser = import('playwright').then(({ chromium }) => chromium.launch());
+  const b = await browser;
+  const ctx = await b.newContext({ userAgent: UA, locale: 'de-DE' });
   const page = await ctx.newPage();
   const net = [];
   if (process.env.DEBUG) page.on('response', async r => { const ct = r.headers()['content-type'] || ''; if (/json|graphql/i.test(ct) || /jackpot/i.test(r.url())) { try { net.push(`${r.status()} ${r.request().method()} ${r.url()}\n${(await r.text()).slice(0, 1500)}\n`); } catch {} } });
@@ -70,16 +90,17 @@ async function getText(src) {
     await page.waitForTimeout(1500);
     if (process.env.DEBUG) writeFileSync(`debug-${src.id}.html`, (await page.content()).slice(0, 400000));
     if (process.env.DEBUG) writeFileSync(`debug-${src.id}.net.txt`, net.join('\n'));
+    if (src.tileImages) return await page.evaluate(tileText, src.tileImages);
     return await page.evaluate(() => document.body?.innerText || '');
   } finally { await ctx.close(); }
 }
 
 const fetchLog = [];
 const fresh = new Map(); // jackpotId -> Beobachtung
-for (const src of sources) {
+async function runSource(src) {
   const h = health.sources[src.id] ||= { attempts: 0, successes: 0, errors: 0, consecutiveErrors: 0, avgMs: null };
   h.status = src.method === 'manual' ? 'Manuelle Datenquelle' : h.status || 'Noch nicht geprüft';
-  if (!isDue(src, h)) continue;
+  if (!isDue(src, h)) return;
   const t0 = Date.now();
   h.attempts++; h.lastFetchAt = now;
   try {
@@ -105,7 +126,7 @@ for (const src of sources) {
       h.avgMs = h.avgMs == null ? ms : Math.round(h.avgMs * 0.8 + ms * 0.2);
       h.status = 'Aktiv (nur letzter Gewinn, kein Live-Stand)'; h.nextDueAt = new Date(Date.now() + src.intervalMin * 60_000 - 30_000).toISOString();
       fetchLog.push({ t: now, src: src.id, ok: 1, n: added, ms });
-      continue;
+      return;
     }
     if (src.adapter === 'wins-v1') {
       const wins = parseWins(text);
@@ -125,7 +146,7 @@ for (const src of sources) {
       h.avgMs = h.avgMs == null ? ms : Math.round(h.avgMs * 0.8 + ms * 0.2);
       h.status = 'Aktiv'; h.nextDueAt = new Date(Date.now() + src.intervalMin * 60_000 - 30_000).toISOString();
       fetchLog.push({ t: now, src: src.id, ok: 1, n: added, ms });
-      continue;
+      return;
     }
     const rows = genericParse(text, { country: src.country, defaultCasino: src.defaultOwner, defaultCurrency: src.currency });
     if (!rows.length) { h.status = 'Schnittstelle geändert'; throw new Error('Keine Beträge erkannt (Seitenstruktur geändert oder Inhalte laden nicht)'); }
@@ -172,7 +193,10 @@ for (const src of sources) {
     fetchLog.push({ t: now, src: src.id, ok: 0, ms, err: h.lastError });
   }
 }
-if (browser) await browser.close();
+// Quellen parallel abrufen (je Seite weiterhin ein Abruf je Intervall), damit ein Durchlauf in 5 Minuten passt.
+const queue = [...sources];
+await Promise.all(Array.from({ length: Number(process.env.JME_PARALLEL || 4) }, async () => { while (queue.length) await runSource(queue.shift()); }));
+if (browser) await (await browser).close();
 
 // ---------- Zusammenführen: alte Werte bleiben, wenn die Quelle diesmal nicht geliefert hat ----------
 const merged = new Map(live.jackpots.map(j => [j.jackpotId, j]));

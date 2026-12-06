@@ -17,6 +17,7 @@ on:
 permissions:
   contents: write
   actions: write
+  issues: write
 concurrency:
   group: update-data
   cancel-in-progress: false
@@ -63,6 +64,11 @@ jobs:
             fi
             wait=$(( 300 - ($(date +%s) - start) )); [ $wait -gt 0 ] && sleep $wait
           done
+      - name: Wächter (Störungsmeldung bei Problemen)
+        if: inputs.source == '' && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git pull -q --rebase || true; bash scripts/report-issue.sh
       - name: Nächsten Lauf starten
         if: inputs.source == '' && !cancelled()
         env:

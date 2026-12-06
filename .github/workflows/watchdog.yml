@@ -1,0 +1,23 @@
+name: watchdog
+# Prüft alle 30 Minuten, ob der 5-Minuten-Abruf läuft und die Daten plausibel sind.
+# Bei Problemen: Störungsmeldung als Issue (E-Mail an den Repo-Inhaber) und Neustart der Abruf-Kette.
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+  actions: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Prüfen und melden
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/report-issue.sh
