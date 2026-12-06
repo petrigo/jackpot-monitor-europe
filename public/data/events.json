@@ -258,5 +258,31 @@
   "earliest": "2026-12-06T11:38:36.906Z",
   "latest": "2026-12-06T11:43:36.378Z",
   "dropShare": 0.8
+ },
+ {
+  "eventId": "ev-jp-by-badreichenhall-dice52shooter-1796563552201",
+  "jackpotId": "jp-by-badreichenhall-dice52shooter",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Dice 52 Shooter",
+  "casinoId": "by-badreichenhall",
+  "networkId": null,
+  "sourceId": "spielbanken-bayern",
+  "sourceUrl": "https://www.spielbanken-bayern.de/jackpot",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 2781300,
+   "at": "2026-12-06T13:10:23.449Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1258660,
+   "at": "2026-12-06T13:25:52.201Z"
+  },
+  "earliest": "2026-12-06T13:10:23.449Z",
+  "latest": "2026-12-06T13:25:52.201Z",
+  "dropShare": 0.547
  }
 ]
