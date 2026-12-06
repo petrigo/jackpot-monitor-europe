@@ -58,6 +58,8 @@ async function getText(src) {
   if (!browser) { const { chromium } = await import('playwright'); browser = await chromium.launch(); }
   const ctx = await browser.newContext({ userAgent: UA, locale: 'de-DE' });
   const page = await ctx.newPage();
+  const net = [];
+  if (process.env.DEBUG) page.on('response', async r => { const ct = r.headers()['content-type'] || ''; if (/json|graphql/i.test(ct) || /jackpot/i.test(r.url())) { try { net.push(`${r.status()} ${r.request().method()} ${r.url()}\n${(await r.text()).slice(0, 1500)}\n`); } catch {} } });
   try {
     await page.goto(src.url, { waitUntil: 'networkidle', timeout: src.timeoutMs || 45000 }).catch(() => {});
     await page.waitForTimeout(src.waitMs || 2000);
@@ -67,6 +69,7 @@ async function getText(src) {
     for (const t of src.clickTexts || []) { const el = page.getByText(t, { exact: false }); const n = Math.min(await el.count().catch(() => 0), 20); for (let i = 0; i < n; i++) { await el.nth(i).click({ timeout: 2000 }).catch(() => {}); await page.waitForTimeout(600); } }
     await page.waitForTimeout(1500);
     if (process.env.DEBUG) writeFileSync(`debug-${src.id}.html`, (await page.content()).slice(0, 400000));
+    if (process.env.DEBUG) writeFileSync(`debug-${src.id}.net.txt`, net.join('\n'));
     return await page.evaluate(() => document.body?.innerText || '');
   } finally { await ctx.close(); }
 }
