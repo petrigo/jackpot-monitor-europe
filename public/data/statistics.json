@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T09:59:41.136Z",
+ "generatedAt": "2026-12-06T10:01:59.920Z",
  "jackpots": {
   "jp-net-swiss-jackpot-11032007swissthemoney258": {
    "observations": 1,
@@ -371,11 +371,11 @@
    }
   },
   "jp-net-swiss-jackpot-swiss": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 76,
+    "score": 72,
     "label": "Gute Datenqualität",
     "parts": [
      {
@@ -390,12 +390,12 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
       "name": "Abrufstabilität",
-      "value": 100,
+      "value": 75,
       "weight": 0.15
      },
      {
@@ -1687,7 +1687,7 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 70,
+    "score": 72,
     "label": "Gute Datenqualität",
     "parts": [
      {
@@ -1707,7 +1707,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 67,
+      "value": 75,
       "weight": 0.15
      },
      {
@@ -4512,31 +4512,31 @@
    }
   },
   "jp-ch-luzern-cashconnection4": {
-   "observations": 1,
+   "observations": 2,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
+    "score": 72,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 100,
       "weight": 0.35
      },
      {
       "name": "Verlässlichkeit der Quelle",
-      "value": 70,
+      "value": 100,
       "weight": 0.2
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 2,
+      "value": 4,
       "weight": 0.15
      },
      {
       "name": "Abrufstabilität",
-      "value": 100,
+      "value": 75,
       "weight": 0.15
      },
      {
@@ -4553,31 +4553,31 @@
    }
   },
   "jp-ch-luzern-risingtreasures": {
-   "observations": 1,
+   "observations": 2,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 39,
-    "label": "Geringe Datenbasis",
+    "score": 72,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 100,
       "weight": 0.35
      },
      {
       "name": "Verlässlichkeit der Quelle",
-      "value": 60,
+      "value": 100,
       "weight": 0.2
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 2,
+      "value": 4,
       "weight": 0.15
      },
      {
       "name": "Abrufstabilität",
-      "value": 100,
+      "value": 75,
       "weight": 0.15
      },
      {
@@ -8079,31 +8079,31 @@
    }
   },
   "jp-ch-luzern-xtensionlinkvol2": {
-   "observations": 1,
+   "observations": 2,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
+    "score": 72,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 100,
       "weight": 0.35
      },
      {
       "name": "Verlässlichkeit der Quelle",
-      "value": 70,
+      "value": 100,
       "weight": 0.2
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 2,
+      "value": 4,
       "weight": 0.15
      },
      {
       "name": "Abrufstabilität",
-      "value": 100,
+      "value": 75,
       "weight": 0.15
      },
      {
@@ -12753,31 +12753,31 @@
    }
   },
   "jp-ch-luzern-belllink2": {
-   "observations": 1,
+   "observations": 2,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
+    "score": 72,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 100,
       "weight": 0.35
      },
      {
       "name": "Verlässlichkeit der Quelle",
-      "value": 70,
+      "value": 100,
       "weight": 0.2
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 2,
+      "value": 4,
       "weight": 0.15
      },
      {
       "name": "Abrufstabilität",
-      "value": 100,
+      "value": 75,
       "weight": 0.15
      },
      {
@@ -15853,6 +15853,47 @@
      {
       "name": "Abrufstabilität",
       "value": 50,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-luzern-ch6006": {
+   "observations": 1,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 72,
+    "label": "Gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 2,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 75,
       "weight": 0.15
      },
      {
