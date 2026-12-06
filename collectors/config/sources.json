@@ -141,7 +141,7 @@
   "url": "https://www.montecarlosbm.com/fr/casino-monaco/jackpots",
   "adapter": "text-v1",
   "method": "playwright",
-  "intervalMin": 60,
+  "intervalMin": 1440,
   "timeoutMs": 45000,
   "waitMs": 10000,
   "priority": 3,
@@ -150,7 +150,7 @@
   "defaultOwner": "mc-montecarlo",
   "enabled": true,
   "usageBasis": "Öffentliche Seite. robots.txt wird vor jedem Abruf geprüft. Nutzungsbedingungen noch nicht juristisch geprüft.",
-  "note": "Seite lädt Beträge per Skript („Loading jackpot“). Zeigt eher Gewinne des Vormonats."
+  "note": "Stand 06.12.2026: Die Seite zeigt nur Überschriften der Gewinnliste („Top 10 Jackpots“), lädt aber keine Daten (kein Datenabruf im Browser beobachtet). Wird täglich erneut geprüft."
  },
  {
   "id": "casinos-at",
