@@ -336,5 +336,57 @@
   "earliest": "2026-12-06T16:47:20.919Z",
   "latest": "2026-12-06T16:52:20.595Z",
   "dropShare": 0.081
+ },
+ {
+  "eventId": "ev-jp-ch-badragaz-barenpoker-1796578368832",
+  "jackpotId": "jp-ch-badragaz-barenpoker",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Bären-Poker-Jackpot",
+  "casinoId": "ch-badragaz",
+  "networkId": null,
+  "sourceId": "casinos-ch",
+  "sourceUrl": "https://www.casinos.ch/jackpots.cfm",
+  "currency": "CHF",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 9870700,
+   "at": "2026-12-06T17:27:48.485Z"
+  },
+  "firstAfter": {
+   "amountMinor": 9068400,
+   "at": "2026-12-06T17:32:48.832Z"
+  },
+  "earliest": "2026-12-06T17:27:48.485Z",
+  "latest": "2026-12-06T17:32:48.832Z",
+  "dropShare": 0.081
+ },
+ {
+  "eventId": "ev-jp-ch-baden-lucky14-1796578368832",
+  "jackpotId": "jp-ch-baden-lucky14",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Lucky 14 Jackpot",
+  "casinoId": "ch-baden",
+  "networkId": null,
+  "sourceId": "casinos-ch",
+  "sourceUrl": "https://www.casinos.ch/jackpots.cfm",
+  "currency": "CHF",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 3176600,
+   "at": "2026-12-06T17:27:48.485Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1032300,
+   "at": "2026-12-06T17:32:48.832Z"
+  },
+  "earliest": "2026-12-06T17:27:48.485Z",
+  "latest": "2026-12-06T17:32:48.832Z",
+  "dropShare": 0.675
  }
 ]
