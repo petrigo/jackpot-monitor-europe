@@ -38,7 +38,7 @@ jobs:
         run: node scripts/quality-check.mjs
       - name: Debug-Texte ins Protokoll (nur bei manuellem Start)
         if: github.event_name == 'workflow_dispatch'
-        run: for f in debug-*.txt; do [ -f "$f" ] || continue; echo "===== $f ($(wc -c <"$f") Bytes)"; head -c 12000 "$f"; echo; done; for f in debug-*.html; do [ -f "$f" ] || continue; echo "===== $f"; grep -o -i -E ".{0,300}(jackpot|api|json).{0,300}" "$f" | grep -v -i cookie | head -40; done
+        run: for f in debug-*.txt; do [ -f "$f" ] || continue; echo "===== $f ($(wc -c <"$f") Bytes)"; head -c 12000 "$f"; echo; done; for f in debug-*.html; do [ -f "$f" ] || continue; echo "===== $f"; grep -o -i -E ".{0,200}(montant|prize|amount|\"jackpot[a-z]*\"|Jackpot:[0-9]|graphql|/api/).{0,400}" "$f" | grep -v -i -E "cookie|adroll" | head -40; done
       - name: Debug-Texte sichern (nur bei manuellem Start)
         if: github.event_name == 'workflow_dispatch'
         uses: actions/upload-artifact@v4

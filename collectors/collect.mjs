@@ -83,6 +83,27 @@ for (const src of sources) {
     if (!(await robotsAllows(src.url))) { h.status = 'Automatisierter Abruf nicht gestattet'; throw new Error('robots.txt verbietet den Abruf'); }
     const text = await getText(src);
     if (process.env.DEBUG) writeFileSync(`debug-${src.id}.txt`, text);
+    if (src.adapter === 'lastwin-v1') {
+      // Seite ohne Live-Stand, aber mit „dernier jackpot remporté : 1,8 millions d'euros le 05/11/2026“.
+      // Wird als veröffentlichte Auszahlung übernommen (Betrag vom Betreiber gerundet), nie als Live-Stand.
+      const m = /dernier jackpot remport[ée]\s*:?\s*([\d.,\s]+)\s*(millions?|M)?\s*(?:d'euros|€|euros?)[^\d]{0,10}(\d{2})\/(\d{2})\/(\d{4})/i.exec(text);
+      if (!m) { h.status = 'Schnittstelle geändert'; throw new Error('Kein letzter Gewinn erkannt'); }
+      const amount = parseFloat(m[1].replace(/\s/g, '').replace(',', '.')) * (m[2] ? 1e6 : 1);
+      const date = `${m[5]}-${m[4]}-${m[3]}`, payoutId = `po-${src.defaultOwner}-${date}`;
+      let added = 0;
+      if (!payouts.some(p => p.payoutId === payoutId)) {
+        payouts.push({ payoutId, jackpotId: null, casinoId: null, networkId: src.defaultOwner, name: src.label, tier: null, tierLabel: null,
+          amountMinor: toMinor(amount), currency: 'EUR', date, time: null, source: src.label, sourceUrl: src.url, rawValue: m[0],
+          status: 'veröffentlicht vom Betreiber (Betrag gerundet)', kind: 'Progressiver Netzwerk-Jackpot', addedAt: now });
+        added = 1;
+      }
+      const ms = Date.now() - t0;
+      h.successes++; h.consecutiveErrors = 0; h.lastSuccessAt = now; h.lastError = null; h.lastCount = added;
+      h.avgMs = h.avgMs == null ? ms : Math.round(h.avgMs * 0.8 + ms * 0.2);
+      h.status = 'Aktiv (nur letzter Gewinn, kein Live-Stand)'; h.nextDueAt = new Date(Date.now() + src.intervalMin * 60_000 - 30_000).toISOString();
+      fetchLog.push({ t: now, src: src.id, ok: 1, n: added, ms });
+      continue;
+    }
     if (src.adapter === 'wins-v1') {
       const wins = parseWins(text);
       if (!wins.length) { h.status = 'Schnittstelle geändert'; throw new Error('Keine Gewinne erkannt (Seitenstruktur geändert?)'); }

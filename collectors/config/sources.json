@@ -170,9 +170,9 @@
   "id": "partouche-megapot",
   "label": "Partouche MegaPot",
   "url": "https://www.partouche.com/megapot",
-  "adapter": "text-v1",
+  "adapter": "lastwin-v1",
   "method": "playwright",
-  "intervalMin": 15,
+  "intervalMin": 360,
   "timeoutMs": 45000,
   "waitMs": 8000,
   "priority": 3,
@@ -181,7 +181,7 @@
   "defaultOwner": "net-fr-partouche-megapot",
   "enabled": true,
   "usageBasis": "robots.txt von partouche.com erlaubt alles (User-agent: * Allow: /). Nutzungsbedingungen nicht juristisch geprüft.",
-  "note": "Zähler lädt per JavaScript."
+  "note": "Seite zeigt seit Dez. 2026 keinen Live-Stand mehr, nur den letzten Gewinn (gerundet). Wird als veröffentlichte Auszahlung erfasst."
  },
  {
   "id": "wins-fr-aixenprovence",
