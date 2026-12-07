@@ -1428,5 +1428,57 @@
   "earliest": "2026-12-07T16:44:36.806Z",
   "latest": "2026-12-07T16:59:36.502Z",
   "dropShare": 0.193
+ },
+ {
+  "eventId": "ev-jp-ni-seevetal-magicjoker-1796666429082",
+  "jackpotId": "jp-ni-seevetal-magicjoker",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Magic Joker Jackpot",
+  "casinoId": "ni-seevetal",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 2084800,
+   "at": "2026-12-07T17:45:29.496Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1108700,
+   "at": "2026-12-07T18:00:29.082Z"
+  },
+  "earliest": "2026-12-07T17:45:29.496Z",
+  "latest": "2026-12-07T18:00:29.082Z",
+  "dropShare": 0.468
+ },
+ {
+  "eventId": "ev-jp-he-kassel-community-1796666429082",
+  "jackpotId": "jp-he-kassel-community",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Community Jackpot",
+  "casinoId": "he-kassel",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 140800,
+   "at": "2026-12-07T17:45:29.496Z"
+  },
+  "firstAfter": {
+   "amountMinor": 117400,
+   "at": "2026-12-07T18:00:29.082Z"
+  },
+  "earliest": "2026-12-07T17:45:29.496Z",
+  "latest": "2026-12-07T18:00:29.082Z",
+  "dropShare": 0.166
  }
 ]
