@@ -1532,5 +1532,83 @@
   "earliest": "2026-12-07T22:47:23.728Z",
   "latest": "2026-12-07T22:52:23.400Z",
   "dropShare": 0.852
+ },
+ {
+  "eventId": "ev-jp-by-feuchtwangen-xtension-1796686643841",
+  "jackpotId": "jp-by-feuchtwangen-xtension",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "X-Tension",
+  "casinoId": "by-feuchtwangen",
+  "networkId": null,
+  "sourceId": "spielbanken-bayern",
+  "sourceUrl": "https://www.spielbanken-bayern.de/jackpot",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1690000,
+   "at": "2026-12-07T10:17:52.660Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1605400,
+   "at": "2026-12-07T23:37:23.841Z"
+  },
+  "earliest": "2026-12-07T10:17:52.660Z",
+  "latest": "2026-12-07T23:37:23.841Z",
+  "dropShare": 0.05
+ },
+ {
+  "eventId": "ev-jp-net-bayern-jackpot-belllink-1796686643841",
+  "jackpotId": "jp-net-bayern-jackpot-belllink",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Bell Link",
+  "casinoId": null,
+  "networkId": "net-bayern-jackpot",
+  "sourceId": "spielbanken-bayern",
+  "sourceUrl": "https://www.spielbanken-bayern.de/jackpot",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1196000,
+   "at": "2026-12-07T10:17:52.660Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1105000,
+   "at": "2026-12-07T23:37:23.841Z"
+  },
+  "earliest": "2026-12-07T10:17:52.660Z",
+  "latest": "2026-12-07T23:37:23.841Z",
+  "dropShare": 0.076
+ },
+ {
+  "eventId": "ev-jp-by-badreichenhall-belllink-1796686643841",
+  "jackpotId": "jp-by-badreichenhall-belllink",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Bell Link",
+  "casinoId": "by-badreichenhall",
+  "networkId": null,
+  "sourceId": "spielbanken-bayern",
+  "sourceUrl": "https://www.spielbanken-bayern.de/jackpot",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1347728,
+   "at": "2026-12-07T10:17:52.660Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1058992,
+   "at": "2026-12-07T23:37:23.841Z"
+  },
+  "earliest": "2026-12-07T10:17:52.660Z",
+  "latest": "2026-12-07T23:37:23.841Z",
+  "dropShare": 0.214
  }
 ]
