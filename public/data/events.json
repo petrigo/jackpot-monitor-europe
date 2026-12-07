@@ -830,5 +830,31 @@
   "earliest": "2026-12-06T22:30:21.104Z",
   "latest": "2026-12-07T06:30:31.506Z",
   "dropShare": 0.7
+ },
+ {
+  "eventId": "ev-jp-by-lindau-belllink-1796657181705",
+  "jackpotId": "jp-by-lindau-belllink",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Bell Link Jackpot",
+  "casinoId": "by-lindau",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1404900,
+   "at": "2026-12-07T15:10:50.129Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1110800,
+   "at": "2026-12-07T15:26:21.705Z"
+  },
+  "earliest": "2026-12-07T15:10:50.129Z",
+  "latest": "2026-12-07T15:26:21.705Z",
+  "dropShare": 0.209
  }
 ]
