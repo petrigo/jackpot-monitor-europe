@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-07T16:54:36.776Z",
+ "generatedAt": "2026-12-07T16:59:36.502Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
-   "observations": 343,
+   "observations": 344,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -313,7 +313,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -354,7 +354,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -371,7 +371,7 @@
    }
   },
   "jp-nw-aachen-pokerheadsupholdem": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -390,7 +390,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -453,7 +453,7 @@
    }
   },
   "jp-net-swiss-jackpot-risingfortunesgrand": {
-   "observations": 341,
+   "observations": 342,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -498,12 +498,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -617,7 +617,7 @@
    }
   },
   "jp-net-hamburg-jackpot-hamburg": {
-   "observations": 207,
+   "observations": 208,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -764,7 +764,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -805,7 +805,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -863,7 +863,7 @@
    }
   },
   "jp-nw-badoeynhausen-pokerheadsupholdem": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -882,7 +882,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -904,16 +904,16 @@
    }
   },
   "jp-nw-duisburg-linkwave": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -923,7 +923,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -990,12 +990,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -1478,57 +1478,16 @@
    }
   },
   "jp-by-garmisch-blackjackblazing7": {
-   "observations": 1,
+   "observations": 2,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 60,
+    "score": 61,
     "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
       "value": 80,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 2,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-nw-duisburg-endlesstreasure": {
-   "observations": 2,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
       "weight": 0.35
      },
      {
@@ -1559,17 +1518,58 @@
     ]
    }
   },
+  "jp-nw-duisburg-endlesstreasure": {
+   "observations": 3,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 80,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 6,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-hh-reeperbahn-cloverlinkxtreme": {
    "observations": 3,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -1765,7 +1765,7 @@
    }
   },
   "jp-net-swiss-jackpot-lionlinkgrand": {
-   "observations": 335,
+   "observations": 336,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1830,7 +1830,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -1871,7 +1871,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -1928,47 +1928,6 @@
     ]
    }
   },
-  "jp-ch-basel-piggybankinbreakingrand": {
-   "observations": 336,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ni-seevetal-magicjoker": {
    "observations": 2,
    "resetEvents": 0,
@@ -1995,6 +1954,47 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-basel-piggybankinbreakingrand": {
+   "observations": 337,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -2093,7 +2093,7 @@
    }
   },
   "jp-nw-hohensyburg-88fortunes": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2112,7 +2112,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -2179,12 +2179,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 39,
-    "label": "Geringe Datenbasis",
+    "score": 60,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -2257,7 +2257,7 @@
    }
   },
   "jp-ch-basel-belllinkgrand": {
-   "observations": 337,
+   "observations": 338,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2363,7 +2363,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -2404,7 +2404,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -2445,7 +2445,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -2486,7 +2486,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -2626,7 +2626,7 @@
    }
   },
   "jp-ch-basel-dragontriogrand": {
-   "observations": 339,
+   "observations": 340,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2667,7 +2667,7 @@
    }
   },
   "jp-ch-basel-fulaicailaigrand": {
-   "observations": 341,
+   "observations": 342,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2708,16 +2708,16 @@
    }
   },
   "jp-nw-badoeynhausen-huffnpuff": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -2727,7 +2727,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -2753,12 +2753,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -2913,47 +2913,6 @@
    }
   },
   "jp-ch-basel-dragonjinlongjinbaogrand": {
-   "observations": 337,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-ch-basel-huffnevenmoresuper": {
    "observations": 338,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -2994,17 +2953,58 @@
     ]
    }
   },
-  "jp-nw-badoeynhausen-blackjack213": {
-   "observations": 2,
+  "jp-ch-basel-huffnevenmoresuper": {
+   "observations": 339,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-nw-badoeynhausen-blackjack213": {
+   "observations": 3,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -3014,7 +3014,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -3060,7 +3060,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -3081,12 +3081,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -3159,16 +3159,16 @@
    }
   },
   "jp-nw-badoeynhausen-lightninglink": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -3178,7 +3178,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -3241,16 +3241,16 @@
    }
   },
   "jp-nw-aachen-cashconnection": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 61,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 40,
+    "label": "Geringe Datenbasis",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 80,
+      "value": 20,
       "weight": 0.35
      },
      {
@@ -3260,7 +3260,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -3282,16 +3282,16 @@
    }
   },
   "jp-nw-duisburg-cashconnection": {
-   "observations": 2,
-   "resetEvents": 0,
+   "observations": 3,
+   "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -3301,7 +3301,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -3364,7 +3364,7 @@
    }
   },
   "jp-nw-hohensyburg-cashconnection": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3383,7 +3383,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -3487,7 +3487,7 @@
    }
   },
   "jp-nw-duisburg-xtensionlinkvol2": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3506,7 +3506,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -3569,16 +3569,16 @@
    }
   },
   "jp-by-garmisch-hausmagictreasures": {
-   "observations": 1,
+   "observations": 2,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 39,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -3588,7 +3588,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 2,
+      "value": 4,
       "weight": 0.15
      },
      {
@@ -3655,12 +3655,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -3897,7 +3897,7 @@
    }
   },
   "jp-nw-aachen-blackjack213": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3916,53 +3916,12 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
       "name": "Abrufstabilität",
       "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-ch-basel-cashconnectioned2grand": {
-   "observations": 335,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
       "weight": 0.15
      },
      {
@@ -3983,12 +3942,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -4044,7 +4003,48 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-basel-cashconnectioned2grand": {
+   "observations": 336,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -4102,7 +4102,7 @@
    }
   },
   "jp-net-swiss-jackpot-quickhitlinkgrand": {
-   "observations": 335,
+   "observations": 336,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -4225,7 +4225,7 @@
    }
   },
   "jp-ch-basel-quickhitlinkgrand": {
-   "observations": 339,
+   "observations": 340,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -4307,11 +4307,11 @@
    }
   },
   "jp-by-garmisch-cashconnection": {
-   "observations": 1,
+   "observations": 2,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 60,
+    "score": 61,
     "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
@@ -4326,7 +4326,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 2,
+      "value": 4,
       "weight": 0.15
      },
      {
@@ -4352,12 +4352,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -4470,8 +4470,8 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-cashconnectiongrand": {
-   "observations": 208,
+  "jp-ch-basel-cashconnectiongrand": {
+   "observations": 209,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -4511,8 +4511,8 @@
     ]
    }
   },
-  "jp-ch-basel-cashconnectiongrand": {
-   "observations": 208,
+  "jp-net-swiss-jackpot-cashconnectiongrand": {
+   "observations": 209,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -4659,7 +4659,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -4885,12 +4885,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -5028,7 +5028,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -5069,7 +5069,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -5110,7 +5110,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -5151,7 +5151,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -5192,7 +5192,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -5455,16 +5455,16 @@
    }
   },
   "jp-nw-duisburg-lightning": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -5474,7 +5474,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -5582,12 +5582,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -5824,16 +5824,16 @@
    }
   },
   "jp-by-garmisch-belllink": {
-   "observations": 1,
+   "observations": 2,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 60,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 40,
+    "label": "Geringe Datenbasis",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 80,
+      "value": 20,
       "weight": 0.35
      },
      {
@@ -5843,7 +5843,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 2,
+      "value": 4,
       "weight": 0.15
      },
      {
@@ -5906,16 +5906,16 @@
    }
   },
   "jp-by-garmisch-lockitlink": {
-   "observations": 1,
+   "observations": 2,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 39,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -5925,7 +5925,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 2,
+      "value": 4,
       "weight": 0.15
      },
      {
@@ -6033,12 +6033,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -6152,7 +6152,7 @@
    }
   },
   "jp-nw-duisburg-huffnpuff": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -6171,7 +6171,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -6238,12 +6238,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -6422,7 +6422,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -6480,16 +6480,16 @@
    }
   },
   "jp-nw-hohensyburg-cloverlink": {
-   "observations": 2,
-   "resetEvents": 0,
+   "observations": 3,
+   "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -6499,7 +6499,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -6521,16 +6521,16 @@
    }
   },
   "jp-nw-duisburg-lionlink": {
-   "observations": 2,
-   "resetEvents": 0,
+   "observations": 3,
+   "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -6540,7 +6540,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -6603,7 +6603,7 @@
    }
   },
   "jp-nw-aachen-baobaoriches": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -6622,7 +6622,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -6791,7 +6791,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -6931,7 +6931,7 @@
    }
   },
   "jp-nw-duisburg-dragonlink": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -6950,7 +6950,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -6976,12 +6976,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -7119,7 +7119,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -7160,7 +7160,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -7201,7 +7201,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -7570,7 +7570,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -7628,16 +7628,16 @@
    }
   },
   "jp-nw-aachen-fortuneharmony": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -7647,7 +7647,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -8284,7 +8284,7 @@
    }
   },
   "jp-nw-hohensyburg-belllink": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -8303,7 +8303,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -8390,7 +8390,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -8407,16 +8407,16 @@
    }
   },
   "jp-nw-aachen-baozhuzhaofu": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -8426,7 +8426,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -8513,7 +8513,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -8530,16 +8530,16 @@
    }
   },
   "jp-nw-badoeynhausen-momummy": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -8549,7 +8549,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -8575,12 +8575,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -8776,7 +8776,7 @@
    }
   },
   "jp-nw-duisburg-cloverlink": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -8795,48 +8795,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-he-badwildungen-imperaprolink": {
-   "observations": 2,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -8878,6 +8837,47 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 44,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-he-badwildungen-imperaprolink": {
+   "observations": 2,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 40,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 4,
       "weight": 0.15
      },
      {
@@ -8964,7 +8964,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -8985,12 +8985,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -9104,7 +9104,7 @@
    }
   },
   "jp-nw-aachen-nighttowers": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -9123,7 +9123,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -9149,12 +9149,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -9350,11 +9350,11 @@
    }
   },
   "jp-by-garmisch-sbpm": {
-   "observations": 1,
+   "observations": 2,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 60,
+    "score": 61,
     "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
@@ -9369,7 +9369,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 2,
+      "value": 4,
       "weight": 0.15
      },
      {
@@ -9473,16 +9473,16 @@
    }
   },
   "jp-nw-duisburg-nighttower": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -9492,7 +9492,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -9518,12 +9518,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -9678,7 +9678,7 @@
    }
   },
   "jp-nw-duisburg-merkurfivevii": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -9697,7 +9697,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -9743,7 +9743,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -10051,12 +10051,12 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -10088,16 +10088,16 @@
    }
   },
   "jp-nw-aachen-merkurfive": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -10107,7 +10107,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -10170,16 +10170,16 @@
    }
   },
   "jp-nw-aachen-mysterygold": {
-   "observations": 2,
+   "observations": 3,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
+    "score": 61,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -10189,7 +10189,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 4,
+      "value": 6,
       "weight": 0.15
      },
      {
@@ -10276,7 +10276,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
@@ -10707,7 +10707,7 @@
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 74,
+    "score": 75,
     "label": "Gute Datenqualität",
     "parts": [
      {
@@ -10727,7 +10727,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 98,
+      "value": 99,
       "weight": 0.15
      },
      {
