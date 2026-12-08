@@ -1688,5 +1688,31 @@
   "earliest": "2026-12-08T17:36:07.373Z",
   "latest": "2026-12-08T17:41:07.421Z",
   "dropShare": 0.307
+ },
+ {
+  "eventId": "ev-jp-net-swiss-jackpot-studpoker-1796756098346",
+  "jackpotId": "jp-net-swiss-jackpot-studpoker",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "STUD POKER JACKPOT",
+  "casinoId": null,
+  "networkId": "net-swiss-jackpot",
+  "sourceId": "grandcasino-bern",
+  "sourceUrl": "https://www.grandcasino-bern.ch/en/game/jackpots",
+  "currency": "CHF",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 9125860,
+   "at": "2026-12-08T18:49:58.478Z"
+  },
+  "firstAfter": {
+   "amountMinor": 8213270,
+   "at": "2026-12-08T18:54:58.346Z"
+  },
+  "earliest": "2026-12-08T18:49:58.478Z",
+  "latest": "2026-12-08T18:54:58.346Z",
+  "dropShare": 0.1
  }
 ]
