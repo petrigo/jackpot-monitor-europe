@@ -1636,5 +1636,57 @@
   "earliest": "2026-12-08T15:22:33.352Z",
   "latest": "2026-12-08T16:51:32.893Z",
   "dropShare": 0.058
+ },
+ {
+  "eventId": "ev-jp-cz-palasinomikulov-neontreasures-1796751667421",
+  "jackpotId": "jp-cz-palasinomikulov-neontreasures",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Neon Treasures",
+  "casinoId": "cz-palasinomikulov",
+  "networkId": null,
+  "sourceId": "palasino-palasinomikulov",
+  "sourceUrl": "https://mikulov.palasino.eu/en/",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 7010122,
+   "at": "2026-12-08T17:36:07.373Z"
+  },
+  "firstAfter": {
+   "amountMinor": 715342,
+   "at": "2026-12-08T17:41:07.421Z"
+  },
+  "earliest": "2026-12-08T17:36:07.373Z",
+  "latest": "2026-12-08T17:41:07.421Z",
+  "dropShare": 0.898
+ },
+ {
+  "eventId": "ev-jp-cz-palasinomikulov-belllinkgrand-1796751667421",
+  "jackpotId": "jp-cz-palasinomikulov-belllinkgrand",
+  "label": "vermuteter Reset",
+  "tier": "grand",
+  "tierLabel": "Grand",
+  "system": "Jackpot Bell Link",
+  "casinoId": "cz-palasinomikulov",
+  "networkId": null,
+  "sourceId": "palasino-palasinomikulov",
+  "sourceUrl": "https://mikulov.palasino.eu/en/",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1452599,
+   "at": "2026-12-08T17:36:07.373Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1007060,
+   "at": "2026-12-08T17:41:07.421Z"
+  },
+  "earliest": "2026-12-08T17:36:07.373Z",
+  "latest": "2026-12-08T17:41:07.421Z",
+  "dropShare": 0.307
  }
 ]
