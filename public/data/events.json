@@ -1740,5 +1740,31 @@
   "earliest": "2026-12-08T19:30:23.860Z",
   "latest": "2026-12-08T19:35:23.914Z",
   "dropShare": 0.1
+ },
+ {
+  "eventId": "ev-jp-ch-badragaz-tamina-1796768837103",
+  "jackpotId": "jp-ch-badragaz-tamina",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Tamina Jackpot",
+  "casinoId": "ch-badragaz",
+  "networkId": null,
+  "sourceId": "casinos-ch",
+  "sourceUrl": "https://www.casinos.ch/jackpots.cfm",
+  "currency": "CHF",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 8082800,
+   "at": "2026-12-08T22:22:17.206Z"
+  },
+  "firstAfter": {
+   "amountMinor": 2841200,
+   "at": "2026-12-08T22:27:17.103Z"
+  },
+  "earliest": "2026-12-08T22:22:17.206Z",
+  "latest": "2026-12-08T22:27:17.103Z",
+  "dropShare": 0.648
  }
 ]
