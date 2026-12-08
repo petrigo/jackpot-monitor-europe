@@ -1714,5 +1714,31 @@
   "earliest": "2026-12-08T18:49:58.478Z",
   "latest": "2026-12-08T18:54:58.346Z",
   "dropShare": 0.1
+ },
+ {
+  "eventId": "ev-jp-ch-badragaz-barenpoker-1796758523914",
+  "jackpotId": "jp-ch-badragaz-barenpoker",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Bären-Poker-Jackpot",
+  "casinoId": "ch-badragaz",
+  "networkId": null,
+  "sourceId": "casinos-ch",
+  "sourceUrl": "https://www.casinos.ch/jackpots.cfm",
+  "currency": "CHF",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 9125800,
+   "at": "2026-12-08T19:30:23.860Z"
+  },
+  "firstAfter": {
+   "amountMinor": 8213200,
+   "at": "2026-12-08T19:35:23.914Z"
+  },
+  "earliest": "2026-12-08T19:30:23.860Z",
+  "latest": "2026-12-08T19:35:23.914Z",
+  "dropShare": 0.1
  }
 ]
