@@ -1610,5 +1610,31 @@
   "earliest": "2026-12-07T10:17:52.660Z",
   "latest": "2026-12-07T23:37:23.841Z",
   "dropShare": 0.214
+ },
+ {
+  "eventId": "ev-jp-cz-palasinowullowitz-cashconnectiongrand-1796748692893",
+  "jackpotId": "jp-cz-palasinowullowitz-cashconnectiongrand",
+  "label": "vermuteter Reset",
+  "tier": "grand",
+  "tierLabel": "Grand",
+  "system": "Cash Connection",
+  "casinoId": "cz-palasinowullowitz",
+  "networkId": null,
+  "sourceId": "palasino-palasinowullowitz",
+  "sourceUrl": "https://wullowitz.palasino.eu/en/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1596818,
+   "at": "2026-12-08T15:22:33.352Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1504382,
+   "at": "2026-12-08T16:51:32.893Z"
+  },
+  "earliest": "2026-12-08T15:22:33.352Z",
+  "latest": "2026-12-08T16:51:32.893Z",
+  "dropShare": 0.058
  }
 ]
