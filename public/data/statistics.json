@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-08T19:50:23.527Z",
+ "generatedAt": "2026-12-08T19:55:23.871Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
-   "observations": 646,
+   "observations": 647,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -43,7 +43,7 @@
    }
   },
   "jp-net-swiss-jackpot-swiss": {
-   "observations": 62,
+   "observations": 63,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -166,7 +166,7 @@
    }
   },
   "jp-net-bayern-jackpot-bayern": {
-   "observations": 224,
+   "observations": 225,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -412,7 +412,7 @@
    }
   },
   "jp-net-swiss-jackpot-risingfortunesgrand": {
-   "observations": 644,
+   "observations": 645,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -576,7 +576,7 @@
    }
   },
   "jp-net-hamburg-jackpot-hamburg": {
-   "observations": 424,
+   "observations": 425,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -945,7 +945,7 @@
    }
   },
   "jp-ch-bern-maniasuper": {
-   "observations": 40,
+   "observations": 41,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -964,7 +964,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 80,
+      "value": 82,
       "weight": 0.15
      },
      {
@@ -1642,7 +1642,7 @@
    }
   },
   "jp-net-swiss-jackpot-lionlinkgrand": {
-   "observations": 636,
+   "observations": 637,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1847,7 +1847,7 @@
    }
   },
   "jp-ch-basel-piggybankinbreakingrand": {
-   "observations": 632,
+   "observations": 633,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1888,7 +1888,7 @@
    }
   },
   "jp-ch-basel-belllinkgrand": {
-   "observations": 634,
+   "observations": 635,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2626,7 +2626,7 @@
    }
   },
   "jp-ch-basel-dragontriogrand": {
-   "observations": 636,
+   "observations": 637,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2667,7 +2667,7 @@
    }
   },
   "jp-ch-basel-fulaicailaigrand": {
-   "observations": 641,
+   "observations": 642,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3035,6 +3035,47 @@
     ]
    }
   },
+  "jp-ch-basel-huffnevenmoresuper": {
+   "observations": 636,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-ch-baden-popup": {
    "observations": 37,
    "resetEvents": 0,
@@ -3076,49 +3117,8 @@
     ]
    }
   },
-  "jp-ch-basel-huffnevenmoresuper": {
-   "observations": 635,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-basel-dragonjinlongjinbaogrand": {
-   "observations": 634,
+   "observations": 635,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3200,7 +3200,7 @@
    }
   },
   "jp-ch-bern-blazing7major": {
-   "observations": 19,
+   "observations": 20,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3219,7 +3219,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 38,
+      "value": 40,
       "weight": 0.15
      },
      {
@@ -3815,7 +3815,7 @@
    }
   },
   "jp-ch-basel-cashconnectioned2grand": {
-   "observations": 634,
+   "observations": 635,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3937,47 +3937,6 @@
     ]
    }
   },
-  "jp-ch-basel-quickhitlinkgrand": {
-   "observations": 636,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ni-badzwischenahn-madmillions": {
    "observations": 3,
    "resetEvents": 0,
@@ -4071,6 +4030,47 @@
      {
       "name": "Aktualität",
       "value": 50,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-basel-quickhitlinkgrand": {
+   "observations": 637,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
       "weight": 0.35
      },
      {
@@ -4266,7 +4266,7 @@
    }
   },
   "jp-net-swiss-jackpot-cashconnectiongrand": {
-   "observations": 473,
+   "observations": 474,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -4307,7 +4307,7 @@
    }
   },
   "jp-ch-basel-cashconnectiongrand": {
-   "observations": 477,
+   "observations": 478,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -8243,7 +8243,7 @@
    }
   },
   "jp-ch-bern-maniasupermystery": {
-   "observations": 39,
+   "observations": 40,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -8262,7 +8262,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 78,
+      "value": 80,
       "weight": 0.15
      },
      {
@@ -8940,7 +8940,7 @@
    }
   },
   "jp-ch-bern-blazing7minor": {
-   "observations": 19,
+   "observations": 20,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -8959,7 +8959,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 38,
+      "value": 40,
       "weight": 0.15
      },
      {
@@ -9022,7 +9022,7 @@
    }
   },
   "jp-ch-bern-maniamidi": {
-   "observations": 40,
+   "observations": 41,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -9041,7 +9041,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 80,
+      "value": 82,
       "weight": 0.15
      },
      {
@@ -9637,7 +9637,7 @@
    }
   },
   "jp-ch-bern-maniamembarclub": {
-   "observations": 40,
+   "observations": 41,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -9656,7 +9656,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 80,
+      "value": 82,
       "weight": 0.15
      },
      {
@@ -10170,7 +10170,7 @@
    }
   },
   "jp-ch-bern-maniamini": {
-   "observations": 40,
+   "observations": 41,
    "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
@@ -10189,7 +10189,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 80,
+      "value": 82,
       "weight": 0.15
      },
      {
