@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-10T18:15:55.978Z",
+ "generatedAt": "2026-12-10T18:20:55.882Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
-   "observations": 1166,
+   "observations": 1167,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -125,7 +125,7 @@
    }
   },
   "jp-net-bayern-jackpot-bayern": {
-   "observations": 382,
+   "observations": 383,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -231,7 +231,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -313,7 +313,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -371,7 +371,7 @@
    }
   },
   "jp-net-swiss-jackpot-risingfortunesgrand": {
-   "observations": 1162,
+   "observations": 1163,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -535,7 +535,7 @@
    }
   },
   "jp-net-hamburg-jackpot-hamburg": {
-   "observations": 787,
+   "observations": 788,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -682,7 +682,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -723,7 +723,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -1133,7 +1133,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -1642,7 +1642,7 @@
    }
   },
   "jp-net-swiss-jackpot-belllinkgrand": {
-   "observations": 313,
+   "observations": 314,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1888,7 +1888,7 @@
    }
   },
   "jp-ch-basel-piggybankinbreakingrand": {
-   "observations": 1150,
+   "observations": 1151,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1994,7 +1994,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -2093,7 +2093,7 @@
    }
   },
   "jp-ch-basel-lionlinkgrand": {
-   "observations": 314,
+   "observations": 315,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2240,7 +2240,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -2363,7 +2363,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -2749,7 +2749,7 @@
    }
   },
   "jp-ch-basel-dragontriogrand": {
-   "observations": 1145,
+   "observations": 1146,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2790,7 +2790,7 @@
    }
   },
   "jp-ch-basel-fulaicailaigrand": {
-   "observations": 1156,
+   "observations": 1157,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2896,7 +2896,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -3200,7 +3200,7 @@
    }
   },
   "jp-ch-basel-huffnevenmoresuper": {
-   "observations": 1144,
+   "observations": 1145,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3241,7 +3241,7 @@
    }
   },
   "jp-ch-basel-dragonjinlongjinbaogrand": {
-   "observations": 1150,
+   "observations": 1151,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3405,7 +3405,7 @@
    }
   },
   "jp-ch-basel-huffnpuffmoneymansion": {
-   "observations": 348,
+   "observations": 349,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3855,6 +3855,47 @@
     ]
    }
   },
+  "jp-ch-basel-cashconnectioned2grand": {
+   "observations": 1144,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-by-feuchtwangen-xtension": {
    "observations": 4,
    "resetEvents": 1,
@@ -3937,49 +3978,8 @@
     ]
    }
   },
-  "jp-ch-basel-cashconnectioned2grand": {
-   "observations": 1143,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-net-swiss-jackpot-cashconnectioned2grand": {
-   "observations": 477,
+   "observations": 478,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -4183,47 +4183,6 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-quickhitlinkgrand": {
-   "observations": 1139,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ni-badzwischenahn-madmillions": {
    "observations": 3,
    "resetEvents": 0,
@@ -4270,8 +4229,8 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 69,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 70,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
@@ -4286,6 +4245,47 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 4,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-basel-quickhitlinkgrand": {
+   "observations": 1144,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -4306,8 +4306,8 @@
     ]
    }
   },
-  "jp-ch-basel-quickhitlinkgrand": {
-   "observations": 1143,
+  "jp-net-swiss-jackpot-quickhitlinkgrand": {
+   "observations": 1140,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -4577,7 +4577,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -4680,8 +4680,8 @@
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 69,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 70,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
@@ -4700,7 +4700,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -4987,7 +4987,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -5008,8 +5008,8 @@
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 69,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 70,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
@@ -5028,7 +5028,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -5069,7 +5069,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -5110,7 +5110,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -5254,8 +5254,8 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 69,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 70,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
@@ -5274,7 +5274,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -6012,7 +6012,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -6135,7 +6135,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -6176,7 +6176,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -6484,8 +6484,8 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 69,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 70,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
@@ -6504,7 +6504,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -6545,7 +6545,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -6894,7 +6894,7 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 62,
+    "score": 63,
     "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
@@ -6914,7 +6914,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -6935,7 +6935,7 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 62,
+    "score": 63,
     "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
@@ -6955,7 +6955,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -6976,8 +6976,8 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 69,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 70,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
@@ -6996,7 +6996,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -7324,7 +7324,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -8206,8 +8206,8 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 69,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 70,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
@@ -8226,7 +8226,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -8267,7 +8267,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -8390,7 +8390,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -8411,7 +8411,7 @@
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 62,
+    "score": 63,
     "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
@@ -8431,7 +8431,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -9374,7 +9374,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -9825,7 +9825,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -10112,7 +10112,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
