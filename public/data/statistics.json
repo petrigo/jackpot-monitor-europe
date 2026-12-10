@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T15:54:41.752Z",
+ "generatedAt": "2026-12-10T15:59:41.096Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 1151,
@@ -535,7 +535,7 @@
    }
   },
   "jp-net-hamburg-jackpot-hamburg": {
-   "observations": 759,
+   "observations": 760,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1724,8 +1724,8 @@
    }
   },
   "jp-ch-luzern-risingtreasures": {
-   "observations": 276,
-   "resetEvents": 15,
+   "observations": 277,
+   "resetEvents": 16,
    "confirmedPayouts": 0,
    "quality": {
     "score": 90,
@@ -2052,8 +2052,8 @@
    }
   },
   "jp-ch-luzern-cashconnection4": {
-   "observations": 237,
-   "resetEvents": 15,
+   "observations": 238,
+   "resetEvents": 16,
    "confirmedPayouts": 0,
    "quality": {
     "score": 90,
@@ -5209,8 +5209,8 @@
    }
   },
   "jp-ch-luzern-xtensionlinkvol2": {
-   "observations": 238,
-   "resetEvents": 15,
+   "observations": 239,
+   "resetEvents": 16,
    "confirmedPayouts": 0,
    "quality": {
     "score": 90,
@@ -6111,8 +6111,8 @@
    }
   },
   "jp-ch-luzern-belllink2": {
-   "observations": 190,
-   "resetEvents": 15,
+   "observations": 191,
+   "resetEvents": 16,
    "confirmedPayouts": 0,
    "quality": {
     "score": 90,
@@ -7545,47 +7545,6 @@
     ]
    }
   },
-  "jp-ch-baden-lions": {
-   "observations": 59,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 84,
-    "label": "Gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 70,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-bern-maniasupermystery": {
    "observations": 66,
    "resetEvents": 0,
@@ -7612,6 +7571,47 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-baden-lions": {
+   "observations": 59,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 84,
+    "label": "Gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 70,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
       "weight": 0.15
      },
      {
