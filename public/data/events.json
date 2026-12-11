@@ -3508,5 +3508,109 @@
   "earliest": "2026-12-11T19:09:48.726Z",
   "latest": "2026-12-11T19:14:48.470Z",
   "dropShare": 0.7
+ },
+ {
+  "eventId": "ev-jp-ch-luzern-xtensionlinkvol2-1797017388215",
+  "jackpotId": "jp-ch-luzern-xtensionlinkvol2",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Xtension Link Vol. 2",
+  "casinoId": "ch-luzern",
+  "networkId": null,
+  "sourceId": "grandcasino-luzern",
+  "sourceUrl": "https://www.grandcasinoluzern.ch/",
+  "currency": "CHF",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1524700,
+   "at": "2026-12-11T19:24:48.807Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1067300,
+   "at": "2026-12-11T19:29:48.215Z"
+  },
+  "earliest": "2026-12-11T19:24:48.807Z",
+  "latest": "2026-12-11T19:29:48.215Z",
+  "dropShare": 0.3
+ },
+ {
+  "eventId": "ev-jp-ch-luzern-cashconnection4-1797017388215",
+  "jackpotId": "jp-ch-luzern-cashconnection4",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Cash Connection 4",
+  "casinoId": "ch-luzern",
+  "networkId": null,
+  "sourceId": "grandcasino-luzern",
+  "sourceUrl": "https://www.grandcasinoluzern.ch/",
+  "currency": "CHF",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 2058100,
+   "at": "2026-12-11T19:24:48.807Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1440700,
+   "at": "2026-12-11T19:29:48.215Z"
+  },
+  "earliest": "2026-12-11T19:24:48.807Z",
+  "latest": "2026-12-11T19:29:48.215Z",
+  "dropShare": 0.3
+ },
+ {
+  "eventId": "ev-jp-ch-luzern-risingtreasures-1797017388215",
+  "jackpotId": "jp-ch-luzern-risingtreasures",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Rising Treasures",
+  "casinoId": "ch-luzern",
+  "networkId": null,
+  "sourceId": "grandcasino-luzern",
+  "sourceUrl": "https://www.grandcasinoluzern.ch/",
+  "currency": "CHF",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 2158900,
+   "at": "2026-12-11T19:24:48.807Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1511200,
+   "at": "2026-12-11T19:29:48.215Z"
+  },
+  "earliest": "2026-12-11T19:24:48.807Z",
+  "latest": "2026-12-11T19:29:48.215Z",
+  "dropShare": 0.3
+ },
+ {
+  "eventId": "ev-jp-ch-luzern-belllink2-1797017388215",
+  "jackpotId": "jp-ch-luzern-belllink2",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Bell Link 2",
+  "casinoId": "ch-luzern",
+  "networkId": null,
+  "sourceId": "grandcasino-luzern",
+  "sourceUrl": "https://www.grandcasinoluzern.ch/",
+  "currency": "CHF",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1313000,
+   "at": "2026-12-11T19:24:48.807Z"
+  },
+  "firstAfter": {
+   "amountMinor": 919100,
+   "at": "2026-12-11T19:29:48.215Z"
+  },
+  "earliest": "2026-12-11T19:24:48.807Z",
+  "latest": "2026-12-11T19:29:48.215Z",
+  "dropShare": 0.3
  }
 ]
