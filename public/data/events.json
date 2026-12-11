@@ -3248,5 +3248,31 @@
   "earliest": "2026-12-10T22:50:31.645Z",
   "latest": "2026-12-10T22:55:32.019Z",
   "dropShare": 0.091
+ },
+ {
+  "eventId": "ev-jp-ch-zuerich-barenpoker-1796970631466",
+  "jackpotId": "jp-ch-zuerich-barenpoker",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Bären-Poker-Jackpot",
+  "casinoId": "ch-zuerich",
+  "networkId": null,
+  "sourceId": "casinos-ch",
+  "sourceUrl": "https://www.casinos.ch/jackpots.cfm",
+  "currency": "CHF",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 8163500,
+   "at": "2026-12-11T06:25:31.393Z"
+  },
+  "firstAfter": {
+   "amountMinor": 7424700,
+   "at": "2026-12-11T06:30:31.466Z"
+  },
+  "earliest": "2026-12-11T06:25:31.393Z",
+  "latest": "2026-12-11T06:30:31.466Z",
+  "dropShare": 0.091
  }
 ]
