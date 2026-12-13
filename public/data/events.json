@@ -3716,5 +3716,31 @@
   "earliest": "2026-12-13T10:50:29.830Z",
   "latest": "2026-12-13T10:55:29.648Z",
   "dropShare": 0.119
+ },
+ {
+  "eventId": "ev-jp-ch-luzern-risingtreasures-1797203161370",
+  "jackpotId": "jp-ch-luzern-risingtreasures",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Rising Treasures",
+  "casinoId": "ch-luzern",
+  "networkId": null,
+  "sourceId": "grandcasino-luzern",
+  "sourceUrl": "https://www.grandcasinoluzern.ch/",
+  "currency": "CHF",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 2204200,
+   "at": "2026-12-13T16:38:09.539Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1503600,
+   "at": "2026-12-13T23:06:01.370Z"
+  },
+  "earliest": "2026-12-13T16:38:09.539Z",
+  "latest": "2026-12-13T23:06:01.370Z",
+  "dropShare": 0.318
  }
 ]
