@@ -4340,5 +4340,57 @@
   "earliest": "2026-12-14T13:45:04.362Z",
   "latest": "2026-12-14T14:00:04.988Z",
   "dropShare": 0.37
+ },
+ {
+  "eventId": "ev-jp-nw-aachen-merkurfive-1797258643987",
+  "jackpotId": "jp-nw-aachen-merkurfive",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Merkur Five",
+  "casinoId": "nw-aachen",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 238300,
+   "at": "2026-12-14T14:15:43.120Z"
+  },
+  "firstAfter": {
+   "amountMinor": 209745,
+   "at": "2026-12-14T14:30:43.987Z"
+  },
+  "earliest": "2026-12-14T14:15:43.120Z",
+  "latest": "2026-12-14T14:30:43.987Z",
+  "dropShare": 0.12
+ },
+ {
+  "eventId": "ev-jp-nw-aachen-mysterygold-1797258643987",
+  "jackpotId": "jp-nw-aachen-mysterygold",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Mystery Gold",
+  "casinoId": "nw-aachen",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 285000,
+   "at": "2026-12-14T14:15:43.120Z"
+  },
+  "firstAfter": {
+   "amountMinor": 30858,
+   "at": "2026-12-14T14:30:43.987Z"
+  },
+  "earliest": "2026-12-14T14:15:43.120Z",
+  "latest": "2026-12-14T14:30:43.987Z",
+  "dropShare": 0.892
  }
 ]
