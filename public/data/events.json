@@ -4418,5 +4418,31 @@
   "earliest": "2026-12-14T14:30:43.987Z",
   "latest": "2026-12-14T14:46:32.350Z",
   "dropShare": 0.47
+ },
+ {
+  "eventId": "ev-jp-ch-badragaz-calanda-1797270967748",
+  "jackpotId": "jp-ch-badragaz-calanda",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Calanda Jackpot",
+  "casinoId": "ch-badragaz",
+  "networkId": null,
+  "sourceId": "casinos-ch",
+  "sourceUrl": "https://www.casinos.ch/jackpots.cfm",
+  "currency": "CHF",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 189600,
+   "at": "2026-12-13T06:22:58.874Z"
+  },
+  "firstAfter": {
+   "amountMinor": 100200,
+   "at": "2026-12-14T17:56:07.748Z"
+  },
+  "earliest": "2026-12-13T06:22:58.874Z",
+  "latest": "2026-12-14T17:56:07.748Z",
+  "dropShare": 0.472
  }
 ]
