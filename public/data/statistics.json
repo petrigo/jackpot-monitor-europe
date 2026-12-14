@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T15:52:06.548Z",
+ "generatedAt": "2026-12-14T15:57:06.066Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -494,7 +494,7 @@
    }
   },
   "jp-net-hamburg-jackpot-hamburg": {
-   "observations": 1408,
+   "observations": 1409,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1273,7 +1273,7 @@
    }
   },
   "jp-net-swiss-jackpot-belllinkgrand": {
-   "observations": 1211,
+   "observations": 1212,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1601,7 +1601,7 @@
    }
   },
   "jp-ch-basel-lionlinkgrand": {
-   "observations": 1215,
+   "observations": 1216,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2912,6 +2912,47 @@
     ]
    }
   },
+  "jp-ch-basel-huffnpuffmoneymansion": {
+   "observations": 1248,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-ni-seevetal-belllink": {
    "observations": 3,
    "resetEvents": 0,
@@ -2938,47 +2979,6 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-ch-basel-huffnpuffmoneymansion": {
-   "observations": 1247,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
       "weight": 0.15
      },
      {
@@ -3651,7 +3651,7 @@
    }
   },
   "jp-ch-basel-cashconnectiongrand": {
-   "observations": 1266,
+   "observations": 1267,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3692,7 +3692,7 @@
    }
   },
   "jp-net-swiss-jackpot-cashconnectiongrand": {
-   "observations": 1274,
+   "observations": 1275,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
