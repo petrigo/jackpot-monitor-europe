@@ -4262,5 +4262,83 @@
   "earliest": "2026-12-14T13:28:59.106Z",
   "latest": "2026-12-14T13:45:04.362Z",
   "dropShare": 0.151
+ },
+ {
+  "eventId": "ev-jp-sh-schenefeld-cloverlinkgrand-1797256804988",
+  "jackpotId": "jp-sh-schenefeld-cloverlinkgrand",
+  "label": "vermuteter Reset",
+  "tier": "grand",
+  "tierLabel": "Grand",
+  "system": "Clover Link",
+  "casinoId": "sh-schenefeld",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 2165300,
+   "at": "2026-12-14T13:45:04.362Z"
+  },
+  "firstAfter": {
+   "amountMinor": 2003420,
+   "at": "2026-12-14T14:00:04.988Z"
+  },
+  "earliest": "2026-12-14T13:45:04.362Z",
+  "latest": "2026-12-14T14:00:04.988Z",
+  "dropShare": 0.075
+ },
+ {
+  "eventId": "ev-jp-nw-duisburg-xtensionlinkvol2-1797256804988",
+  "jackpotId": "jp-nw-duisburg-xtensionlinkvol2",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Xtension Link Vol. 2",
+  "casinoId": "nw-duisburg",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1925200,
+   "at": "2026-12-14T13:45:04.362Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1739733,
+   "at": "2026-12-14T14:00:04.988Z"
+  },
+  "earliest": "2026-12-14T13:45:04.362Z",
+  "latest": "2026-12-14T14:00:04.988Z",
+  "dropShare": 0.096
+ },
+ {
+  "eventId": "ev-jp-nw-duisburg-lightning-1797256804988",
+  "jackpotId": "jp-nw-duisburg-lightning",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Lightning Jackpot",
+  "casinoId": "nw-duisburg",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1593400,
+   "at": "2026-12-14T13:45:04.362Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1004000,
+   "at": "2026-12-14T14:00:04.988Z"
+  },
+  "earliest": "2026-12-14T13:45:04.362Z",
+  "latest": "2026-12-14T14:00:04.988Z",
+  "dropShare": 0.37
  }
 ]
