@@ -4470,5 +4470,57 @@
   "earliest": "2026-12-14T21:48:22.616Z",
   "latest": "2026-12-14T21:53:22.729Z",
   "dropShare": 0.814
+ },
+ {
+  "eventId": "ev-jp-ni-braunschweig-cashconnection-1797287034461",
+  "jackpotId": "jp-ni-braunschweig-cashconnection",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Cash Connection",
+  "casinoId": "ni-braunschweig",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1621000,
+   "at": "2026-12-14T22:08:54.448Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1514300,
+   "at": "2026-12-14T22:23:54.461Z"
+  },
+  "earliest": "2026-12-14T22:08:54.448Z",
+  "latest": "2026-12-14T22:23:54.461Z",
+  "dropShare": 0.066
+ },
+ {
+  "eventId": "ev-jp-by-feuchtwangen-moneygong-1797287034461",
+  "jackpotId": "jp-by-feuchtwangen-moneygong",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Money Gong Jackpot",
+  "casinoId": "by-feuchtwangen",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 2695000,
+   "at": "2026-12-14T22:08:54.448Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1088000,
+   "at": "2026-12-14T22:23:54.461Z"
+  },
+  "earliest": "2026-12-14T22:08:54.448Z",
+  "latest": "2026-12-14T22:23:54.461Z",
+  "dropShare": 0.596
  }
 ]
