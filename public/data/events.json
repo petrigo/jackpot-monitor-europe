@@ -4730,5 +4730,83 @@
   "earliest": "2026-12-14T22:53:54.442Z",
   "latest": "2026-12-14T23:09:23.702Z",
   "dropShare": 0.475
+ },
+ {
+  "eventId": "ev-jp-by-badwiessee-belllink-1797295218855",
+  "jackpotId": "jp-by-badwiessee-belllink",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Bell Link",
+  "casinoId": "by-badwiessee",
+  "networkId": null,
+  "sourceId": "spielbanken-bayern",
+  "sourceUrl": "https://www.spielbanken-bayern.de/jackpot",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1926600,
+   "at": "2026-12-14T07:37:47.603Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1033000,
+   "at": "2026-12-15T00:40:18.855Z"
+  },
+  "earliest": "2026-12-14T07:37:47.603Z",
+  "latest": "2026-12-15T00:40:18.855Z",
+  "dropShare": 0.464
+ },
+ {
+  "eventId": "ev-jp-by-feuchtwangen-lockitlink-1797295218855",
+  "jackpotId": "jp-by-feuchtwangen-lockitlink",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Lock it Link",
+  "casinoId": "by-feuchtwangen",
+  "networkId": null,
+  "sourceId": "spielbanken-bayern",
+  "sourceUrl": "https://www.spielbanken-bayern.de/jackpot",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1450000,
+   "at": "2026-12-14T07:37:47.603Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1260000,
+   "at": "2026-12-15T00:40:18.855Z"
+  },
+  "earliest": "2026-12-14T07:37:47.603Z",
+  "latest": "2026-12-15T00:40:18.855Z",
+  "dropShare": 0.131
+ },
+ {
+  "eventId": "ev-jp-net-bayern-jackpot-moneygong-1797295218855",
+  "jackpotId": "jp-net-bayern-jackpot-moneygong",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Money Gong",
+  "casinoId": null,
+  "networkId": "net-bayern-jackpot",
+  "sourceId": "spielbanken-bayern",
+  "sourceUrl": "https://www.spielbanken-bayern.de/jackpot",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 2695000,
+   "at": "2026-12-14T07:37:47.603Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1088000,
+   "at": "2026-12-15T00:40:18.855Z"
+  },
+  "earliest": "2026-12-14T07:37:47.603Z",
+  "latest": "2026-12-15T00:40:18.855Z",
+  "dropShare": 0.596
  }
 ]
