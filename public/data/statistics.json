@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:32:09.548Z",
+ "generatedAt": "2026-12-15T10:37:09.426Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -535,7 +535,7 @@
    }
   },
   "jp-net-hamburg-jackpot-hamburg": {
-   "observations": 1547,
+   "observations": 1548,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1273,16 +1273,16 @@
    }
   },
   "jp-hh-esplanade-aktuellerstand": {
-   "observations": 4,
-   "resetEvents": 1,
+   "observations": 5,
+   "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 59,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 70,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 50,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -1292,7 +1292,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 8,
+      "value": 10,
       "weight": 0.15
      },
      {
