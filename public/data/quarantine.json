@@ -1,26 +1,5 @@
 [
  {
-  "at": "2026-12-14T02:03:22.353Z",
-  "reason": "Wert sieht aus wie eine Jahreszahl",
-  "obs": {
-   "jackpotId": "jp-ch-badragaz-calanda",
-   "name": "Calanda Jackpot",
-   "tier": null,
-   "tierLabel": null,
-   "system": "Calanda Jackpot",
-   "sourceUrl": "https://www.casinos.ch/jackpots.cfm",
-   "casinoId": "ch-badragaz",
-   "networkId": null,
-   "currency": "CHF",
-   "amountMinor": 198300,
-   "rawValue": "1983",
-   "sourceId": "casinos-ch",
-   "priority": 2,
-   "fetchedAt": "2026-12-14T02:03:22.353Z",
-   "sourceUpdatedAt": null
-  }
- },
- {
   "at": "2026-12-14T02:08:22.866Z",
   "reason": "Wert sieht aus wie eine Jahreszahl",
   "obs": {
@@ -10496,6 +10475,27 @@
    "sourceId": "isa-guide",
    "priority": 1,
    "fetchedAt": "2026-12-15T04:27:40.120Z",
+   "sourceUpdatedAt": "2026-12-14"
+  }
+ },
+ {
+  "at": "2026-12-15T04:32:40.180Z",
+  "reason": "Wert sieht aus wie eine Jahreszahl",
+  "obs": {
+   "jackpotId": "jp-hh-esplanade-liveevents",
+   "name": "LIVE-Events",
+   "tier": null,
+   "tierLabel": null,
+   "system": "LIVE-Events",
+   "sourceUrl": "https://www.spielbank-hamburg.de/",
+   "casinoId": "hh-esplanade",
+   "networkId": null,
+   "currency": "EUR",
+   "amountMinor": 202600,
+   "rawValue": "2026",
+   "sourceId": "spielbank-hamburg",
+   "priority": 3,
+   "fetchedAt": "2026-12-15T04:32:40.180Z",
    "sourceUpdatedAt": "2026-12-14"
   }
  }
