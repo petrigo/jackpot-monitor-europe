@@ -1,26 +1,5 @@
 [
  {
-  "at": "2026-12-15T03:42:40.320Z",
-  "reason": "Wert sieht aus wie eine Jahreszahl",
-  "obs": {
-   "jackpotId": "jp-by-badsteben-sbpm",
-   "name": "SBPM-Jackpot",
-   "tier": null,
-   "tierLabel": null,
-   "system": "SBPM-Jackpot",
-   "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
-   "casinoId": "by-badsteben",
-   "networkId": null,
-   "currency": "EUR",
-   "amountMinor": 207000,
-   "rawValue": "2070",
-   "sourceId": "isa-guide",
-   "priority": 1,
-   "fetchedAt": "2026-12-15T03:42:40.320Z",
-   "sourceUpdatedAt": "2026-12-14"
-  }
- },
- {
   "at": "2026-12-15T03:47:40.961Z",
   "reason": "Wert sieht aus wie eine Jahreszahl",
   "obs": {
@@ -10497,6 +10476,27 @@
    "priority": 1,
    "fetchedAt": "2026-12-16T18:10:04.520Z",
    "sourceUpdatedAt": "2026-12-14"
+  }
+ },
+ {
+  "at": "2026-12-16T18:15:04.384Z",
+  "reason": "Wert sieht aus wie eine Jahreszahl",
+  "obs": {
+   "jackpotId": "jp-hh-esplanade-liveevents",
+   "name": "LIVE-Events",
+   "tier": null,
+   "tierLabel": null,
+   "system": "LIVE-Events",
+   "sourceUrl": "https://www.spielbank-hamburg.de/",
+   "casinoId": "hh-esplanade",
+   "networkId": null,
+   "currency": "EUR",
+   "amountMinor": 202600,
+   "rawValue": "2026",
+   "sourceId": "spielbank-hamburg",
+   "priority": 3,
+   "fetchedAt": "2026-12-16T18:15:04.384Z",
+   "sourceUpdatedAt": "2026-12-16"
   }
  }
 ]
