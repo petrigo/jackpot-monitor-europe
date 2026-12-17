@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:40:42.664Z",
+ "generatedAt": "2026-12-17T11:46:40.476Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -26,7 +26,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -43,7 +43,7 @@
    }
   },
   "jp-net-swiss-jackpot-swiss": {
-   "observations": 214,
+   "observations": 215,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -354,7 +354,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -494,7 +494,7 @@
    }
   },
   "jp-net-hamburg-jackpot-hamburg": {
-   "observations": 1789,
+   "observations": 1790,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1092,7 +1092,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -1584,7 +1584,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -1601,7 +1601,7 @@
    }
   },
   "jp-ch-luzern-cashconnection4": {
-   "observations": 574,
+   "observations": 575,
    "resetEvents": 33,
    "confirmedPayouts": 0,
    "quality": {
@@ -1707,7 +1707,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -2322,7 +2322,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -2568,7 +2568,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -2609,7 +2609,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -2855,7 +2855,48 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-basel-dragonjinlongjinbaogrand": {
+   "observations": 2000,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -2897,47 +2938,6 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-ch-basel-dragonjinlongjinbaogrand": {
-   "observations": 2000,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
       "weight": 0.15
      },
      {
@@ -3035,32 +3035,32 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-huffnpuffmoneymansion": {
-   "observations": 276,
-   "resetEvents": 0,
+  "jp-nw-duisburg-xtensionlinkvol2": {
+   "observations": 4,
+   "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
+    "score": 51,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 100,
+      "value": 50,
       "weight": 0.35
      },
      {
       "name": "Verlässlichkeit der Quelle",
-      "value": 100,
+      "value": 60,
       "weight": 0.2
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 100,
+      "value": 8,
       "weight": 0.15
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -3101,7 +3101,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -3117,32 +3117,32 @@
     ]
    }
   },
-  "jp-nw-duisburg-xtensionlinkvol2": {
-   "observations": 4,
-   "resetEvents": 1,
+  "jp-net-swiss-jackpot-huffnpuffmoneymansion": {
+   "observations": 276,
+   "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 51,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 50,
+      "value": 100,
       "weight": 0.35
      },
      {
       "name": "Verlässlichkeit der Quelle",
-      "value": 60,
+      "value": 100,
       "weight": 0.2
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 8,
+      "value": 100,
       "weight": 0.15
      },
      {
       "name": "Abrufstabilität",
-      "value": 100,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -3347,7 +3347,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -3388,7 +3388,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -3675,7 +3675,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
@@ -3716,7 +3716,7 @@
      },
      {
       "name": "Abrufstabilität",
-      "value": 99,
+      "value": 98,
       "weight": 0.15
      },
      {
