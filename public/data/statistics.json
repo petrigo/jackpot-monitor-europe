@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T12:47:31.952Z",
+ "generatedAt": "2026-12-17T12:52:31.408Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -125,7 +125,7 @@
    }
   },
   "jp-net-bayern-jackpot-bayern": {
-   "observations": 836,
+   "observations": 837,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -4183,47 +4183,6 @@
     ]
    }
   },
-  "jp-ni-wolfsburg-madmillions": {
-   "observations": 4,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 51,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 50,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 8,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-luzern-risingtreasures": {
    "observations": 620,
    "resetEvents": 34,
@@ -4245,6 +4204,47 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ni-wolfsburg-madmillions": {
+   "observations": 4,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 51,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 50,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 8,
       "weight": 0.15
      },
      {
