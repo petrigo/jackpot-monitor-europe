@@ -5094,5 +5094,31 @@
   "earliest": "2026-12-16T17:49:21.762Z",
   "latest": "2026-12-16T17:54:21.942Z",
   "dropShare": 0.787
+ },
+ {
+  "eventId": "ev-jp-ch-badragaz-heidiland-1797489180177",
+  "jackpotId": "jp-ch-badragaz-heidiland",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Heidiland Jackpot",
+  "casinoId": "ch-badragaz",
+  "networkId": null,
+  "sourceId": "casinos-ch",
+  "sourceUrl": "https://www.casinos.ch/jackpots.cfm",
+  "currency": "CHF",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 42900,
+   "at": "2026-12-16T22:32:17.089Z"
+  },
+  "firstAfter": {
+   "amountMinor": 14700,
+   "at": "2026-12-17T06:33:00.177Z"
+  },
+  "earliest": "2026-12-16T22:32:17.089Z",
+  "latest": "2026-12-17T06:33:00.177Z",
+  "dropShare": 0.657
  }
 ]
