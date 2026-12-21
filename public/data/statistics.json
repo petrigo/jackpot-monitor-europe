@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T10:11:13.213Z",
+ "generatedAt": "2026-12-21T10:16:13.445Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -616,9 +616,9 @@
     ]
    }
   },
-  "jp-nw-duisburg-linkwave": {
+  "jp-nw-duisburg-endlesstreasure": {
    "observations": 5,
-   "resetEvents": 1,
+   "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
     "score": 41,
@@ -657,17 +657,17 @@
     ]
    }
   },
-  "jp-nw-duisburg-endlesstreasure": {
+  "jp-nw-badoeynhausen-pokerheadsupholdem": {
    "observations": 5,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
+    "score": 62,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -719,47 +719,6 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-nw-badoeynhausen-pokerheadsupholdem": {
-   "observations": 5,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 62,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 80,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
       "weight": 0.15
      },
      {
@@ -2174,9 +2133,9 @@
     ]
    }
   },
-  "jp-nw-duisburg-cashconnection": {
+  "jp-nw-badoeynhausen-huffnpuff": {
    "observations": 5,
-   "resetEvents": 2,
+   "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
     "score": 41,
@@ -2236,47 +2195,6 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 8,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-nw-badoeynhausen-huffnpuff": {
-   "observations": 5,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
       "weight": 0.15
      },
      {
@@ -3158,47 +3076,6 @@
     ]
    }
   },
-  "jp-nw-duisburg-xtensionlinkvol2": {
-   "observations": 5,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-net-swiss-jackpot-cashconnectioned2grand": {
    "observations": 2000,
    "resetEvents": 0,
@@ -3430,6 +3307,47 @@
      {
       "name": "Abrufstabilität",
       "value": 98,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-nw-duisburg-xtensionlinkvol2": {
+   "observations": 5,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -3917,6 +3835,47 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 6,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-nw-duisburg-cashconnection": {
+   "observations": 5,
+   "resetEvents": 2,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
       "weight": 0.15
      },
      {
@@ -4634,6 +4593,47 @@
     ]
    }
   },
+  "jp-nw-duisburg-linkwave": {
+   "observations": 5,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-cz-palasinofurthimwald-cloverlinkextremegrand": {
    "observations": 7,
    "resetEvents": 0,
@@ -4880,6 +4880,47 @@
     ]
    }
   },
+  "jp-nw-duisburg-huffnpuff": {
+   "observations": 5,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-by-badfuessing-cashconnection": {
    "observations": 4,
    "resetEvents": 0,
@@ -5065,47 +5106,6 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 8,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-nw-duisburg-huffnpuff": {
-   "observations": 5,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
       "weight": 0.15
      },
      {
@@ -5352,6 +5352,47 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 8,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-nw-badoeynhausen-blackjack213": {
+   "observations": 5,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
       "weight": 0.15
      },
      {
@@ -6110,47 +6151,6 @@
     ]
    }
   },
-  "jp-nw-badoeynhausen-blackjack213": {
-   "observations": 5,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-nw-hohensyburg-cloverlink": {
    "observations": 4,
    "resetEvents": 1,
@@ -6602,6 +6602,47 @@
     ]
    }
   },
+  "jp-nw-duisburg-dragonlink": {
+   "observations": 5,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-ni-seevetal-belllink": {
    "observations": 4,
    "resetEvents": 1,
@@ -6971,6 +7012,88 @@
     ]
    }
   },
+  "jp-nw-duisburg-lightning": {
+   "observations": 5,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-nw-duisburg-lionlink": {
+   "observations": 5,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 62,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 80,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-by-feuchtwangen-cashconnectionedition2": {
    "observations": 4,
    "resetEvents": 0,
@@ -7258,47 +7381,6 @@
     ]
    }
   },
-  "jp-nw-duisburg-dragonlink": {
-   "observations": 5,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-nw-hohensyburg-88fortunes": {
    "observations": 4,
    "resetEvents": 1,
@@ -7320,47 +7402,6 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 8,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-nw-duisburg-lionlink": {
-   "observations": 5,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 62,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 80,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
       "weight": 0.15
      },
      {
@@ -7504,88 +7545,6 @@
     ]
    }
   },
-  "jp-nw-duisburg-lightning": {
-   "observations": 5,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-nw-duisburg-cloverlink": {
-   "observations": 5,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-bern-blazing7minor": {
    "observations": 113,
    "resetEvents": 0,
@@ -7694,6 +7653,47 @@
      {
       "name": "Abrufstabilität",
       "value": 98,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-nw-duisburg-cloverlink": {
+   "observations": 5,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -8283,6 +8283,47 @@
     ]
    }
   },
+  "jp-nw-duisburg-merkurfivevii": {
+   "observations": 5,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-by-badkissingen-sbpm": {
    "observations": 3,
    "resetEvents": 0,
@@ -8406,7 +8447,7 @@
     ]
    }
   },
-  "jp-nw-duisburg-merkurfivevii": {
+  "jp-nw-duisburg-nighttower": {
    "observations": 5,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -8473,47 +8514,6 @@
      {
       "name": "Abrufstabilität",
       "value": 98,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-nw-duisburg-nighttower": {
-   "observations": 5,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
       "weight": 0.15
      },
      {
