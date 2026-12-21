@@ -7200,5 +7200,31 @@
   "earliest": "2026-12-21T11:26:57.222Z",
   "latest": "2026-12-21T11:41:57.685Z",
   "dropShare": 0.441
+ },
+ {
+  "eventId": "ev-jp-by-feuchtwangen-lionlink-1797854253008",
+  "jackpotId": "jp-by-feuchtwangen-lionlink",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Lion Link-Jackpot",
+  "casinoId": "by-feuchtwangen",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1405000,
+   "at": "2026-12-21T11:41:57.685Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1003600,
+   "at": "2026-12-21T11:57:33.008Z"
+  },
+  "earliest": "2026-12-21T11:41:57.685Z",
+  "latest": "2026-12-21T11:57:33.008Z",
+  "dropShare": 0.286
  }
 ]
