@@ -7226,5 +7226,57 @@
   "earliest": "2026-12-21T11:41:57.685Z",
   "latest": "2026-12-21T11:57:33.008Z",
   "dropShare": 0.286
+ },
+ {
+  "eventId": "ev-jp-by-garmisch-belllink-1797855152402",
+  "jackpotId": "jp-by-garmisch-belllink",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Bell Link Jackpot",
+  "casinoId": "by-garmisch",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1612700,
+   "at": "2026-12-21T11:57:33.008Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1037300,
+   "at": "2026-12-21T12:12:32.402Z"
+  },
+  "earliest": "2026-12-21T11:57:33.008Z",
+  "latest": "2026-12-21T12:12:32.402Z",
+  "dropShare": 0.357
+ },
+ {
+  "eventId": "ev-jp-ni-goettingen-imperalinkseries1-1797855152402",
+  "jackpotId": "jp-ni-goettingen-imperalinkseries1",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Impera Link Series 1",
+  "casinoId": "ni-goettingen",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1192000,
+   "at": "2026-12-21T11:57:33.008Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1000600,
+   "at": "2026-12-21T12:12:32.402Z"
+  },
+  "earliest": "2026-12-21T11:57:33.008Z",
+  "latest": "2026-12-21T12:12:32.402Z",
+  "dropShare": 0.161
  }
 ]
