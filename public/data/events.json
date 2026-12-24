@@ -8214,5 +8214,31 @@
   "earliest": "2026-12-23T18:09:40.143Z",
   "latest": "2026-12-23T18:14:40.773Z",
   "dropShare": 0.7
+ },
+ {
+  "eventId": "ev-jp-cz-palasinoexcaliburcity-cloverlinkgrand-1798094396452",
+  "jackpotId": "jp-cz-palasinoexcaliburcity-cloverlinkgrand",
+  "label": "vermuteter Reset",
+  "tier": "grand",
+  "tierLabel": "Grand",
+  "system": "Cloverlink",
+  "casinoId": "cz-palasinoexcaliburcity",
+  "networkId": null,
+  "sourceId": "palasino-palasinoexcaliburcity",
+  "sourceUrl": "https://excaliburcity.palasino.eu/en/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1137258,
+   "at": "2026-12-24T06:34:56.242Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1000420,
+   "at": "2026-12-24T06:39:56.452Z"
+  },
+  "earliest": "2026-12-24T06:34:56.242Z",
+  "latest": "2026-12-24T06:39:56.452Z",
+  "dropShare": 0.12
  }
 ]
