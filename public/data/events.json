@@ -8500,5 +8500,31 @@
   "earliest": "2026-12-24T21:50:29.878Z",
   "latest": "2026-12-24T21:55:29.211Z",
   "dropShare": 0.878
+ },
+ {
+  "eventId": "ev-jp-net-swiss-jackpot-swiss2grand-1798204526659",
+  "jackpotId": "jp-net-swiss-jackpot-swiss2grand",
+  "label": "vermuteter Reset",
+  "tier": "grand",
+  "tierLabel": "Grand",
+  "system": "SWISS JACKPOT 2",
+  "casinoId": null,
+  "networkId": "net-swiss-jackpot",
+  "sourceId": "grandcasino-basel",
+  "sourceUrl": "https://grandcasinobasel.com/de/jackpots",
+  "currency": "CHF",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 151050700,
+   "at": "2026-12-25T13:10:26.928Z"
+  },
+  "firstAfter": {
+   "amountMinor": 100417300,
+   "at": "2026-12-25T13:15:26.659Z"
+  },
+  "earliest": "2026-12-25T13:10:26.928Z",
+  "latest": "2026-12-25T13:15:26.659Z",
+  "dropShare": 0.335
  }
 ]
