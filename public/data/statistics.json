@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T17:54:55.697Z",
+ "generatedAt": "2026-12-25T17:59:55.184Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -1560,7 +1560,7 @@
    }
   },
   "jp-ch-luzern-cashconnection4": {
-   "observations": 1077,
+   "observations": 1078,
    "resetEvents": 54,
    "confirmedPayouts": 0,
    "quality": {
@@ -2380,7 +2380,7 @@
    }
   },
   "jp-ch-basel-cloverlinkelementsgrand": {
-   "observations": 1948,
+   "observations": 1949,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2544,7 +2544,7 @@
    }
   },
   "jp-ch-luzern-belllink2": {
-   "observations": 950,
+   "observations": 951,
    "resetEvents": 54,
    "confirmedPayouts": 0,
    "quality": {
@@ -2667,7 +2667,7 @@
    }
   },
   "jp-ch-basel-xtensionlinkgrand": {
-   "observations": 739,
+   "observations": 740,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2953,17 +2953,17 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-xtensionlinkgrand": {
-   "observations": 173,
+  "jp-net-swiss-jackpot-dragonjinlongjinbaogrand": {
+   "observations": 440,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 72,
-    "label": "Gute Datenqualität",
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 50,
+      "value": 100,
       "weight": 0.35
      },
      {
@@ -2994,17 +2994,17 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-dragonjinlongjinbaogrand": {
-   "observations": 439,
+  "jp-net-swiss-jackpot-xtensionlinkgrand": {
+   "observations": 173,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
+    "score": 72,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 100,
+      "value": 50,
       "weight": 0.35
      },
      {
@@ -3118,7 +3118,7 @@
    }
   },
   "jp-ch-luzern-xtensionlinkvol2": {
-   "observations": 1037,
+   "observations": 1038,
    "resetEvents": 54,
    "confirmedPayouts": 0,
    "quality": {
@@ -3774,7 +3774,7 @@
    }
   },
   "jp-ch-luzern-risingtreasures": {
-   "observations": 1105,
+   "observations": 1106,
    "resetEvents": 55,
    "confirmedPayouts": 0,
    "quality": {
@@ -8898,47 +8898,6 @@
     ]
    }
   },
-  "jp-ch-badragaz-heidiland": {
-   "observations": 125,
-   "resetEvents": 6,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 84,
-    "label": "Gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 70,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-bern-maniamini": {
    "observations": 281,
    "resetEvents": 13,
@@ -8965,6 +8924,47 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-badragaz-heidiland": {
+   "observations": 125,
+   "resetEvents": 6,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 84,
+    "label": "Gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 70,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
       "weight": 0.15
      },
      {
