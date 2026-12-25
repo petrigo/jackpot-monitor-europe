@@ -8526,5 +8526,31 @@
   "earliest": "2026-12-25T13:10:26.928Z",
   "latest": "2026-12-25T13:15:26.659Z",
   "dropShare": 0.335
+ },
+ {
+  "eventId": "ev-jp-net-swiss-jackpot-swiss-1798206926972",
+  "jackpotId": "jp-net-swiss-jackpot-swiss",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "SWISS JACKPOT",
+  "casinoId": null,
+  "networkId": "net-swiss-jackpot",
+  "sourceId": "grandcasino-bern",
+  "sourceUrl": "https://www.grandcasino-bern.ch/en/game/jackpots",
+  "currency": "CHF",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 150251158,
+   "at": "2026-12-25T13:50:26.158Z"
+  },
+  "firstAfter": {
+   "amountMinor": 100001561,
+   "at": "2026-12-25T13:55:26.972Z"
+  },
+  "earliest": "2026-12-25T13:50:26.158Z",
+  "latest": "2026-12-25T13:55:26.972Z",
+  "dropShare": 0.334
  }
 ]
