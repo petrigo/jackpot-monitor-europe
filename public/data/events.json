@@ -8552,5 +8552,31 @@
   "earliest": "2026-12-25T13:50:26.158Z",
   "latest": "2026-12-25T13:55:26.972Z",
   "dropShare": 0.334
+ },
+ {
+  "eventId": "ev-jp-ch-luzern-xtensionlinkvol2-1798225230951",
+  "jackpotId": "jp-ch-luzern-xtensionlinkvol2",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Xtension Link Vol. 2",
+  "casinoId": "ch-luzern",
+  "networkId": null,
+  "sourceId": "grandcasino-luzern",
+  "sourceUrl": "https://www.grandcasinoluzern.ch/",
+  "currency": "CHF",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1745900,
+   "at": "2026-12-25T18:55:30.317Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1500100,
+   "at": "2026-12-25T19:00:30.951Z"
+  },
+  "earliest": "2026-12-25T18:55:30.317Z",
+  "latest": "2026-12-25T19:00:30.951Z",
+  "dropShare": 0.141
  }
 ]
