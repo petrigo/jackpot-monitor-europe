@@ -8578,5 +8578,31 @@
   "earliest": "2026-12-25T18:55:30.317Z",
   "latest": "2026-12-25T19:00:30.951Z",
   "dropShare": 0.141
+ },
+ {
+  "eventId": "ev-jp-ch-badragaz-xtensionlinkvol2-1798230990709",
+  "jackpotId": "jp-ch-badragaz-xtensionlinkvol2",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Xtension Link vol. 2",
+  "casinoId": "ch-badragaz",
+  "networkId": null,
+  "sourceId": "casinos-ch",
+  "sourceUrl": "https://www.casinos.ch/jackpots.cfm",
+  "currency": "CHF",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1745800,
+   "at": "2026-12-25T20:30:57.699Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1500700,
+   "at": "2026-12-25T20:36:30.709Z"
+  },
+  "earliest": "2026-12-25T20:30:57.699Z",
+  "latest": "2026-12-25T20:36:30.709Z",
+  "dropShare": 0.14
  }
 ]
