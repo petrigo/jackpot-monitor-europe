@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T22:15:29.269Z",
+ "generatedAt": "2026-12-26T22:20:29.643Z",
  "jackpots": [
   {
    "jackpotId": "jp-net-swiss-jackpot-swiss2grand",
@@ -11,14 +11,14 @@
    "casinoId": null,
    "networkId": "net-swiss-jackpot",
    "currency": "CHF",
-   "amountMinor": 100920200,
-   "rawValue": "1009202",
+   "amountMinor": 101146800,
+   "rawValue": "1011468",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 100939800,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 100920200,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-06T09:51:46.279Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -38,7 +38,7 @@
    "rawValue": "1006182.04",
    "sourceId": "grandcasino-bern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 100577482,
    "lastChangedAt": "2026-12-26T21:54:57.017Z",
@@ -84,7 +84,7 @@
    "rawValue": "337548.04",
    "sourceId": "spielbanken-bayern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": "2026-12-26",
    "prevAmountMinor": 33746604,
    "lastChangedAt": "2026-12-26T22:15:29.269Z",
@@ -130,7 +130,7 @@
    "rawValue": "81916.7",
    "sourceId": "grandcasino-bern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 8189350,
    "lastChangedAt": "2026-12-26T16:51:32.189Z",
@@ -153,7 +153,7 @@
    "rawValue": "81916",
    "sourceId": "casinos-ch",
    "priority": 2,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 8189300,
    "lastChangedAt": "2026-12-26T17:32:12.574Z",
@@ -241,14 +241,14 @@
    "casinoId": null,
    "networkId": "net-swiss-jackpot",
    "currency": "CHF",
-   "amountMinor": 7022200,
-   "rawValue": "70222",
+   "amountMinor": 7017300,
+   "rawValue": "70173",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 7018800,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 7022200,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-06T09:51:46.279Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -287,15 +287,38 @@
    "casinoId": null,
    "networkId": "net-hamburg-jackpot",
    "currency": "EUR",
-   "amountMinor": 6109707,
-   "rawValue": "61097.07",
+   "amountMinor": 6109956,
+   "rawValue": "61099.56",
    "sourceId": "spielbank-hamburg",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": "2026-12-26",
-   "prevAmountMinor": 6109318,
-   "lastChangedAt": "2026-12-26T22:15:29.269Z",
+   "prevAmountMinor": 6109707,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-11-29T09:45:00Z",
+   "validationStatus": "gültig",
+   "confidenceLevel": "hoch",
+   "stale": false
+  },
+  {
+   "jackpotId": "jp-net-swiss-jackpot-belllinkgrand",
+   "name": "BELL-LINK - GRAND",
+   "tier": "grand",
+   "tierLabel": "Grand",
+   "system": "BELL-LINK",
+   "sourceUrl": "https://grandcasinobasel.com/de/jackpots",
+   "casinoId": null,
+   "networkId": "net-swiss-jackpot",
+   "currency": "CHF",
+   "amountMinor": 4018300,
+   "rawValue": "40183",
+   "sourceId": "grandcasino-basel",
+   "priority": 3,
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
+   "sourceUpdatedAt": null,
+   "prevAmountMinor": 4001700,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
+   "firstSeenAt": "2026-12-09T13:17:31.285Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
    "stale": false
@@ -324,29 +347,6 @@
    "stale": false
   },
   {
-   "jackpotId": "jp-net-swiss-jackpot-belllinkgrand",
-   "name": "BELL-LINK - GRAND",
-   "tier": "grand",
-   "tierLabel": "Grand",
-   "system": "BELL-LINK",
-   "sourceUrl": "https://grandcasinobasel.com/de/jackpots",
-   "casinoId": null,
-   "networkId": "net-swiss-jackpot",
-   "currency": "CHF",
-   "amountMinor": 4001700,
-   "rawValue": "40017",
-   "sourceId": "grandcasino-basel",
-   "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
-   "sourceUpdatedAt": null,
-   "prevAmountMinor": 4004500,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
-   "firstSeenAt": "2026-12-09T13:17:31.285Z",
-   "validationStatus": "gültig",
-   "confidenceLevel": "hoch",
-   "stale": false
-  },
-  {
    "jackpotId": "jp-ch-bern-maniasuper",
    "name": "JACKPOT MANIA SUPER",
    "tier": "other",
@@ -360,7 +360,7 @@
    "rawValue": "38603.35",
    "sourceId": "grandcasino-bern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 3853442,
    "lastChangedAt": "2026-12-26T21:54:57.017Z",
@@ -406,7 +406,7 @@
    "rawValue": "33413",
    "sourceId": "spielbank-hamburg",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": "2026-12-26",
    "prevAmountMinor": 3332000,
    "lastChangedAt": "2026-12-26T10:02:15.013Z",
@@ -498,7 +498,7 @@
    "rawValue": "31334",
    "sourceId": "casinos-ch",
    "priority": 2,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": null,
    "lastChangedAt": "2026-12-19T19:31:38.611Z",
@@ -569,7 +569,7 @@
    "rawValue": "29852",
    "sourceId": "spielbank-hamburg",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": "2026-12-26",
    "prevAmountMinor": 2910000,
    "lastChangedAt": "2026-12-26T11:17:45.012Z",
@@ -615,7 +615,7 @@
    "rawValue": "28275",
    "sourceId": "spielbank-hamburg",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": "2026-12-23",
    "prevAmountMinor": 2810800,
    "lastChangedAt": "2026-12-23T11:05:32.253Z",
@@ -707,7 +707,7 @@
    "rawValue": "26416",
    "sourceId": "casinos-ch",
    "priority": 2,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 2635900,
    "lastChangedAt": "2026-12-23T15:41:42.131Z",
@@ -818,14 +818,14 @@
    "casinoId": "ch-basel",
    "networkId": null,
    "currency": "CHF",
-   "amountMinor": 2455500,
-   "rawValue": "24555",
+   "amountMinor": 2464000,
+   "rawValue": "24640",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 2462300,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 2455500,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-09T13:17:31.285Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -845,7 +845,7 @@
    "rawValue": "24373.85",
    "sourceId": "grandcasino-bern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 2434160,
    "lastChangedAt": "2026-12-26T21:54:57.017Z",
@@ -891,7 +891,7 @@
    "rawValue": "24114",
    "sourceId": "grandcasino-luzern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 2410100,
    "lastChangedAt": "2026-12-26T22:15:29.269Z",
@@ -914,7 +914,7 @@
    "rawValue": "24032",
    "sourceId": "casinos-ch",
    "priority": 2,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 2399100,
    "lastChangedAt": "2026-12-26T21:24:56.248Z",
@@ -937,7 +937,7 @@
    "rawValue": "22269",
    "sourceId": "casinos-ch",
    "priority": 2,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 2221900,
    "lastChangedAt": "2026-12-23T15:41:42.131Z",
@@ -960,7 +960,7 @@
    "rawValue": "22108",
    "sourceId": "casinos-ch",
    "priority": 2,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 2210300,
    "lastChangedAt": "2026-12-23T15:41:42.131Z",
@@ -1002,14 +1002,14 @@
    "casinoId": "ch-basel",
    "networkId": null,
    "currency": "CHF",
-   "amountMinor": 2161300,
-   "rawValue": "21613",
+   "amountMinor": 2165000,
+   "rawValue": "21650",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 2161900,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 2161300,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-06T09:51:46.279Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -1351,7 +1351,7 @@
    "rawValue": "19565",
    "sourceId": "grandcasino-luzern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 1950500,
    "lastChangedAt": "2026-12-26T22:15:29.269Z",
@@ -1370,14 +1370,14 @@
    "casinoId": "ch-basel",
    "networkId": null,
    "currency": "CHF",
-   "amountMinor": 1951800,
-   "rawValue": "19518",
+   "amountMinor": 1954200,
+   "rawValue": "19542",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 1952100,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 1951800,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-16T08:23:03.247Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -1393,14 +1393,14 @@
    "casinoId": "ch-basel",
    "networkId": null,
    "currency": "CHF",
-   "amountMinor": 1878000,
-   "rawValue": "18780",
+   "amountMinor": 1876700,
+   "rawValue": "18767",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 1875500,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 1878000,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-06T09:51:46.279Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -1439,14 +1439,14 @@
    "casinoId": "ch-basel",
    "networkId": null,
    "currency": "CHF",
-   "amountMinor": 1868100,
-   "rawValue": "18681",
+   "amountMinor": 1864700,
+   "rawValue": "18647",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 1869000,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 1868100,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-06T09:51:46.279Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -1542,7 +1542,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-ch-basel-huffnevenmoresuper",
@@ -1554,14 +1554,14 @@
    "casinoId": "ch-basel",
    "networkId": null,
    "currency": "CHF",
-   "amountMinor": 1791500,
-   "rawValue": "17915",
+   "amountMinor": 1792000,
+   "rawValue": "17920",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 1791400,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 1791500,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-06T09:51:46.279Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -1600,14 +1600,14 @@
    "casinoId": "ch-basel",
    "networkId": null,
    "currency": "CHF",
-   "amountMinor": 1786800,
-   "rawValue": "17868",
+   "amountMinor": 1789000,
+   "rawValue": "17890",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 1787600,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 1786800,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-06T09:51:46.279Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -1623,14 +1623,14 @@
    "casinoId": "ch-basel",
    "networkId": null,
    "currency": "CHF",
-   "amountMinor": 1776400,
-   "rawValue": "17764",
+   "amountMinor": 1780800,
+   "rawValue": "17808",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 1774200,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 1776400,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-25T21:57:04.260Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -1646,14 +1646,14 @@
    "casinoId": null,
    "networkId": "net-swiss-jackpot",
    "currency": "CHF",
-   "amountMinor": 1776300,
-   "rawValue": "17763",
+   "amountMinor": 1777700,
+   "rawValue": "17777",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 1776000,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 1776300,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-25T21:57:04.260Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -1692,14 +1692,14 @@
    "casinoId": null,
    "networkId": "net-swiss-jackpot",
    "currency": "CHF",
-   "amountMinor": 1762900,
-   "rawValue": "17629",
+   "amountMinor": 1765100,
+   "rawValue": "17651",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 1760300,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 1762900,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-16T08:23:03.247Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -1715,14 +1715,14 @@
    "casinoId": "ch-basel",
    "networkId": null,
    "currency": "CHF",
-   "amountMinor": 1760900,
-   "rawValue": "17609",
+   "amountMinor": 1761700,
+   "rawValue": "17617",
    "sourceId": "grandcasino-basel",
    "priority": 3,
-   "fetchedAt": "2026-12-26T21:03:52.270Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
-   "prevAmountMinor": 1759200,
-   "lastChangedAt": "2026-12-26T21:03:52.270Z",
+   "prevAmountMinor": 1760900,
+   "lastChangedAt": "2026-12-26T22:20:29.643Z",
    "firstSeenAt": "2026-12-09T09:45:10.780Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
@@ -1795,7 +1795,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-ni-goettingen-belllink",
@@ -1995,7 +1995,7 @@
    "rawValue": "16434.66",
    "sourceId": "grandcasino-bern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 1623582,
    "lastChangedAt": "2026-12-26T21:54:57.017Z",
@@ -2025,7 +2025,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-sh-flensburg-cashconnection2",
@@ -2064,7 +2064,7 @@
    "rawValue": "16355",
    "sourceId": "grandcasino-luzern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 1635000,
    "lastChangedAt": "2026-12-26T22:15:29.269Z",
@@ -2163,7 +2163,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-cz-palasinofurthimwald-xtensiongrand",
@@ -2186,7 +2186,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-cz-palasinoexcaliburcity-xtensiongrand",
@@ -2209,7 +2209,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-ni-wolfsburg-madmillions",
@@ -2301,7 +2301,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-cz-palasinowullowitz-cashconnectiongrand",
@@ -2324,7 +2324,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-he-badwildungen-cashconnectiongoldenlink",
@@ -2501,7 +2501,7 @@
    "rawValue": "15075",
    "sourceId": "grandcasino-luzern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 1506900,
    "lastChangedAt": "2026-12-26T22:15:29.269Z",
@@ -2531,7 +2531,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-ch-badragaz-xtensionlinkvol2",
@@ -2547,7 +2547,7 @@
    "rawValue": "15030",
    "sourceId": "casinos-ch",
    "priority": 2,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 1528800,
    "lastChangedAt": "2026-12-26T21:24:56.248Z",
@@ -2577,7 +2577,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-he-kassel-cashconnectiongoldenlink",
@@ -2646,7 +2646,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-cz-palasinowullowitz-belllinkgrand",
@@ -2669,7 +2669,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-nw-hohensyburg-merkurfive",
@@ -2784,7 +2784,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-by-garmisch-lockitlink",
@@ -3336,7 +3336,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-net-bayern-jackpot-nfl",
@@ -3398,7 +3398,7 @@
    "rawValue": "11302.95",
    "sourceId": "grandcasino-bern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 1127070,
    "lastChangedAt": "2026-12-26T21:54:57.017Z",
@@ -3497,7 +3497,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-net-bayern-jackpot-belllink",
@@ -3681,7 +3681,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-by-badfuessing-belllink",
@@ -3773,7 +3773,7 @@
    "firstSeenAt": "2026-12-19T06:16:31.136Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-nw-hohensyburg-lightninglink",
@@ -3934,7 +3934,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-cz-palasinofurthimwald-belllinkgrand",
@@ -3957,7 +3957,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-cz-palasinomikulov-cloverlinkgrand",
@@ -3980,7 +3980,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-by-feuchtwangen-lionlink",
@@ -4049,7 +4049,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-by-badreichenhall-coinkindom",
@@ -4095,7 +4095,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-nw-duisburg-cloverlink",
@@ -4233,7 +4233,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-cz-palasinofurthimwald-neontreasures",
@@ -4256,7 +4256,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-ch-bern-maniamembarclub",
@@ -4272,7 +4272,7 @@
    "rawValue": "6950.81",
    "sourceId": "grandcasino-bern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 691104,
    "lastChangedAt": "2026-12-26T21:54:57.017Z",
@@ -4348,7 +4348,7 @@
    "firstSeenAt": "2026-12-06T12:25:23.925Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-by-lindau-dice52shooter",
@@ -4502,7 +4502,7 @@
    "rawValue": "3784",
    "sourceId": "casinos-ch",
    "priority": 2,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 374900,
    "lastChangedAt": "2026-12-18T06:25:26.903Z",
@@ -4555,7 +4555,7 @@
    "firstSeenAt": "2026-12-06T12:35:23.095Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-cz-palasinofurthimwald-magiclinkballgrand",
@@ -4578,7 +4578,7 @@
    "firstSeenAt": "2026-12-06T12:35:23.095Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-nw-aachen-nighttowers",
@@ -4739,7 +4739,7 @@
    "firstSeenAt": "2026-12-06T12:35:23.095Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-cz-palasinowullowitz-magiclinkballgrand",
@@ -4762,7 +4762,7 @@
    "firstSeenAt": "2026-12-06T12:35:23.095Z",
    "validationStatus": "gültig",
    "confidenceLevel": "hoch",
-   "stale": false
+   "stale": true
   },
   {
    "jackpotId": "jp-nw-aachen-mysterygold",
@@ -4893,7 +4893,7 @@
    "rawValue": "1192",
    "sourceId": "casinos-ch",
    "priority": 2,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 117400,
    "lastChangedAt": "2026-12-18T06:25:26.903Z",
@@ -4962,7 +4962,7 @@
    "rawValue": "1039.5",
    "sourceId": "grandcasino-bern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 446952,
    "lastChangedAt": "2026-12-26T21:54:57.017Z",
@@ -5031,7 +5031,7 @@
    "rawValue": "407",
    "sourceId": "casinos-ch",
    "priority": 2,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 33600,
    "lastChangedAt": "2026-12-18T06:25:26.903Z",
@@ -5054,7 +5054,7 @@
    "rawValue": "198.38",
    "sourceId": "grandcasino-bern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": null,
    "prevAmountMinor": 14536,
    "lastChangedAt": "2026-12-26T21:54:57.017Z",
@@ -5077,7 +5077,7 @@
    "rawValue": "100",
    "sourceId": "spielbanken-bayern",
    "priority": 3,
-   "fetchedAt": "2026-12-26T22:15:29.269Z",
+   "fetchedAt": "2026-12-26T22:20:29.643Z",
    "sourceUpdatedAt": "2027-02-01",
    "prevAmountMinor": null,
    "lastChangedAt": "2026-12-17T19:01:24.820Z",
