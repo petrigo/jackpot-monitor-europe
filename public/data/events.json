@@ -8656,5 +8656,31 @@
   "earliest": "2026-12-26T12:49:23.053Z",
   "latest": "2026-12-26T12:54:23.226Z",
   "dropShare": 0.866
+ },
+ {
+  "eventId": "ev-jp-cz-palasinomikulov-powerlinkgrand-1798313601248",
+  "jackpotId": "jp-cz-palasinomikulov-powerlinkgrand",
+  "label": "vermuteter Reset",
+  "tier": "grand",
+  "tierLabel": "Grand",
+  "system": "Powerlink",
+  "casinoId": "cz-palasinomikulov",
+  "networkId": null,
+  "sourceId": "palasino-palasinomikulov",
+  "sourceUrl": "https://mikulov.palasino.eu/en/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1108334,
+   "at": "2026-12-26T18:17:12.469Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1000128,
+   "at": "2026-12-26T19:33:21.248Z"
+  },
+  "earliest": "2026-12-26T18:17:12.469Z",
+  "latest": "2026-12-26T19:33:21.248Z",
+  "dropShare": 0.098
  }
 ]
