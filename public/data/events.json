@@ -8630,5 +8630,31 @@
   "earliest": "2026-12-26T04:36:46.295Z",
   "latest": "2026-12-26T04:41:46.798Z",
   "dropShare": 0.137
+ },
+ {
+  "eventId": "ev-jp-ch-bern-maniamini-1798289663226",
+  "jackpotId": "jp-ch-bern-maniamini",
+  "label": "vermuteter Reset",
+  "tier": "mini",
+  "tierLabel": "Mini",
+  "system": "JACKPOT MANIA",
+  "casinoId": "ch-bern",
+  "networkId": null,
+  "sourceId": "grandcasino-bern",
+  "sourceUrl": "https://www.grandcasino-bern.ch/en/game/jackpots",
+  "currency": "CHF",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 76649,
+   "at": "2026-12-26T12:49:23.053Z"
+  },
+  "firstAfter": {
+   "amountMinor": 10257,
+   "at": "2026-12-26T12:54:23.226Z"
+  },
+  "earliest": "2026-12-26T12:49:23.053Z",
+  "latest": "2026-12-26T12:54:23.226Z",
+  "dropShare": 0.866
  }
 ]
