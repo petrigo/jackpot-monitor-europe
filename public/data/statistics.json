@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:24:56.248Z",
+ "generatedAt": "2026-12-26T21:29:56.593Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -1560,7 +1560,7 @@
    }
   },
   "jp-ch-luzern-cashconnection4": {
-   "observations": 1155,
+   "observations": 1156,
    "resetEvents": 54,
    "confirmedPayouts": 0,
    "quality": {
@@ -2421,7 +2421,7 @@
    }
   },
   "jp-ch-luzern-belllink2": {
-   "observations": 1022,
+   "observations": 1023,
    "resetEvents": 54,
    "confirmedPayouts": 0,
    "quality": {
@@ -3610,7 +3610,7 @@
    }
   },
   "jp-ch-luzern-risingtreasures": {
-   "observations": 1180,
+   "observations": 1181,
    "resetEvents": 55,
    "confirmedPayouts": 0,
    "quality": {
@@ -4183,47 +4183,6 @@
     ]
    }
   },
-  "jp-ch-badragaz-xtensionlinkvol2": {
-   "observations": 77,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 84,
-    "label": "Gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 70,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 99,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-by-feuchtwangen-xtension": {
    "observations": 6,
    "resetEvents": 2,
@@ -4512,7 +4471,7 @@
    }
   },
   "jp-ch-luzern-xtensionlinkvol2": {
-   "observations": 1117,
+   "observations": 1118,
    "resetEvents": 55,
    "confirmedPayouts": 0,
    "quality": {
@@ -4537,6 +4496,47 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-badragaz-xtensionlinkvol2": {
+   "observations": 77,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 84,
+    "label": "Gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 70,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
       "weight": 0.15
      },
      {
