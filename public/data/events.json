@@ -8838,5 +8838,31 @@
   "earliest": "2026-12-27T11:09:36.748Z",
   "latest": "2026-12-27T11:14:36.549Z",
   "dropShare": 0.9
+ },
+ {
+  "eventId": "ev-jp-hh-esplanade-aktuellerstand-1798370676800",
+  "jackpotId": "jp-hh-esplanade-aktuellerstand",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Aktueller Stand",
+  "casinoId": "hh-esplanade",
+  "networkId": null,
+  "sourceId": "spielbank-hamburg",
+  "sourceUrl": "https://www.spielbank-hamburg.de/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 2985200,
+   "at": "2026-12-27T11:19:36.477Z"
+  },
+  "firstAfter": {
+   "amountMinor": 2288600,
+   "at": "2026-12-27T11:24:36.800Z"
+  },
+  "earliest": "2026-12-27T11:19:36.477Z",
+  "latest": "2026-12-27T11:24:36.800Z",
+  "dropShare": 0.233
  }
 ]
