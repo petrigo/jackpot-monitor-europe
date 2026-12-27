@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T11:54:36.828Z",
+ "generatedAt": "2026-12-27T12:00:11.212Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -1478,7 +1478,7 @@
    }
   },
   "jp-ch-luzern-cashconnection4": {
-   "observations": 1189,
+   "observations": 1190,
    "resetEvents": 57,
    "confirmedPayouts": 0,
    "quality": {
@@ -2257,7 +2257,7 @@
    }
   },
   "jp-ch-luzern-belllink2": {
-   "observations": 1054,
+   "observations": 1055,
    "resetEvents": 56,
    "confirmedPayouts": 0,
    "quality": {
@@ -2872,7 +2872,7 @@
    }
   },
   "jp-net-swiss-jackpot-cashconnectiongrand": {
-   "observations": 1913,
+   "observations": 1914,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3569,7 +3569,7 @@
    }
   },
   "jp-ch-luzern-risingtreasures": {
-   "observations": 1214,
+   "observations": 1215,
    "resetEvents": 58,
    "confirmedPayouts": 0,
    "quality": {
@@ -8529,47 +8529,6 @@
     ]
    }
   },
-  "jp-ni-badbentheim-merkurseven": {
-   "observations": 5,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 51,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 50,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-bern-maniamidi": {
    "observations": 309,
    "resetEvents": 4,
@@ -8591,6 +8550,47 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ni-badbentheim-merkurseven": {
+   "observations": 5,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 51,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 50,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
       "weight": 0.15
      },
      {
