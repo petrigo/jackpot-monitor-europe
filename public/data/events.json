@@ -9826,5 +9826,31 @@
   "earliest": "2026-12-28T14:24:54.337Z",
   "latest": "2026-12-28T14:39:54.060Z",
   "dropShare": 0.323
+ },
+ {
+  "eventId": "ev-jp-cz-palasinowullowitz-xtensiongrand-1798472428858",
+  "jackpotId": "jp-cz-palasinowullowitz-xtensiongrand",
+  "label": "vermuteter Reset",
+  "tier": "grand",
+  "tierLabel": "Grand",
+  "system": "Xtension",
+  "casinoId": "cz-palasinowullowitz",
+  "networkId": null,
+  "sourceId": "palasino-palasinowullowitz",
+  "sourceUrl": "https://wullowitz.palasino.eu/en/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1722446,
+   "at": "2026-12-28T15:35:28.675Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1510495,
+   "at": "2026-12-28T15:40:28.858Z"
+  },
+  "earliest": "2026-12-28T15:35:28.675Z",
+  "latest": "2026-12-28T15:40:28.858Z",
+  "dropShare": 0.123
  }
 ]
