@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T02:51:33.826Z",
+ "generatedAt": "2026-12-28T02:56:33.299Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -8283,47 +8283,6 @@
     ]
    }
   },
-  "jp-cz-palasinowullowitz-magiclinkballgrand": {
-   "observations": 11,
-   "resetEvents": 2,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 78,
-    "label": "Gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 22,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 98,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-bern-maniamidi": {
    "observations": 324,
    "resetEvents": 4,
@@ -8350,6 +8309,47 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-cz-palasinowullowitz-magiclinkballgrand": {
+   "observations": 11,
+   "resetEvents": 2,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 78,
+    "label": "Gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 22,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 98,
       "weight": 0.15
      },
      {
