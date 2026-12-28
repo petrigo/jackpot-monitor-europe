@@ -9384,5 +9384,31 @@
   "earliest": "2026-12-27T22:47:18.705Z",
   "latest": "2026-12-27T22:52:18.592Z",
   "dropShare": 0.787
+ },
+ {
+  "eventId": "ev-jp-by-badreichenhall-cashconnection-1798459721575",
+  "jackpotId": "jp-by-badreichenhall-cashconnection",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Cash Connection Jackpot",
+  "casinoId": "by-badreichenhall",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1154837,
+   "at": "2026-12-28T11:53:07.786Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1016700,
+   "at": "2026-12-28T12:08:41.575Z"
+  },
+  "earliest": "2026-12-28T11:53:07.786Z",
+  "latest": "2026-12-28T12:08:41.575Z",
+  "dropShare": 0.12
  }
 ]
