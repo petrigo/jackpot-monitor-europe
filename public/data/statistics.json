@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T14:09:54.445Z",
+ "generatedAt": "2026-12-28T14:14:54.486Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -125,7 +125,7 @@
    }
   },
   "jp-net-bayern-jackpot-bayern": {
-   "observations": 1666,
+   "observations": 1667,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -944,6 +944,47 @@
     ]
    }
   },
+  "jp-ni-hannover-belllink": {
+   "observations": 6,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 12,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-hh-reeperbahn-aktuellerstand": {
    "observations": 15,
    "resetEvents": 0,
@@ -985,48 +1026,7 @@
     ]
    }
   },
-  "jp-hh-esplanade-cloverlinkextreme": {
-   "observations": 5,
-   "resetEvents": 2,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 62,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 80,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-nw-aachen-blackjack213": {
+  "jp-hh-reeperbahn-belllinkboost": {
    "observations": 6,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -1067,7 +1067,7 @@
     ]
    }
   },
-  "jp-hh-reeperbahn-belllinkboost": {
+  "jp-nw-aachen-blackjack213": {
    "observations": 6,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -1190,17 +1190,17 @@
     ]
    }
   },
-  "jp-ni-hannover-belllink": {
+  "jp-hh-reeperbahn-cloverlinkxtreme": {
    "observations": 6,
-   "resetEvents": 0,
+   "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
+    "score": 62,
+    "label": "Eingeschränkte Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 20,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -1313,47 +1313,6 @@
     ]
    }
   },
-  "jp-hh-reeperbahn-cloverlinkxtreme": {
-   "observations": 6,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 62,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 80,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 12,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-bern-blazing7major": {
    "observations": 177,
    "resetEvents": 0,
@@ -1396,7 +1355,7 @@
    }
   },
   "jp-ch-luzern-cashconnection4": {
-   "observations": 1270,
+   "observations": 1271,
    "resetEvents": 60,
    "confirmedPayouts": 0,
    "quality": {
@@ -1498,6 +1457,88 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 4,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-hh-steindamm-egyptianlink": {
+   "observations": 2,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 40,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 4,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-hh-esplanade-cloverlinkextreme": {
+   "observations": 5,
+   "resetEvents": 2,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 62,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 80,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
       "weight": 0.15
      },
      {
@@ -2175,7 +2216,7 @@
    }
   },
   "jp-ch-luzern-belllink2": {
-   "observations": 1116,
+   "observations": 1117,
    "resetEvents": 57,
    "confirmedPayouts": 0,
    "quality": {
@@ -2338,47 +2379,6 @@
     ]
    }
   },
-  "jp-ch-basel-cloverlinkelementsgrand": {
-   "observations": 2000,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 97,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ni-wolfsburg-belllink": {
    "observations": 5,
    "resetEvents": 0,
@@ -2405,6 +2405,47 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-basel-cloverlinkelementsgrand": {
+   "observations": 2000,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 97,
       "weight": 0.15
      },
      {
@@ -2584,6 +2625,47 @@
     ]
    }
   },
+  "jp-ni-goettingen-belllink": {
+   "observations": 6,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 62,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 80,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 12,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-ch-basel-cashconnectioned2grand": {
    "observations": 2000,
    "resetEvents": 0,
@@ -2708,7 +2790,7 @@
    }
   },
   "jp-net-swiss-jackpot-huffnevenmoresuper": {
-   "observations": 135,
+   "observations": 136,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3035,47 +3117,6 @@
     ]
    }
   },
-  "jp-ni-goettingen-belllink": {
-   "observations": 6,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 62,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 80,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 12,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-by-badwiessee-haus": {
    "observations": 6,
    "resetEvents": 2,
@@ -3200,7 +3241,7 @@
    }
   },
   "jp-ch-luzern-risingtreasures": {
-   "observations": 1291,
+   "observations": 1292,
    "resetEvents": 61,
    "confirmedPayouts": 0,
    "quality": {
@@ -3404,7 +3445,7 @@
     ]
    }
   },
-  "jp-ni-braunschweig-belllink": {
+  "jp-ni-braunschweig-cashconnection": {
    "observations": 6,
    "resetEvents": 1,
    "confirmedPayouts": 0,
@@ -3855,47 +3896,6 @@
     ]
    }
   },
-  "jp-ni-braunschweig-cashconnection": {
-   "observations": 6,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 62,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 80,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 12,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ni-osnabrueck-cloverlink": {
    "observations": 5,
    "resetEvents": 0,
@@ -4061,7 +4061,7 @@
    }
   },
   "jp-ch-luzern-xtensionlinkvol2": {
-   "observations": 1219,
+   "observations": 1220,
    "resetEvents": 61,
    "confirmedPayouts": 0,
    "quality": {
@@ -4332,6 +4332,47 @@
      {
       "name": "Abrufstabilität",
       "value": 97,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ni-hannover-imperalink": {
+   "observations": 6,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 41,
+    "label": "Geringe Datenbasis",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 20,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 12,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -4655,47 +4696,6 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 10,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-ni-hannover-imperalink": {
-   "observations": 6,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 41,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 12,
       "weight": 0.15
      },
      {
@@ -6889,6 +6889,47 @@
     ]
    }
   },
+  "jp-ni-braunschweig-belllink": {
+   "observations": 6,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 62,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 80,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 12,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-cz-palasinoexcaliburcity-cloverlinkgrand": {
    "observations": 21,
    "resetEvents": 1,
@@ -6951,6 +6992,47 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 10,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ni-goettingen-imperalinkseries1": {
+   "observations": 6,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 62,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 80,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 12,
       "weight": 0.15
      },
      {
@@ -7115,47 +7197,6 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 8,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-ni-goettingen-imperalinkseries1": {
-   "observations": 6,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 62,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 80,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 12,
       "weight": 0.15
      },
      {
@@ -8201,6 +8242,47 @@
     ]
    }
   },
+  "jp-ni-goettingen-merkurfive": {
+   "observations": 5,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 62,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 80,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 10,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-ni-badbentheim-merkurseven": {
    "observations": 6,
    "resetEvents": 0,
@@ -8309,47 +8391,6 @@
      {
       "name": "Abrufstabilität",
       "value": 97,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-ni-goettingen-merkurfive": {
-   "observations": 5,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 62,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 80,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 10,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
       "weight": 0.15
      },
      {
@@ -9124,47 +9165,6 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 2,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-hh-steindamm-egyptianlink": {
-   "observations": 2,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 40,
-    "label": "Geringe Datenbasis",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 20,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 4,
       "weight": 0.15
      },
      {
