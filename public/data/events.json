@@ -9436,5 +9436,31 @@
   "earliest": "2026-12-28T12:23:41.325Z",
   "latest": "2026-12-28T12:38:41.461Z",
   "dropShare": 0.7
+ },
+ {
+  "eventId": "ev-jp-by-garmisch-cashconnection-1798462421222",
+  "jackpotId": "jp-by-garmisch-cashconnection",
+  "label": "vermuteter Reset",
+  "tier": null,
+  "tierLabel": null,
+  "system": "Cash Connection Jackpot",
+  "casinoId": "by-garmisch",
+  "networkId": null,
+  "sourceId": "isa-guide",
+  "sourceUrl": "https://www.isa-guide.de/isa-casinos/jackpots/",
+  "currency": "EUR",
+  "type": "Wahrscheinliches Reset-Ereignis",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1685900,
+   "at": "2026-12-28T12:38:41.461Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1021900,
+   "at": "2026-12-28T12:53:41.222Z"
+  },
+  "earliest": "2026-12-28T12:38:41.461Z",
+  "latest": "2026-12-28T12:53:41.222Z",
+  "dropShare": 0.394
  }
 ]
