@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T11:50:03.799Z",
+ "generatedAt": "2026-12-29T11:55:03.073Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -43,7 +43,7 @@
    }
   },
   "jp-net-swiss-jackpot-swiss": {
-   "observations": 459,
+   "observations": 460,
    "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
@@ -125,7 +125,7 @@
    }
   },
   "jp-net-bayern-jackpot-bayern": {
-   "observations": 1734,
+   "observations": 1735,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -535,7 +535,7 @@
    }
   },
   "jp-ch-bern-maniasuper": {
-   "observations": 342,
+   "observations": 343,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -2708,7 +2708,7 @@
    }
   },
   "jp-net-swiss-jackpot-huffnevenmoresuper": {
-   "observations": 331,
+   "observations": 332,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2871,7 +2871,7 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-huffnpuffmoneymansion": {
+  "jp-ch-basel-huffnpuffmoneymansion": {
    "observations": 2000,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -2912,7 +2912,7 @@
     ]
    }
   },
-  "jp-ch-basel-huffnpuffmoneymansion": {
+  "jp-net-swiss-jackpot-huffnpuffmoneymansion": {
    "observations": 2000,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -7587,7 +7587,7 @@
    }
   },
   "jp-ch-bern-maniasupermystery": {
-   "observations": 341,
+   "observations": 342,
    "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
@@ -7628,7 +7628,7 @@
    }
   },
   "jp-ch-bern-maniamembarclub": {
-   "observations": 342,
+   "observations": 343,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -8530,7 +8530,7 @@
    }
   },
   "jp-ch-bern-maniamidi": {
-   "observations": 342,
+   "observations": 343,
    "resetEvents": 4,
    "confirmedPayouts": 0,
    "quality": {
@@ -9104,7 +9104,7 @@
    }
   },
   "jp-ch-bern-maniamini": {
-   "observations": 342,
+   "observations": 343,
    "resetEvents": 18,
    "confirmedPayouts": 0,
    "quality": {
@@ -9211,6 +9211,47 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-baden-barenpoker": {
+   "observations": 1,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 69,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 70,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 2,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 99,
       "weight": 0.15
      },
      {
