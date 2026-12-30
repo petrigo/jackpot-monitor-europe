@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:46:48.700Z",
+ "generatedAt": "2026-12-30T22:51:48.434Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -43,7 +43,7 @@
    }
   },
   "jp-net-swiss-jackpot-swiss": {
-   "observations": 490,
+   "observations": 491,
    "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
@@ -84,7 +84,7 @@
    }
   },
   "jp-net-bayern-jackpot-bayern": {
-   "observations": 1881,
+   "observations": 1882,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -535,7 +535,7 @@
    }
   },
   "jp-ch-bern-maniasuper": {
-   "observations": 370,
+   "observations": 371,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -1191,7 +1191,7 @@
    }
   },
   "jp-ch-bern-blazing7major": {
-   "observations": 201,
+   "observations": 202,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3732,47 +3732,6 @@
     ]
    }
   },
-  "jp-he-badwildungen-cashconnectiongoldenlink": {
-   "observations": 6,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 51,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 50,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 12,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-luzern-xtensionlinkvol2": {
    "observations": 1363,
    "resetEvents": 69,
@@ -3794,6 +3753,47 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-he-badwildungen-cashconnectiongoldenlink": {
+   "observations": 6,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 51,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 50,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 12,
       "weight": 0.15
      },
      {
@@ -5127,7 +5127,7 @@
    }
   },
   "jp-ch-bern-blazing7minor": {
-   "observations": 201,
+   "observations": 202,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -6808,7 +6808,7 @@
    }
   },
   "jp-ch-bern-maniasupermystery": {
-   "observations": 369,
+   "observations": 370,
    "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
@@ -7546,7 +7546,7 @@
    }
   },
   "jp-ch-bern-maniamembarclub": {
-   "observations": 370,
+   "observations": 371,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -8858,7 +8858,7 @@
    }
   },
   "jp-ch-bern-maniamidi": {
-   "observations": 370,
+   "observations": 371,
    "resetEvents": 5,
    "confirmedPayouts": 0,
    "quality": {
@@ -8981,7 +8981,7 @@
    }
   },
   "jp-ch-bern-maniamini": {
-   "observations": 370,
+   "observations": 371,
    "resetEvents": 19,
    "confirmedPayouts": 0,
    "quality": {
