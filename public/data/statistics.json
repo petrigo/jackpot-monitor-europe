@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:54:39.311Z",
+ "generatedAt": "2026-12-30T15:59:39.250Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -1314,8 +1314,8 @@
    }
   },
   "jp-ch-luzern-cashconnection4": {
-   "observations": 1404,
-   "resetEvents": 66,
+   "observations": 1405,
+   "resetEvents": 67,
    "confirmedPayouts": 0,
    "quality": {
     "score": 90,
@@ -2708,7 +2708,7 @@
    }
   },
   "jp-net-swiss-jackpot-huffnevenmoresuper": {
-   "observations": 578,
+   "observations": 579,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2913,8 +2913,8 @@
    }
   },
   "jp-ch-luzern-risingtreasures": {
-   "observations": 1421,
-   "resetEvents": 67,
+   "observations": 1422,
+   "resetEvents": 68,
    "confirmedPayouts": 0,
    "quality": {
     "score": 90,
@@ -3815,8 +3815,8 @@
    }
   },
   "jp-ch-luzern-xtensionlinkvol2": {
-   "observations": 1333,
-   "resetEvents": 67,
+   "observations": 1334,
+   "resetEvents": 68,
    "confirmedPayouts": 0,
    "quality": {
     "score": 90,
@@ -7258,47 +7258,6 @@
     ]
    }
   },
-  "jp-nw-duisburg-cloverlink": {
-   "observations": 6,
-   "resetEvents": 1,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 51,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 50,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 12,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-bern-maniasupermystery": {
    "observations": 363,
    "resetEvents": 2,
@@ -7320,6 +7279,47 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-nw-duisburg-cloverlink": {
+   "observations": 6,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 51,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 50,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 12,
       "weight": 0.15
      },
      {
