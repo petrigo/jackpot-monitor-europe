@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T14:38:54.533Z",
+ "generatedAt": "2026-12-30T14:43:54.312Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -84,7 +84,7 @@
    }
   },
   "jp-net-bayern-jackpot-bayern": {
-   "observations": 1832,
+   "observations": 1833,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2707,47 +2707,6 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-huffnevenmoresuper": {
-   "observations": 563,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 89,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 96,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-basel-huffnevenmoresuper": {
    "observations": 2000,
    "resetEvents": 0,
@@ -2789,12 +2748,53 @@
     ]
    }
   },
-  "jp-cz-palasinoexcaliburcity-cashconnectionsuperiagrand": {
-   "observations": 13,
+  "jp-net-swiss-jackpot-huffnevenmoresuper": {
+   "observations": 564,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 78,
+    "score": 89,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 96,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-cz-palasinoexcaliburcity-cashconnectionsuperiagrand": {
+   "observations": 14,
+   "resetEvents": 1,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 79,
     "label": "Gute Datenqualität",
     "parts": [
      {
@@ -2809,7 +2809,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 26,
+      "value": 28,
       "weight": 0.15
      },
      {

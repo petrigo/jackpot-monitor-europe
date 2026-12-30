@@ -10242,5 +10242,31 @@
   "earliest": "2026-12-30T09:24:44.770Z",
   "latest": "2026-12-30T09:29:44.284Z",
   "dropShare": 0.4
+ },
+ {
+  "eventId": "ev-jp-cz-palasinoexcaliburcity-cashconnectionsuperiagrand-1798641834312",
+  "jackpotId": "jp-cz-palasinoexcaliburcity-cashconnectionsuperiagrand",
+  "label": "vermuteter Reset",
+  "tier": "grand",
+  "tierLabel": "Grand",
+  "system": "Cash Connection Superia",
+  "casinoId": "cz-palasinoexcaliburcity",
+  "networkId": null,
+  "sourceId": "palasino-palasinoexcaliburcity",
+  "sourceUrl": "https://excaliburcity.palasino.eu/en/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1800000,
+   "at": "2026-12-30T14:38:54.533Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1500000,
+   "at": "2026-12-30T14:43:54.312Z"
+  },
+  "earliest": "2026-12-30T14:38:54.533Z",
+  "latest": "2026-12-30T14:43:54.312Z",
+  "dropShare": 0.167
  }
 ]
