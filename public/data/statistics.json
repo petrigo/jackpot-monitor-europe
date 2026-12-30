@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T20:07:45.469Z",
+ "generatedAt": "2026-12-30T20:12:45.357Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -84,7 +84,7 @@
    }
   },
   "jp-net-bayern-jackpot-bayern": {
-   "observations": 1865,
+   "observations": 1866,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2749,48 +2749,7 @@
    }
   },
   "jp-net-swiss-jackpot-huffnevenmoresuper": {
-   "observations": 626,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 89,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 96,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-ch-basel-huffnpuffmoneymansion": {
-   "observations": 2000,
+   "observations": 627,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2831,6 +2790,47 @@
    }
   },
   "jp-net-swiss-jackpot-huffnpuffmoneymansion": {
+   "observations": 2000,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 89,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 96,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-basel-huffnpuffmoneymansion": {
    "observations": 2000,
    "resetEvents": 0,
    "confirmedPayouts": 0,
