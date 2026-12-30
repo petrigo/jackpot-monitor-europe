@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T16:35:09.871Z",
+ "generatedAt": "2026-12-30T16:40:09.376Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -1437,16 +1437,16 @@
    }
   },
   "jp-hh-esplanade-aktuellerstand": {
-   "observations": 14,
+   "observations": 15,
    "resetEvents": 3,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 62,
-    "label": "Eingeschränkte Datenqualität",
+    "score": 73,
+    "label": "Gute Datenqualität",
     "parts": [
      {
       "name": "Aktualität",
-      "value": 50,
+      "value": 80,
       "weight": 0.35
      },
      {
@@ -1456,7 +1456,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 28,
+      "value": 30,
       "weight": 0.15
      },
      {
@@ -2707,8 +2707,8 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-huffnevenmoresuper": {
-   "observations": 585,
+  "jp-ch-basel-huffnevenmoresuper": {
+   "observations": 2000,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2748,8 +2748,8 @@
     ]
    }
   },
-  "jp-ch-basel-huffnevenmoresuper": {
-   "observations": 2000,
+  "jp-net-swiss-jackpot-huffnevenmoresuper": {
+   "observations": 586,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
