@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:45:43.041Z",
+ "generatedAt": "2026-12-31T20:51:17.928Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -43,7 +43,7 @@
    }
   },
   "jp-net-swiss-jackpot-swiss": {
-   "observations": 509,
+   "observations": 510,
    "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
@@ -84,7 +84,7 @@
    }
   },
   "jp-net-bayern-jackpot-bayern": {
-   "observations": 1953,
+   "observations": 1954,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -494,7 +494,7 @@
    }
   },
   "jp-ch-bern-maniasuper": {
-   "observations": 385,
+   "observations": 386,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -1150,7 +1150,7 @@
    }
   },
   "jp-net-swiss-jackpot-lionlinkgrand": {
-   "observations": 865,
+   "observations": 866,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -1723,6 +1723,47 @@
     ]
    }
   },
+  "jp-ch-luzern-belllink2": {
+   "observations": 1316,
+   "resetEvents": 63,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-by-badfuessing-lightandwonder": {
    "observations": 5,
    "resetEvents": 1,
@@ -1785,47 +1826,6 @@
      {
       "name": "Vollständigkeit der Historie",
       "value": 12,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-ch-luzern-belllink2": {
-   "observations": 1316,
-   "resetEvents": 63,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
       "weight": 0.15
      },
      {
@@ -2502,47 +2502,6 @@
     ]
    }
   },
-  "jp-ni-hannover-cashconnection": {
-   "observations": 6,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 51,
-    "label": "Eingeschränkte Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 50,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 60,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 12,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-basel-cashconnectiongrand": {
    "observations": 2000,
    "resetEvents": 0,
@@ -2569,6 +2528,47 @@
      {
       "name": "Abrufstabilität",
       "value": 96,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ni-hannover-cashconnection": {
+   "observations": 6,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 51,
+    "label": "Eingeschränkte Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 50,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 60,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 12,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 100,
       "weight": 0.15
      },
      {
@@ -2707,47 +2707,6 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-huffnpuffmoneymansion": {
-   "observations": 2000,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 89,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 96,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ch-basel-huffnpuffmoneymansion": {
    "observations": 2000,
    "resetEvents": 0,
@@ -2789,7 +2748,7 @@
     ]
    }
   },
-  "jp-ch-basel-dragonjinlongjinbaogrand": {
+  "jp-net-swiss-jackpot-huffnpuffmoneymansion": {
    "observations": 2000,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -2831,7 +2790,48 @@
    }
   },
   "jp-net-swiss-jackpot-dragonjinlongjinbaogrand": {
-   "observations": 533,
+   "observations": 534,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 89,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 96,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-basel-dragonjinlongjinbaogrand": {
+   "observations": 2000,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -5004,7 +5004,7 @@
    }
   },
   "jp-ch-bern-blazing7minor": {
-   "observations": 209,
+   "observations": 210,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -6193,7 +6193,7 @@
    }
   },
   "jp-ch-bern-maniasupermystery": {
-   "observations": 384,
+   "observations": 385,
    "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
@@ -7341,7 +7341,7 @@
    }
   },
   "jp-ch-bern-maniamembarclub": {
-   "observations": 385,
+   "observations": 386,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -7669,7 +7669,7 @@
    }
   },
   "jp-ch-bern-blazing7major": {
-   "observations": 209,
+   "observations": 210,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -8571,7 +8571,7 @@
    }
   },
   "jp-ch-bern-maniamidi": {
-   "observations": 385,
+   "observations": 386,
    "resetEvents": 5,
    "confirmedPayouts": 0,
    "quality": {
@@ -8899,7 +8899,7 @@
    }
   },
   "jp-ch-bern-maniamini": {
-   "observations": 385,
+   "observations": 386,
    "resetEvents": 21,
    "confirmedPayouts": 0,
    "quality": {
