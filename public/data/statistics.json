@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T21:46:47.237Z",
+ "generatedAt": "2026-12-31T21:51:47.550Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -43,7 +43,7 @@
    }
   },
   "jp-net-swiss-jackpot-swiss": {
-   "observations": 510,
+   "observations": 511,
    "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
@@ -84,7 +84,7 @@
    }
   },
   "jp-net-bayern-jackpot-bayern": {
-   "observations": 1959,
+   "observations": 1960,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -494,7 +494,7 @@
    }
   },
   "jp-ch-bern-maniasuper": {
-   "observations": 386,
+   "observations": 387,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -1150,7 +1150,7 @@
    }
   },
   "jp-net-swiss-jackpot-lionlinkgrand": {
-   "observations": 877,
+   "observations": 878,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2502,47 +2502,6 @@
     ]
    }
   },
-  "jp-ch-basel-cashconnectiongrand": {
-   "observations": 2000,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 89,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 96,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
   "jp-ni-hannover-cashconnection": {
    "observations": 6,
    "resetEvents": 0,
@@ -2569,6 +2528,47 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
+  "jp-ch-basel-cashconnectiongrand": {
+   "observations": 2000,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 89,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 96,
       "weight": 0.15
      },
      {
@@ -2790,7 +2790,7 @@
    }
   },
   "jp-net-swiss-jackpot-dragonjinlongjinbaogrand": {
-   "observations": 545,
+   "observations": 546,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -5004,7 +5004,7 @@
    }
   },
   "jp-ch-bern-blazing7minor": {
-   "observations": 210,
+   "observations": 211,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -6152,7 +6152,7 @@
    }
   },
   "jp-ch-bern-maniasupermystery": {
-   "observations": 385,
+   "observations": 386,
    "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
@@ -7341,7 +7341,7 @@
    }
   },
   "jp-ch-bern-maniamembarclub": {
-   "observations": 386,
+   "observations": 387,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -7669,7 +7669,7 @@
    }
   },
   "jp-ch-bern-blazing7major": {
-   "observations": 210,
+   "observations": 211,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -8571,8 +8571,8 @@
    }
   },
   "jp-ch-bern-maniamidi": {
-   "observations": 386,
-   "resetEvents": 5,
+   "observations": 387,
+   "resetEvents": 6,
    "confirmedPayouts": 0,
    "quality": {
     "score": 90,
@@ -8899,7 +8899,7 @@
    }
   },
   "jp-ch-bern-maniamini": {
-   "observations": 386,
+   "observations": 387,
    "resetEvents": 21,
    "confirmedPayouts": 0,
    "quality": {
