@@ -10892,5 +10892,31 @@
   "earliest": "2026-12-31T21:46:47.237Z",
   "latest": "2026-12-31T21:51:47.550Z",
   "dropShare": 0.279
+ },
+ {
+  "eventId": "ev-jp-cz-palasinofurthimwald-cashconnectiongrand-1798782092318",
+  "jackpotId": "jp-cz-palasinofurthimwald-cashconnectiongrand",
+  "label": "vermuteter Reset",
+  "tier": "grand",
+  "tierLabel": "Grand",
+  "system": "Cash Connection",
+  "casinoId": "cz-palasinofurthimwald",
+  "networkId": null,
+  "sourceId": "palasino-palasinofurthimwald",
+  "sourceUrl": "https://furthimwald.palasino.eu/en/",
+  "currency": "EUR",
+  "type": "Datenkorrektur oder unklarer Rückgang",
+  "confirmed": false,
+  "lastBefore": {
+   "amountMinor": 1566118,
+   "at": "2027-01-01T05:36:32.540Z"
+  },
+  "firstAfter": {
+   "amountMinor": 1446116,
+   "at": "2027-01-01T05:41:32.318Z"
+  },
+  "earliest": "2027-01-01T05:36:32.540Z",
+  "latest": "2027-01-01T05:41:32.318Z",
+  "dropShare": 0.077
  }
 ]
