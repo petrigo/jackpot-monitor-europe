@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:36:12.222Z",
+ "generatedAt": "2027-01-01T23:41:43.938Z",
  "jackpots": {
   "jp-net-swiss-jackpot-swiss2grand": {
    "observations": 2000,
@@ -1108,6 +1108,47 @@
     ]
    }
   },
+  "jp-net-swiss-jackpot-lionlinkgrand": {
+   "observations": 1135,
+   "resetEvents": 0,
+   "confirmedPayouts": 0,
+   "quality": {
+    "score": 90,
+    "label": "Sehr gute Datenqualität",
+    "parts": [
+     {
+      "name": "Aktualität",
+      "value": 100,
+      "weight": 0.35
+     },
+     {
+      "name": "Verlässlichkeit der Quelle",
+      "value": 100,
+      "weight": 0.2
+     },
+     {
+      "name": "Vollständigkeit der Historie",
+      "value": 100,
+      "weight": 0.15
+     },
+     {
+      "name": "Abrufstabilität",
+      "value": 97,
+      "weight": 0.15
+     },
+     {
+      "name": "Bestätigungsgrad",
+      "value": 0,
+      "weight": 0.1
+     },
+     {
+      "name": "Plausibilität",
+      "value": 100,
+      "weight": 0.05
+     }
+    ]
+   }
+  },
   "jp-sh-kiel-cloverlinkgrand": {
    "observations": 6,
    "resetEvents": 0,
@@ -1134,47 +1175,6 @@
      {
       "name": "Abrufstabilität",
       "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Bestätigungsgrad",
-      "value": 0,
-      "weight": 0.1
-     },
-     {
-      "name": "Plausibilität",
-      "value": 100,
-      "weight": 0.05
-     }
-    ]
-   }
-  },
-  "jp-net-swiss-jackpot-lionlinkgrand": {
-   "observations": 1134,
-   "resetEvents": 0,
-   "confirmedPayouts": 0,
-   "quality": {
-    "score": 90,
-    "label": "Sehr gute Datenqualität",
-    "parts": [
-     {
-      "name": "Aktualität",
-      "value": 100,
-      "weight": 0.35
-     },
-     {
-      "name": "Verlässlichkeit der Quelle",
-      "value": 100,
-      "weight": 0.2
-     },
-     {
-      "name": "Vollständigkeit der Historie",
-      "value": 100,
-      "weight": 0.15
-     },
-     {
-      "name": "Abrufstabilität",
-      "value": 97,
       "weight": 0.15
      },
      {
@@ -2338,7 +2338,7 @@
     ]
    }
   },
-  "jp-ch-basel-cashconnectioned2grand": {
+  "jp-ch-basel-dragontriogrand": {
    "observations": 2000,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -2379,7 +2379,7 @@
     ]
    }
   },
-  "jp-ch-basel-dragontriogrand": {
+  "jp-ch-basel-cashconnectioned2grand": {
    "observations": 2000,
    "resetEvents": 0,
    "confirmedPayouts": 0,
@@ -2830,8 +2830,8 @@
     ]
    }
   },
-  "jp-ch-basel-dragonjinlongjinbaogrand": {
-   "observations": 2000,
+  "jp-net-swiss-jackpot-dragonjinlongjinbaogrand": {
+   "observations": 802,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -2871,8 +2871,8 @@
     ]
    }
   },
-  "jp-net-swiss-jackpot-dragonjinlongjinbaogrand": {
-   "observations": 801,
+  "jp-ch-basel-dragonjinlongjinbaogrand": {
+   "observations": 2000,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
@@ -3200,7 +3200,7 @@
    }
   },
   "jp-cz-palasinowullowitz-cloverlinkextremegrand": {
-   "observations": 15,
+   "observations": 16,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
@@ -3219,7 +3219,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 30,
+      "value": 32,
       "weight": 0.15
      },
      {
@@ -3815,11 +3815,11 @@
    }
   },
   "jp-cz-palasinowullowitz-cashconnectiongrand": {
-   "observations": 16,
+   "observations": 17,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 79,
+    "score": 80,
     "label": "Gute Datenqualität",
     "parts": [
      {
@@ -3834,7 +3834,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 32,
+      "value": 34,
       "weight": 0.15
      },
      {
@@ -4184,11 +4184,11 @@
    }
   },
   "jp-cz-palasinowullowitz-xtensiongrand": {
-   "observations": 16,
+   "observations": 17,
    "resetEvents": 1,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 79,
+    "score": 80,
     "label": "Gute Datenqualität",
     "parts": [
      {
@@ -4203,7 +4203,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 32,
+      "value": 34,
       "weight": 0.15
      },
      {
@@ -6193,11 +6193,11 @@
    }
   },
   "jp-cz-palasinowullowitz-cloverlinkgrand": {
-   "observations": 16,
+   "observations": 17,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 79,
+    "score": 80,
     "label": "Gute Datenqualität",
     "parts": [
      {
@@ -6212,7 +6212,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 32,
+      "value": 34,
       "weight": 0.15
      },
      {
@@ -7792,11 +7792,11 @@
    }
   },
   "jp-cz-palasinowullowitz-neontreasures": {
-   "observations": 16,
+   "observations": 17,
    "resetEvents": 0,
    "confirmedPayouts": 0,
    "quality": {
-    "score": 79,
+    "score": 80,
     "label": "Gute Datenqualität",
     "parts": [
      {
@@ -7811,7 +7811,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 32,
+      "value": 34,
       "weight": 0.15
      },
      {
@@ -8161,7 +8161,7 @@
    }
   },
   "jp-cz-palasinowullowitz-magiclinkballgrand": {
-   "observations": 15,
+   "observations": 16,
    "resetEvents": 2,
    "confirmedPayouts": 0,
    "quality": {
@@ -8180,7 +8180,7 @@
      },
      {
       "name": "Vollständigkeit der Historie",
-      "value": 30,
+      "value": 32,
       "weight": 0.15
      },
      {
